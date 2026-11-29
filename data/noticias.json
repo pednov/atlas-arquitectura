@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,28 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-11-29",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Recycled plastic shingles cover Dutch swimming centre by Slangen+Koenis Architects",
+   "m": "Países Baixos",
+   "u": "https://www.dezeen.com/2026/11/29/tongelreep-swimming-centre-slangenkoenis-architects",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/tongelreep-slangen-koenis-architects-swimming-pool-architecture-netherlands-burg_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-11-29",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Studio Roam expands modest cottage home to accommodate \"the rituals of coastal living\"",
+   "m": "Austrália",
+   "u": "https://www.dezeen.com/2026/11/29/studio-roam-expand-cottage-home",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/Dougs-House-Studio-Roam_dezeen_2364_sq-1024x1024.jpg"
+  },
   {
    "d": "2026-11-28",
    "f": "lpp",
@@ -451,17 +473,6 @@
   },
   {
    "d": "2026-11-24",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Studio Gang completes women's leadership campus in Wisconsin",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/11/24/studio-gang-wisconsin-womens-leadership-center",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/womens-leadership-center-williams-bay-wisconsin-studio-gang_dezeen_2364_sq-1-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-24",
    "f": "inst",
    "tema": "Prémio",
    "t": "Prémio Arquétipo | Lançamento da 5.ª edição e apresentação do protótipo vencedor da 4.ª edição",
@@ -502,17 +513,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://eco.imgix.net/uploads/2026/11/cropped-benavente07.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-23",
-   "f": "dezeen",
-   "tema": "Habitação",
-   "t": "HTA Design unveils \"UK's largest council housing development\"",
-   "m": "Inglaterra",
-   "u": "https://www.dezeen.com/2026/11/23/kidbrooke-park-road-hta-design",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/kidbrooke-park-road-hta-design-council-housing_dezeen_2364_sq-1024x1024.jpg"
   },
   {
    "d": "2026-11-23",

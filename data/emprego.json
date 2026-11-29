@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "v": 2,
- "total_fonte": 74,
+ "total_fonte": 73,
  "ofertas": [
   {
    "id": 4790,
@@ -686,25 +686,6 @@
    "email": "NOZ-REVS-O-2026@noz.com.pt",
    "entrevista": "Rui Dias",
    "site": "https://www.noz.com.pt"
-  },
-  {
-   "id": 4743,
-   "t": "TNV Arquitetura e Consultoria | Vaga para Arquiteto(a) – Chefe de Equipa / Coordenador(a)",
-   "ent": "TNV Arquitetura e consultoria",
-   "loc": "Lumiar",
-   "sec": "LVT",
-   "lat": 38.70287,
-   "lng": -9.12025,
-   "prazo": "2026-11-28",
-   "pub": "2026-10-27",
-   "resumo": "Localização: Lisboa Remuneração mensal: 2.200 € a 2.400 € Possibilidade de viatura de empresa e outras regalias",
-   "resumo_txt": "Localização: Lisboa Remuneração mensal: 2.200 € a 2.400 € Possibilidade de viatura de empresa e outras regalias",
-   "descricao": "Procuramos um(a) Arquiteto(a) com experiência, capacidade de liderança e competências de coordenação de equipas e projetos. Oferecemos: • Salário mensal entre 2.200 € e 2.400 €; • Possibilidade de viatura de empresa; • Outras regalias a negociar. Valorizamos o rigor, a autonomia, a organização e a orientação para resultados. Envie o seu CV para admin@tnvarquitetura.com.",
-   "funcoes": "Arquiteto(a) – Chefe de Equipa / Coordenador(a)",
-   "requisitos": "Procuramos um(a) Arquiteto(a) com experiência, capacidade de liderança e competências de coordenação de equipas e projetos. Oferecemos: • Salário mensal entre 2.200 € e 2.400 €; • Possibilidade de viatura de empresa; • Outras regalias a negociar. Valorizamos o rigor, a autonomia, a organização e a orientação para resultados. Envie o seu CV para admin@tnvarquitetura.com.",
-   "email": "admin@tnvarquitetura.com",
-   "entrevista": "924385285",
-   "site": ""
   },
   {
    "id": 4741,
