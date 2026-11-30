@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,103 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-11-30",
+   "f": "construir",
+   "tema": "Exposição",
+   "t": "Souto de Moura projecta futuro Centro de Arte Digital de Matosinhos",
+   "m": "",
+   "u": "https://construir.pt/2026/11/30/souto-de-moura-projecta-futuro-centro-de-arte-digital-de-matosinhos",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-11-30",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Nove municípios agravaram o IMI sobre 0,7% dos prédios urbanos em 2025",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/11/30/nove-municipios-agravaram-o-imi-sobre-07-dos-predios-urbanos-em-2025",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/08/cropped-45445303-scaled-4.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-11-30",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "“Precisamos de estabilidade, porque sem capital não há habitação”",
+   "m": "",
+   "u": "https://eco.sapo.pt/entrevista/precisamos-de-estabilidade-porque-sem-capital-nao-ha-habitacao",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-11-30",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Prestação da casa agrava-se em dezembro para o valor mais alto em dois anos",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/11/30/prestacao-da-casa-agrava-se-em-dezembro-para-o-valor-mais-alto-em-dois-anos",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/08/cropped-45445303-scaled-4.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-11-30",
+   "f": "arquitecturaviva",
+   "tema": "Exposição",
+   "t": "La otra orilla de la vanguardia",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/la-otra-orilla-de-la-vanguardia",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84338/av_imagen.jpeg?h=77b3c0cb"
+  },
+  {
+   "d": "2026-11-30",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
+   "m": "Austrália",
+   "u": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_sq2-1024x1024.jpg"
+  },
+  {
+   "d": "2026-11-30",
+   "f": "dezeen",
+   "tema": "Entrevista",
+   "t": "Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/meriem-chabani-interview-20x20-mariam-issoufous-1024x1024.jpg"
+  },
+  {
+   "d": "2026-11-30",
+   "f": "dezeen",
+   "tema": "Urbanismo",
+   "t": "Research reveals Lagos and Alexandria sinking faster than UN predictions",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/africa-cities-sinking-research_dezeen_2364_col_1-1024x1024.jpg"
+  },
+  {
+   "d": "2026-11-30",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "\"Crazy cantilever\" shows strength of stone in The Long Reach installation",
+   "m": "Canadá",
+   "u": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/sq-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1024x1024.jpg"
+  },
   {
    "d": "2026-11-29",
    "f": "dezeen",
@@ -388,48 +485,6 @@
   },
   {
    "d": "2026-11-24",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "\"Intensely physical patterns\" cloak Gerhard Richter's self-designed gallery in Doha",
-   "m": "Catar",
-   "u": "https://www.dezeen.com/2026/11/24/gerhard-richters-doha-pavilion-selldorf-architects",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/doha-pavilion-gerhard-richter-selldorf-architects-qatar-architecture-galleries-cultural_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-24",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Meet Courage Dzidula Kpodo, Lesley Lokko's pick for the most influential architect of the next 20 years",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/11/24/courage-dzidula-kpodo-interview-lesley-lokko-20x20",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-11-24",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Five key projects by Dezeen Awards emerging architect of the year Kuma&Elsa",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-11-24",
-   "f": "dezeen",
-   "tema": "Património",
-   "t": "London Museum brings \"back a bit of London's heritage\" with Smithfield Market opening",
-   "m": "Reino Unido",
-   "u": "https://www.dezeen.com/2026/11/24/london-museum-stanton-williams-asif-khan-julian-harrap-architects",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/london-museum-stanton-williams-asif-khan-julian-harrap-architects-sq_dezeen_2364_col_2-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-24",
    "f": "construir",
    "tema": "Debate",
    "t": "Museu Experimenta Paisagem e Atelier Marques de Aguiar assinalam sete anos a valorizar Região Centro",
@@ -459,17 +514,6 @@
    "u": "https://eco.sapo.pt/2026/11/24/governo-espanhol-prolonga-imposto-a-banca-para-arrecadar-1-400-milhoes-de-euros-para-habitacao",
    "sec": "NAC",
    "auto": true
-  },
-  {
-   "d": "2026-11-24",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Município do Porto vai pagar 27 milhões para garantir 331 casas com rendas acessíveis",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/24/municipio-do-porto-vai-pagar-27-milhoes-para-garantir-331-casas-com-rendas-acessiveis",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-cartes-living-projeto-buid-to-rent.jpeg?w=300&fit=crop"
   },
   {
    "d": "2026-11-24",
@@ -505,17 +549,6 @@
   },
   {
    "d": "2026-11-23",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Autarquias passam a ter de comunicar diversas decisões em jornais locais",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/23/autarquias-passam-a-ter-de-comunicar-diversas-decisoes-em-jornais-locais",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-benavente07.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-23",
    "f": "inst",
    "tema": "Actualidade",
    "t": "Nova equipa de continuidade e renovação da SRMAD",
@@ -524,17 +557,6 @@
    "sec": "MAD",
    "auto": true,
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_05_f2d682f560.jpg"
-  },
-  {
-   "d": "2026-11-21",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "“No dia 28 de janeiro nasceu a Câmara Kristin”. Nove meses depois nasce o livro de Gonçalo Lopes",
-   "m": "",
-   "u": "https://eco.sapo.pt/entrevista/no-dia-28-de-janeiro-nasceu-a-camara-kristin-nove-meses-depois-nasce-o-livro-de-goncalo-lopes",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-goncalo-lopes03-3.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-11-20",
@@ -1186,17 +1208,6 @@
    "u": "https://construir.pt/2026/10/06/focus-group-reforca-presenca-na-argelia-com-projecto-de-25me-para-a-faderco",
    "img": "https://backoffice.construir.pt/app/uploads/2026/10/29.29.2026_FADERCO_03-1584x900.png",
    "sec": "INT"
-  },
-  {
-   "d": "2026-10-06",
-   "f": "arquitecturaviva",
-   "tema": "Prémio",
-   "t": "Pilar Albarracín, Premio Nacional de Artes Plásticas 2026",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/pilar-albarracin-premio-nacional-de-artes-plasticas",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84134/av_imagen.webp?h=134656c8"
   },
   {
    "d": "2026-10-05",
