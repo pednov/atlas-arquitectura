@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-25",
+ "actualizado": "2026-12-02",
  "v": 2,
  "fonte": {
   "nome": "Divisare",
@@ -418,11 +418,18 @@
    "sec": "NORTE",
    "u": "https://divisare.com/authors/2145082179-francisco-ascensao",
    "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1793887306/1739a95b-3e51-45dc-9bc0-efcfa67a3e8c/nuno-brandao-costa-francisco-ascensao-renovation-of-the-jayme-rios-de-souza-student-housing.jpg",
-    "t": "Renovation of the Jayme Rios de Souza Student Housing",
-    "u": "https://divisare.com/projects/577330-nuno-brandao-costa-francisco-ascensao-renovation-of-the-jayme-rios-de-souza-student-housing"
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1796133328/a5a284eb-8b7f-4b1d-a8a8-034bad5fde12/fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box.jpg",
+    "t": "variations in a box",
+    "u": "https://divisare.com/projects/581355-fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box"
    },
    "obras": [
+    {
+     "t": "variations in a box",
+     "u": "https://divisare.com/projects/581355-fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1796133328/a5a284eb-8b7f-4b1d-a8a8-034bad5fde12/fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box.jpg",
+     "l": "Porto",
+     "a": "Fala Atelier"
+    },
     {
      "t": "Renovation of the Jayme Rios de Souza Student Housing",
      "u": "https://divisare.com/projects/577330-nuno-brandao-costa-francisco-ascensao-renovation-of-the-jayme-rios-de-souza-student-housing",
@@ -457,13 +464,6 @@
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1789639085/2f5e4d9b-acd8-4fc8-86bc-95ffef7e6fcf/continentale-francisco-ascensao-fabron.jpg",
      "l": "Nice, França",
      "a": "Continentale"
-    },
-    {
-     "t": "Avenida da Igreja",
-     "u": "https://divisare.com/projects/569005-atelier-jose-andrade-rocha-studio-grilo-francisco-ascensao-avenida-da-igreja",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1789121203/ac6eb02b-4286-49c2-8b46-0391ba15ba72/atelier-jose-andrade-rocha-studio-grilo-francisco-ascensao-avenida-da-igreja.jpg",
-     "l": "Lisboa",
-     "a": "Atelier José Andrade Rocha e STUDIO GRILO"
     }
    ],
    "mais": true
