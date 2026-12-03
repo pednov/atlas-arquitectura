@@ -1,8 +1,27 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "v": 2,
- "total_fonte": 47,
+ "total_fonte": 48,
  "ofertas": [
+  {
+   "id": 4794,
+   "t": "ComA – Architecture and Design | Vaga para Arquitecto/a ou Estagiário/a",
+   "ent": "ComA – Architecture and Design",
+   "loc": "Rua João Saraiva 28A - 3ºAndar 1700-250 Lisboa",
+   "sec": "LVT",
+   "lat": 38.75665,
+   "lng": -9.14292,
+   "prazo": "2026-12-20",
+   "pub": "2026-12-02",
+   "resumo": "A ComA, Architecture and Design procura um/a arquitecto/a ou estagiário/a de arquitectura para integrar o seu atelier em Lisboa e colaborar em projectos de arquitectura e reabilitação, desde os primeiros estudos até ao projecto de execução.",
+   "resumo_txt": "A ComA, Architecture and Design procura um/a arquitecto/a ou estagiário/a de arquitectura para integrar o seu atelier em Lisboa e colaborar em projectos de arquitectura e reabilitação, desde os primeiros estudos até ao projecto de execução.",
+   "descricao": "Procuramos alguém com gosto pelo desenho, curiosidade pela construção e vontade de discutir ideias em equipa. Quem inicia o percurso profissional terá o acompanhamento dos arquitectos do atelier. Quem já tem experiência poderá assumir maior autonomia no desenvolvimento dos projectos e na articulação com as equipas de especialidades.",
+   "funcoes": "Colaborar na concepção e no desenvolvimento de projectos, construir modelos 3D e preparar imagens de apresentação. Participar na elaboração de peças para licenciamento e execução, no desenho de pormenores construtivos e na compatibilização com as especialidades, de acordo com a experiência e o grau de autonomia. Assistência Técnica à obra.",
+   "requisitos": "Valorizamos conhecimentos de Intelegência Artificial, AutoCAD, Revit, SketchUp, Enscape, Word, Excel, PowerPoint e Adobe Photoshop. Estes conhecimentos são preferenciais. Aceitamos candidaturas de quem domina apenas parte destas ferramentas ou pretende desenvolver competências na sua utilização. Envie CV, Portfólio (PDF até 20 MB) e média/histórico de notas.",
+   "email": "info@coma.com.pt",
+   "entrevista": "Arq. Hugo Guerreiro +351 916 513 370 ou Arq. Paulo Street +351 917 074 042",
+   "site": "https://www.coma.com.pt/"
+  },
   {
    "id": 4793,
    "t": "Procura de Arquiteto/a Estagiário/a",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-03",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,72 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-02",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Quanto precisa de ganhar para arrendar casa em Portugal? Faça as contas com o simulador do ECO",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/02/quanto-precisa-de-ganhar-para-arrendar-casa-em-portugal-faca-as-contas-com-o-simulador-do-eco",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2025/10/cropped-predios-coloridos.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-02",
+   "f": "arquitecturaviva",
+   "tema": "Exposição",
+   "t": "‘Ciutat Bohigas’",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/ciutat-bohigas",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84342/av_imagen.webp?h=fcacda4e"
+  },
+  {
+   "d": "2026-12-02",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Herzog & de Meuron completes bluff-informed Memphis Art Museum",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/memphis-art-museum-tennessee-herzog-meuron_dezeen_2364_sq-1-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-02",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Grimshaw expands biome-building legacy with Oman Botanic Garden",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/oman-botanical-gardens-grimshaw-architecture-public-ecological-destination-arup_dezeen_1704_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-02",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
+   "m": "Suíça",
+   "u": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-02",
+   "f": "dezeen",
+   "tema": "Entrevista",
+   "t": "Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years",
+   "m": "China",
+   "u": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/xing-xiong-design-architecture-china-interviews_dezeen_2364_sq1-1024x1024.jpg"
+  },
   {
    "d": "2026-12-01",
    "f": "eco",
@@ -231,6 +297,17 @@
    "img": "https://eco.imgix.net/uploads/2026/11/cropped-benavente03.jpg?w=300&fit=crop"
   },
   {
+   "d": "2026-11-30",
+   "f": "inst",
+   "tema": "Debate",
+   "t": "Conversas a Norte arrancam em Amares com debate sobre as alterações ao RJUE",
+   "m": "Amares",
+   "u": "https://www.ordemdosarquitectos.org/noticias/conversas-a-norte-arrancam-em-amares-rjue",
+   "sec": "NORTE",
+   "auto": true,
+   "img": "https://ordemdosarquitectos.org/backend/uploads/small_261126_amares_conversas_a_norte_16_9ab63345dc.png"
+  },
+  {
    "d": "2026-11-29",
    "f": "dezeen",
    "tema": "Património",
@@ -352,17 +429,6 @@
    "img": "https://static-2026.dezeen.com/uploads/2026/11/bennetts-associates-edinburgh-futures-institute-rias-doolan-award-sq_dezeen_2364_col_1-1-1024x1024.jpg"
   },
   {
-   "d": "2026-11-27",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Estúdio 41 wraps coastal Brazilian house in white brise-soleil",
-   "m": "Brasil",
-   "u": "https://www.dezeen.com/2026/11/27/guaratuba-house-brazil-estudio-41",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/guaratuba-house-brazil-estudio-41_dezeen_2364_sq-1-1024x1024.jpg"
-  },
-  {
    "d": "2026-11-26",
    "f": "lpp",
    "tema": "Cidadania",
@@ -394,39 +460,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc2025080645445292-ps05544.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-26",
-   "f": "dezeen",
-   "tema": "Património",
-   "t": "\"Europe's largest museum development\" opens in 1930s Citroën garage in Brussels",
-   "m": "Bélgica",
-   "u": "https://www.dezeen.com/2026/11/26/kanal-museum-brussels-renovation-atelier-kanal",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/kanal-museum-brussels-renovation-atelier-kanal-sq2_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-26",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/11/26/bc-architects-interview-20x20-marina-tabassum-2",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/bc-architects-interview-20x20-marina-tabassum_dezeen_2364_sq_2227-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-26",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "RSHP centres cantilevered office building Sąvaržėlė around glass atrium",
-   "m": "Lituânia",
-   "u": "https://www.dezeen.com/2026/11/26/rshp-savarzele-cantilevered-office",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/rshp-Savarzele-vilnius_dezeen_2364_col_sq3-1024x1024.jpg"
   },
   {
    "d": "2026-11-26",
@@ -492,17 +525,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://eco.imgix.net/uploads/2026/06/cropped-doc201803142387181202-jhg-0518.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-25",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "UTAD e Politécnico de Bragança unidas para desenvolver nova geração de casas",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/25/utad-e-politecnico-de-braganca-unidas-para-desenvolver-nova-geracao-de-casas",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2024/01/cropped-utad.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-11-24",
@@ -1177,17 +1199,6 @@
    "u": "https://arquitecturaviva.com/articulos/junya-ishigami-barragan-prize",
    "sec": "INT",
    "auto": true
-  },
-  {
-   "d": "2026-10-09",
-   "f": "arquitecturaviva",
-   "tema": "Prémio",
-   "t": "Premios COAM 2026",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/premios-coam-2026",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84154/av_thumb__av_325881.webp?h=867a73d0"
   },
   {
    "d": "2026-10-06",

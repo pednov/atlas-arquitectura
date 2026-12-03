@@ -1,4 +1,4 @@
-2026-12-02 00:00 UTC
+2026-12-03 05:14 UTC
 Encomenda: 18 fichas na listagem
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
   excluída: ‘Plataforma Cidade’ revisita 50 anos de transformação do território português
@@ -24,19 +24,18 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-13 Há quiosques em Lisboa a impedir o uso do computador. Podem? | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-13 Quiosques de Lisboa dão descontos só para clientes portugueses? | sem imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-13 Quiosques de Lisboa: mais vida ou menos espaço público? | imagem
-  nova notícia (ECO): 2026-12-01 Comissão Europeia quer captar investimentos em habitação a preços acessíveis | imagem
-  nova notícia (ECO): 2026-11-30 Câmara do Comércio de Ponta Delgada assinala 191 anos com críticas à saída da Ryanair | imagem
-  nova notícia (ECO): 2026-11-30 Cascais aprova aumento de IMI e redução para primeira habitação e baixa no IRS | sem imagem
-  nova notícia (ECO): 2026-11-30 Construção de polo logístico e industrial de 300 milhões arranca em Benavente | imagem
+  nova notícia (ECO): 2026-12-02 Quanto precisa de ganhar para arrendar casa em Portugal? Faça as contas com o simulador do ECO | imagem
+  nova notícia (ECO): 2026-11-25 Fica em casa. Edifício da Zara no Rossio adquirido pela família Ortega por mais de 100 milhões de euros | imagem
+  nova notícia (ECO): 2026-11-24 Governo espanhol prolonga imposto à banca para arrecadar 1.400 milhões de euros para habitação | sem imagem
   nova notícia (ECO): 2026-11-24 Município do Porto vai pagar 27 milhões para garantir 331 casas com rendas acessíveis | imagem
   nova notícia (ECO): 2026-11-21 Do contrato à cobrança da renda, a Vivin automatiza a gestão das estadias flexíveis | imagem
   nova notícia (ECO): 2026-11-20 “País precisa é de mais casas, não impostos e politiquices”. Pinto Luz critica ziguezagues no Parlamento | sem imagem
   nova notícia (ECO): 2026-11-20 Habitação sobre rodas | sem imagem
   nova notícia (ECO): 2026-11-20 Salá­rio não chega para a renda aces­sí­vel em mais de metade dos con­ce­lhos | imagem
-  nova notícia (ECO): 2026-11-20 PS e Chega aprovam IVA Zero. Benefícios fiscais das rendas moderadas caem | imagem
   nova notícia (ECO): 2026-11-17 Moedas sugere criação de empresa metropolitana de habitação na região de Lisboa | sem imagem
   nova notícia (ECO): 2026-11-16 Porto abre guerra aos devolutos. Pressão da Câmara angaria “200 a 300 imóveis” para arrendamento acessível | imagem
-  nova notícia (Arquitectura Viva): 2026-12-01 Picasso y la arquitectura | sem imagem
+  nova notícia (Arquitectura Viva): 2026-12-02 ‘Ciutat Bohigas’ | imagem
+  nova notícia (Arquitectura Viva): 2026-10-08 El Museo Goya de Zaragoza reabre sus puertas con la exposición ‘Solo Goya. El arte de ver’ | imagem
   nova notícia (Arquitectura Viva): 2026-10-06 Pilar Albarracín, Premio Nacional de Artes Plásticas 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Georgia O’Keeffe en el Detroit Institute of Arts | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Geoffrey Bawa en el Museo Vitra | imagem
@@ -55,11 +54,14 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Arquitectura Viva): 2026-09-01 Gran Premio de España de Fórmula 1 | imagem
-  nova notícia (Dezeen): 2026-12-01 HCA introduces "urban logic" to curved house on North Carolina mountainside | imagem
-  nova notícia (Dezeen): 2026-12-01 Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop | imagem
-  nova notícia (Dezeen): 2026-12-01 Dezeen’s top five houses of November 2026 | imagem
-  nova notícia (Dezeen): 2026-12-01 Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years | sem imagem
+  nova notícia (Dezeen): 2026-12-02 Herzog & de Meuron completes bluff-informed Memphis Art Museum | imagem
+  nova notícia (Dezeen): 2026-12-02 Grimshaw expands biome-building legacy with Oman Botanic Garden | imagem
+  nova notícia (Dezeen): 2026-12-02 Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings | imagem
+  nova notícia (Dezeen): 2026-12-02 Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years | imagem
+  nova notícia (Dezeen): 2026-11-26 Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027 | sem imagem
+  nova notícia (Dezeen): 2026-11-25 Desai Chia designs Bethesda Residence to balance "openness and discretion" | imagem
+  nova notícia (Dezeen): 2026-11-25 Wine bar informs rich colour palette for Yorkshire home renovation by Tuckey Design Studio | sem imagem
+  nova notícia (Dezeen): 2026-11-25 Are trees on buildings more than a greenwashing gimmick? | imagem
   nova notícia (Dezeen): 2026-11-24 Studio Gang completes women's leadership campus in Wisconsin | imagem
   nova notícia (Dezeen): 2026-11-24 "Intensely physical patterns" cloak Gerhard Richter's self-designed gallery in Doha | imagem
   nova notícia (Dezeen): 2026-11-24 Meet Courage Dzidula Kpodo, Lesley Lokko's pick for the most influential architect of the next 20 years | sem imagem
@@ -72,21 +74,17 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-11-21 ZHA completes “secular” Théâtre Royal de Rabat in Morocco | imagem
   nova notícia (Dezeen): 2026-11-21 Five buildings where the staircase is the facade | imagem
   nova notícia (Dezeen): 2026-11-20 Atelier Manferdini uses digital glitches to shape tile-and-metal facade of Virginia power station | imagem
-  nova notícia (Dezeen): 2026-11-20 CAN combines eclectic references for eccentric revamp of London house | sem imagem
-  nova notícia (Dezeen): 2026-11-20 Meet Lanza Atelier, Frida Escobedo's pick for the most influential architect of the next 20 years | sem imagem
-  nova notícia (Dezeen): 2026-11-20 "All over the world, buildings designed to be explored in 3D are subject to restrictions" | imagem
-  nova notícia (Dezeen): 2026-11-20 Upside-down cantilever cracks open timber hotel by BIG | imagem
-Concursos: 0 novos, 10 no total. Notícias: 66 novas, 118 no total.
+  nova notícia (institucional): 2026-11-30 Conversas a Norte arrancam em Amares com debate sobre as alterações ao RJUE | imagem
+Concursos: 0 novos, 10 no total. Notícias: 65 novas, 119 no total.
 Dados gravados.
-Fotógrafos (Divisare): 94 na lista de Portugal
-Fotógrafos: 94 gravados, 94 com obras publicadas.
+Fotógrafos: lista de 2026-12-02, ainda com menos de uma semana.
 
-SILUC 2026-12-02 00:04 UTC
-  a ler alterações e regulamentação de 274 diplomas
-  relações: 100 de 274
-  relações: 200 de 274
-  alterações e regulamentação lidas em 274 diplomas (0 falhas)
+SILUC 2026-12-03 05:15 UTC
+  a ler alterações e regulamentação de 280 diplomas
+  relações: 100 de 280
+  relações: 200 de 280
+  alterações e regulamentação lidas em 280 diplomas (0 falhas)
   1840 fichas recebidas de 1840
-  1840 diplomas em 7 temas gravados (274 novos ou alterados)
-Bolsa de emprego: 47 de 47 ofertas lidas em 10 páginas
-Bolsa de emprego: 47 ofertas em vigor gravadas
+  1840 diplomas em 7 temas gravados (280 novos ou alterados)
+Bolsa de emprego: 48 de 48 ofertas lidas em 10 páginas
+Bolsa de emprego: 48 ofertas em vigor gravadas
