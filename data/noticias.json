@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,82 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-05",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Contabilistas pedem que Autoridade Tributária esclareça como ficará IRS das rendas",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/05/contabilistas-pedem-que-autoridade-tributaria-esclareca-como-ficara-irs-das-rendas",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-05",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
+   "m": "Dinamarca",
+   "u": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/kengo-kumakai-water-culture-house-copenhagen_dezeen_2364_sq_6-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-04",
+   "f": "construir",
+   "tema": "Obra",
+   "t": "Siza e Souto de Moura recebem medalhas de Sócio Honorário da Academia das Ciências de Lisboa",
+   "m": "",
+   "u": "https://construir.pt/2026/12/04/siza-e-souto-de-moura-recebem-medalhas-de-socio-honorario-da-academia-das-ciencias-de-lisboa",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2018/05/FAUP-©-Luis-Ferreira-Alves-300x200.jpg"
+  },
+  {
+   "d": "2026-12-04",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Um em cada cinco fogos de habitação municipal precisa de obras",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/04/um-em-cada-cinco-fogos-de-habitacao-municipal-precisam-de-obras",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-40721426-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-04",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Câmara de Lisboa mantém hasta pública de terrenos municipais e invoca “legitimidade para o fazer”",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/04/camara-de-lisboa-mantem-hasta-publica-de-terrenos-municipais-e-invoca-legitimidade-para-o-fazer",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2025/12/cropped-cml11.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-04",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Tribunais travam IMI agravado para casas devolutas",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/04/tribunais-travam-imi-agravado-para-casas-devolutas",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2022/02/cropped-portugal-gbbb6d79ee_1920.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-04",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Steel columns and Japanese cedar form two-tone home in Gifu",
+   "m": "Japão",
+   "u": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2-1024x1024.jpg"
+  },
   {
    "d": "2026-12-03",
    "f": "construir",
@@ -382,17 +458,6 @@
   },
   {
    "d": "2026-11-30",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Construção de polo logístico e industrial de 300 milhões arranca em Benavente",
-   "m": "Benavente",
-   "u": "https://eco.sapo.pt/2026/11/30/construcao-de-polo-logistico-e-industrial-de-300-milhoes-arranca-em-benavente",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-benavente03.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-30",
    "f": "inst",
    "tema": "Debate",
    "t": "Conversas a Norte arrancam em Amares com debate sobre as alterações ao RJUE",
@@ -448,50 +513,6 @@
   },
   {
    "d": "2026-11-27",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Palco Z. Do escritório à casa, o que a Geração Z pede e o que cede",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/27/palco-z-do-escritorio-a-casa-o-que-a-geracao-z-pede-e-o-que-cede",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-palco-z-nov2026-54.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-27",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Fim do IRS a 10% nas rendas arrisca afetar contratos em vigor",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/27/fim-do-irs-a-10-nas-rendas-arrisca-afetar-contratos-em-vigor",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc2025080645445292-ps05544.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-27",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Texas reveals proposal for US Space Academy in Houston",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/us-space-academy-houston-texas_dezeen_2364_sq_11-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-27",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Ambidestro clads coastal home in Brazil with rough local stone",
-   "m": "Brasil",
-   "u": "https://www.dezeen.com/2026/11/27/casa-los-cobos-ambidestro-brazil",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/casa-los-cobos-ambidestro-brazil-sq_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-27",
    "f": "inst",
    "tema": "Debate",
    "t": "FoRCOP - 2.ª conferência-debate sobre os 50 anos do Poder Local Democrático em Portugal",
@@ -522,17 +543,6 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/caeslivresmijarexposiacao_01-300x200.jpg"
-  },
-  {
-   "d": "2026-11-26",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Portugueses gastam em média 16,3% do rendimento em habitação em 2025",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/26/portugueses-gastam-em-media-163-do-rendimento-em-habitacao-em-2025",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc2025080645445292-ps05544.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-11-26",
