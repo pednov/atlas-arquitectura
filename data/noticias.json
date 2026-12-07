@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "fontes": [
   {
    "id": "construir",
@@ -38,6 +38,91 @@
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
   {
+   "d": "2026-12-07",
+   "f": "lpp",
+   "tema": "Cidade",
+   "t": "Arroios quer 3,3 milhões para criar praças, refúgios climáticos e ruas seguras",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/07/junta-arroios-investimentos-espaco-publico",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/arroiosinvestimentos_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-07",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Doações de casas a filhos ficam isentas de imposto a partir dos 60 anos",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/07/doacoes-de-casas-a-filhos-ficam-isentas-de-imposto-a-partir-dos-60-anos",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc2025080645445292-ps05544.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-07",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Consome água acima da média? O seu carro é poluente? Autarquias vão poder cobrar mais",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/07/consome-agua-acima-da-media-o-seu-carro-e-poluente-autarquias-vao-poder-cobrar-mais",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2020/06/piscinas-comunitarias.png?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-07",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "PRA tops rammed-earth walls of Chinese distillery with sail-shaped roofs",
+   "m": "China",
+   "u": "https://www.dezeen.com/2026/12/07/chunan-distillery-pra",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "BIG designs church for Rome where the cross is \"more than just a symbol\"",
+   "m": "Itália",
+   "u": "https://www.dezeen.com/2026/12/07/big-santanselmo-church-paris-center",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/sant-anselmo-church-parish-center-architecture-worship-big-rome-italy_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-07",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Norman Foster-designed skyscraper struck by drone in Riyadh",
+   "m": "Arábia Saudita",
+   "u": "https://www.dezeen.com/2026/12/07/foster-faisaliah-tower-riyadh-damage",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "OMA designs curving gallery in South Korea to open towards reservoir",
+   "m": "Coreia do Sul",
+   "u": "https://www.dezeen.com/2026/12/07/yeonhoji-media-art-gallery-oma-south-korea",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/yeonhoji-media-art-gallery-oma-south-korea-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-07",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Pressures of AI will \"make those who are truly creative more valuable\" says Norman Foster",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards",
+   "sec": "INT",
+   "auto": true
+  },
+  {
    "d": "2026-12-06",
    "f": "dezeen",
    "tema": "Património",
@@ -66,6 +151,16 @@
    "m": "Singapura",
    "u": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza",
    "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-06",
+   "f": "lpp",
+   "tema": "Cidadania",
+   "t": "Antes do Alentejo, Seguro andou à volta de Lisboa para falar de coesão social",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/06/presidencia-aberta-seguro-coesao-social-lisboa",
+   "sec": "LVT",
    "auto": true
   },
   {
@@ -371,16 +466,6 @@
    "img": "https://static-2026.dezeen.com/uploads/2026/12/house-tropicalia-can-architecture-london-residential-houses-extensions-england-uk_dezeen_2364_sq-1024x1024.jpg"
   },
   {
-   "d": "2026-12-01",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/01/pablo-luna-interview-iris-van-herpen-20x20",
-   "sec": "INT",
-   "auto": true
-  },
-  {
    "d": "2026-11-30",
    "f": "construir",
    "tema": "Exposição",
@@ -432,71 +517,6 @@
    "sec": "INT",
    "auto": true,
    "img": "https://arquitecturaviva.com/assets/uploads/articulos/84338/av_imagen.jpeg?h=77b3c0cb"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Foomann Architects designs timber-clad Melbourne home to resemble an \"urban barn\"",
-   "m": "Austrália",
-   "u": "https://www.dezeen.com/2026/11/30/foomann-archirects-taranaki-avenue",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/taranaki-fooman-architecture-residential-australia-melbourne-timber_dezeen_2364_sq2-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/11/30/meriem-chabani-interview-20x20-mariam-issoufous",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/meriem-chabani-interview-20x20-mariam-issoufous-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "dezeen",
-   "tema": "Urbanismo",
-   "t": "Research reveals Lagos and Alexandria sinking faster than UN predictions",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/africa-cities-sinking-research_dezeen_2364_col_1-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "\"Crazy cantilever\" shows strength of stone in The Long Reach installation",
-   "m": "Canadá",
-   "u": "https://www.dezeen.com/2026/11/30/the-long-reach-groupwork-webb-yates",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/sq-the-long-reach-webb-yates-groupwork_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Câmara do Comércio de Ponta Delgada assinala 191 anos com críticas à saída da Ryanair",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/30/camara-do-comercio-de-ponta-delgada-assinala-191-anos-com-criticas-a-saida-da-ryanair",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/01/cropped-doc2022010535158996pdl15-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Cascais aprova aumento de IMI e redução para primeira habitação e baixa no IRS",
-   "m": "Cascais",
-   "u": "https://eco.sapo.pt/2026/11/30/cascais-aprova-aumento-de-imi-e-reducao-para-primeira-habitacao-e-baixa-no-irs",
-   "sec": "LVT",
-   "auto": true
   },
   {
    "d": "2026-11-30",
@@ -1034,27 +1054,6 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/tribunaltendasrossio_01-300x200.jpg"
-  },
-  {
-   "d": "2026-10-31",
-   "f": "lpp",
-   "tema": "Habitação",
-   "t": "Em dias de acampada, habitação marca a agenda política de Lisboa",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/10/31/habitacao-agenda-politica-lisboa",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/10/lisboahabitacaoagenda_01-300x200.jpg"
-  },
-  {
-   "d": "2026-10-31",
-   "f": "lpp",
-   "tema": "Habitação",
-   "t": "“Petição Pela Habitação” passa as 10 mil assinaturas e segue para o Parlamento",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/10/31/peticao-habitacao-parlamento",
-   "sec": "LVT",
-   "auto": true
   },
   {
    "d": "2026-10-30",
