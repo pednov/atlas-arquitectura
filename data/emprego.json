@@ -1,8 +1,27 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "v": 2,
  "total_fonte": 50,
  "ofertas": [
+  {
+   "id": 4799,
+   "t": "Arquitecto (m/f)",
+   "ent": "Arbo Construções, S.A",
+   "loc": "Ilha da Madeira",
+   "sec": "MAD",
+   "lat": 38.80423,
+   "lng": -9.84168,
+   "prazo": "2026-12-08",
+   "pub": "2026-12-07",
+   "resumo": "A Arbo Construções, S.A., empresa pertencente ao grupo hoteleiro PortoBay Hotels & Resorts, presta serviços nas áreas de projeto, coordenação de projetos e obras, consultoria, fiscalização e execução de obras, no âmbito dos projetos e infraestruturas do Grupo PortoBay. Num contexto de crescimento e reforço da sua equipa técnica, procura integrar um(a) Arquiteto(a) com elevado sentido de responsabilidade, dinamismo…",
+   "resumo_txt": "A Arbo Construções, S.A., empresa pertencente ao grupo hoteleiro PortoBay Hotels & Resorts, presta serviços nas áreas de projeto, coordenação de projetos e obras, consultoria, fiscalização e execução de obras, no âmbito dos projetos e infraestruturas do Grupo PortoBay. Num contexto de crescimento e reforço da sua equipa técnica, procura integrar um(a) Arquiteto(a) com elevado sentido de responsabilidade, dinamismo, capacidade de organização e motivação para acompanhar projetos em diferentes fase",
+   "descricao": "«Integração numa empresa em crescimento, com projetos desafiantes e inovadores; «Oportunidade de acompanhar projetos desde a fase de conceção até à execução e entrada em operação; «Integração numa equipa dinâmica e multidisciplinar; «Participação ativa no desenvolvimento de soluções próprias e estratégicas; «Oportunidades de evolução profissional e valorização de competências; «Remuneração e condições salariais compatíveis com a experiência e competências demonstrada",
+   "funcoes": "Desenvolvimento de estudos prévios e projetos de arquitetura de edifícios e interiores Coordenação de projetos de arquitetura e engenharia nas fases de licenciamento e execução Preparação e análise orçamental de obra Planeamento, coordenação e acompanhamento das diferentes fases da obra; Gestão e coordenação de equipas multidisciplinares, promovendo a articulação entre os diversos intervenientes e contribuindo para um ambiente de trabalho seguro e produtivo Fiscalização e acompanhamento",
+   "requisitos": "Licenciatura ou Mestrado em Arquitetura; Inscrição válida como arquitecto (requisito obrigatório); Experiência profissional mínima de 3 a 5 anos em obra e/ou projeto (requisito obrigatório) Domínio de ferramentas técnicas, nomeadamente: AutoCAD (requisito obrigatório) Revit (valorizado) Microsoft Office 365 (valorizado) Conhecimentos sólidos de soluções construtivas e legislação aplicável Forte capacidade de planeamento, organização e trabalho em equipa Lingua Inglesa(obrigatório)",
+   "email": "talento@portobay.pt",
+   "entrevista": "967180890",
+   "site": ""
+  },
   {
    "id": 4796,
    "t": "Atelier VO - Arquiteto(a) Júnior / Estagiário(a)",
@@ -135,25 +154,6 @@
    "email": "geral@gpfa.pt",
    "entrevista": "214767870",
    "site": ""
-  },
-  {
-   "id": 4789,
-   "t": "Europar | Vaga para Arquiteto/a Estágio profissional",
-   "ent": "Europar",
-   "loc": "Lisboa",
-   "sec": "LVT",
-   "lat": 38.71174,
-   "lng": -9.17243,
-   "prazo": "2026-12-07",
-   "pub": "2026-11-23",
-   "resumo": "Estamos a recrutar um(a) Estagiário(a) de Arquitetura, no âmbito da medida Estágios +Talento do IEFP, para integrar a nossa equipa em Lisboa. Sobre a vaga: O(a) profissional irá integrar o Departamento de Arquitetura, prestando apoio técnico no desenvolvimento de projetos de arquitetura, elaboração de desenhos técnicos para licenciamento e execução de edifícios comerciais, em articulação com as restantes equipas…",
-   "resumo_txt": "Estamos a recrutar um(a) Estagiário(a) de Arquitetura, no âmbito da medida Estágios +Talento do IEFP, para integrar a nossa equipa em Lisboa. Sobre a vaga: O(a) profissional irá integrar o Departamento de Arquitetura, prestando apoio técnico no desenvolvimento de projetos de arquitetura, elaboração de desenhos técnicos para licenciamento e execução de edifícios comerciais, em articulação com as restantes equipas envolvidas nos empreendimentos imobiliários.",
-   "descricao": "• Apoiar o desenvolvimento de projetos de arquitetura, desde os estudos iniciais até aos projetos de execução; • Elaborar peças desenhadas para processos de licenciamento, incluindo plantas, cortes, alçados e quadros de áreas; • Desenvolver desenhos técnicos, pormenores construtivos e peças de execução; • Apoiar a preparação e atualização de documentação técnica para submissão às entidades licenciadoras; • Atualizar plantas de ocupação e organização de espaços comerciais, em articulação com a ár",
-   "funcoes": "Serão valorizados: • Experiência profissional até 2 anos em projetos de licenciamento e execução; • Conhecimentos de modelação e renderização 3D (Enscape, Lumion, Twinmotion, V-Ray ou similares); • Conhecimentos de legislação urbanística e regulamentação técnica de edifícios; • Experiência em projetos de edifícios comerciais, retalho ou logística; • Conhecimentos de metodologia BIM e coordenação de especialidades.",
-   "requisitos": "• Licenciatura ou mestrado concluído em Arquitetura; • Elegibilidade para a medida Estágios +Talento do IEFP; • Domínio de AutoCAD e Revit ou Archicad; • Conhecimentos de desenho técnico de arquitetura para licenciamento e execução, demonstrados através de portefólio; • Conhecimentos e utilização de ferramentas de Inteligência Artificial aplicadas à arquitetura; • Residência em Lisboa ou na área metropolitana, com disponibilidade para trabalho presencial;",
-   "email": "geral.arquitetura@europar.pt",
-   "entrevista": "915087745",
-   "site": "https://europar.pt/a-europar/"
   },
   {
    "id": 4788,

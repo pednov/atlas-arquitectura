@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,59 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-08",
+   "f": "lpp",
+   "tema": "Mobilidade",
+   "t": "Carris estuda novas linhas de eléctrico em Lisboa",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/08/carris-novas-linhas-electrico",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/carrisnovaslinhaselectrico-300x200.jpg"
+  },
+  {
+   "d": "2026-12-08",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Incerteza na habitação paira sobre senhorios, inquilinos e proprietários em 2027",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/08/incerteza-na-habitacao-paira-sobre-senhorios-inquilinos-e-proprietarios-em-2027",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc2024080743361328826a5105.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-08",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Shigeo Takizawa Architects designs minimalist Japanese home to have a \"sense of depth and expansiveness\"",
+   "m": "Japão",
+   "u": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-08",
+   "f": "dezeen",
+   "tema": "Exposição",
+   "t": "Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective",
+   "m": "França",
+   "u": "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-08",
+   "f": "dezeen",
+   "tema": "Entrevista",
+   "t": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
+   "m": "Eslovénia",
+   "u": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine",
+   "sec": "INT",
+   "auto": true
+  },
   {
    "d": "2026-12-07",
    "f": "lpp",
@@ -121,6 +174,17 @@
    "u": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards",
    "sec": "INT",
    "auto": true
+  },
+  {
+   "d": "2026-12-07",
+   "f": "lpp",
+   "tema": "Mobilidade",
+   "t": "Oeiras vai tirar os carros da rua de uma escola… e quer que seja só o começo",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/07/oeiras-move-ruas-conde-de-ferreira",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/oeirasmoveruas_01-300x200.jpg"
   },
   {
    "d": "2026-12-06",
@@ -433,39 +497,6 @@
    "auto": true
   },
   {
-   "d": "2026-12-01",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "HCA introduces \"urban logic\" to curved house on North Carolina mountainside",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/01/hca-tangent-house-north-carolina",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/tangent-house-hca_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-01",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop",
-   "m": "Escócia",
-   "u": "https://www.dezeen.com/2026/12/01/baillie-baillie-anordain-workshop",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/anordain-baillie-baillie-architects-workshops-architecture-glasgow-scotland_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-01",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Dezeen’s top five houses of November 2026",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/01/dezeens-top-five-houses-of-november-2026",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/house-tropicalia-can-architecture-london-residential-houses-extensions-england-uk_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
    "d": "2026-11-30",
    "f": "construir",
    "tema": "Exposição",
@@ -495,17 +526,6 @@
    "u": "https://eco.sapo.pt/entrevista/precisamos-de-estabilidade-porque-sem-capital-nao-ha-habitacao",
    "sec": "NAC",
    "auto": true
-  },
-  {
-   "d": "2026-11-30",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Prestação da casa agrava-se em dezembro para o valor mais alto em dois anos",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/30/prestacao-da-casa-agrava-se-em-dezembro-para-o-valor-mais-alto-em-dois-anos",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/08/cropped-45445303-scaled-4.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-11-30",
@@ -1014,17 +1034,6 @@
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/casasparaviver-300x200.jpg"
   },
   {
-   "d": "2026-11-03",
-   "f": "lpp",
-   "tema": "Cidade",
-   "t": "Mais de 100 mil euros para limpar uma estátua? Custo invocado por Moedas foi dado como “não provado”",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/03/limpeza-estatua-rossio-acampada",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/limpezaestatuarossio_01-300x200.jpg"
-  },
-  {
    "d": "2026-11-02",
    "f": "archdaily",
    "tema": "Obra",
@@ -1043,17 +1052,6 @@
    "u": "https://arquitecturaviva.com/articulos/miquel-navarro-1945-2026",
    "sec": "INT",
    "auto": true
-  },
-  {
-   "d": "2026-11-02",
-   "f": "lpp",
-   "tema": "Cidadania",
-   "t": "“Por favor, acabem com as bastonadas.” Tribunal dá razão a activista e diz que meia-noite e meia não é um limite absoluto",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/02/tribunal-acampada-renata-cambra",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/tribunaltendasrossio_01-300x200.jpg"
   },
   {
    "d": "2026-10-30",
