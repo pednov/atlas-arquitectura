@@ -1,5 +1,6 @@
-2026-12-08 16:52 UTC
+2026-12-09 19:06 UTC
 Encomenda: 18 fichas na listagem
+  nova notícia (Construir): 2026-12-09 Paulo Martins Arquitectura desenha bairro pedonal de 11 hectares em Aveiro | imagem
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
   excluída: ‘Plataforma Cidade’ revisita 50 anos de transformação do território português
@@ -11,8 +12,9 @@ Encomenda: 18 fichas na listagem
   excluída: Segmento Urbano lança verificação técnica de projectos com apoio de IA
 ArchDaily: 26 obras na página de Portugal
   excluída (Lisboa Para Pessoas): Tempestade Charles em Lisboa esta quarta-feira. O que esperar?
-  nova notícia (Lisboa Para Pessoas): 2026-12-08 Carris estuda novas linhas de eléctrico em Lisboa | imagem
-  nova notícia (Lisboa Para Pessoas): 2026-12-07 Oeiras vai tirar os carros da rua de uma escola… e quer que seja só o começo | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-12-08 Quarteirão da Portugália volta à discussão: projecto inclui estudantes e renda acessível | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-03 Mais de 100 mil euros para limpar uma estátua? Custo invocado por Moedas foi dado como “não provado” | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-02 “Por favor, acabem com as bastonadas.” Tribunal dá razão a activista e diz que meia-noite e meia não é um limite absoluto | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-31 Em dias de acampada, habitação marca a agenda política de Lisboa | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-31 “Petição Pela Habitação” passa as 10 mil assinaturas e segue para o Parlamento | sem imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-27 “Tenho praticamente a idade da Revolução e nunca vi isto na minha vida.” A noite em que a acampada foi pelo direito à manifestação | imagem
@@ -24,14 +26,14 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-15 Isto não acabou | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-14 Só os Cães São Livres de Mijar: um livro sobre a história e falta de sanitários públicos em Lisboa | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-14 Uma metrópole insatisfeita: o que o Barómetro das Cidades diz sobre Lisboa | imagem
-  nova notícia (Lisboa Para Pessoas): 2026-10-14 Ciclovia em Monsanto com menos de um mês apagada por pressão da Junta e de moradores | imagem
-  nova notícia (ECO): 2026-12-08 Incerteza na habitação paira sobre senhorios, inquilinos e proprietários em 2027 | imagem
+  nova notícia (ECO): 2026-12-09 Teve um filho e mudou de casa? Perde desconto no IMT se comprou antes de agosto de 2024 | imagem
+  nova notícia (ECO): 2026-12-09 “Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu” | sem imagem
+  nova notícia (ECO): 2026-11-30 Prestação da casa agrava-se em dezembro para o valor mais alto em dois anos | imagem
   nova notícia (ECO): 2026-11-27 Palco Z. Do escritório à casa, o que a Geração Z pede e o que cede | imagem
   nova notícia (ECO): 2026-11-27 Fim do IRS a 10% nas rendas arrisca afetar contratos em vigor | imagem
   nova notícia (ECO): 2026-11-25 O Orçamento conta casas. Uma infraestrutura conta décadas | sem imagem
   nova notícia (ECO): 2026-11-25 Portugal é o segundo país da UE onde preço das casas mais subiu | imagem
   nova notícia (ECO): 2026-11-25 Fica em casa. Edifício da Zara no Rossio adquirido pela família Ortega por mais de 100 milhões de euros | imagem
-  nova notícia (ECO): 2026-11-24 Município do Porto vai pagar 27 milhões para garantir 331 casas com rendas acessíveis | imagem
   nova notícia (ECO): 2026-11-21 Do contrato à cobrança da renda, a Vivin automatiza a gestão das estadias flexíveis | imagem
   nova notícia (ECO): 2026-11-17 Moedas sugere criação de empresa metropolitana de habitação na região de Lisboa | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-09 Premios COAM 2026 | imagem
@@ -54,9 +56,13 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Dezeen): 2026-12-08 Shigeo Takizawa Architects designs minimalist Japanese home to have a "sense of depth and expansiveness" | imagem
-  nova notícia (Dezeen): 2026-12-08 Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective | sem imagem
-  nova notícia (Dezeen): 2026-12-08 Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project | sem imagem
+  nova notícia (Dezeen): 2026-12-09 Dialog wraps Vancouver building in mass-timber exoskeleton | imagem
+  nova notícia (Dezeen): 2026-12-09 Curving glass walls wrap minimalist cafe on Chinese lake by LZA | imagem
+  nova notícia (Dezeen): 2026-12-09 Kingdom Tower in Riyadh damaged by Houthi strike | imagem
+  nova notícia (Dezeen): 2026-12-09 Muir Architecture designs Melbourne home to be "viewed through the adjacent landscape" | imagem
+  nova notícia (Dezeen): 2026-12-01 HCA introduces "urban logic" to curved house on North Carolina mountainside | imagem
+  nova notícia (Dezeen): 2026-12-01 Baillie Baillie Architects transforms Glasgow warehouse into watchmaking workshop | imagem
+  nova notícia (Dezeen): 2026-12-01 Dezeen’s top five houses of November 2026 | imagem
   nova notícia (Dezeen): 2026-12-01 Who is Pablo Luna? Meet the architect Iris van Herpen says will shape the next 20 years | sem imagem
   nova notícia (Dezeen): 2026-11-30 Foomann Architects designs timber-clad Melbourne home to resemble an "urban barn" | imagem
   nova notícia (Dezeen): 2026-11-30 Meet Meriem Chabani, Mariam Issoufou's pick for the most influential architect of the next 20 years | imagem
@@ -70,20 +76,18 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-11-27 Ambidestro clads coastal home in Brazil with rough local stone | imagem
   nova notícia (Dezeen): 2026-11-27 Hawkins\Brown's temporary housing for homeless families in London is a UK first | imagem
   nova notícia (Dezeen): 2026-11-27 "We wanted to avoid the idea of tropical modernism" says curator of Geoffrey Bawa exhibition at Vitra Design Museum | imagem
-  nova notícia (Dezeen): 2026-11-27 Victorian hospital conversion in Edinburgh named Scotland’s best new building | imagem
-  nova notícia (Dezeen): 2026-11-26 "Europe's largest museum development" opens in 1930s Citroën garage in Brussels | imagem
-  nova notícia (Dezeen): 2026-11-26 Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years | imagem
-  nova notícia (Dezeen): 2026-11-26 RSHP centres cantilevered office building Sąvaržėlė around glass atrium | imagem
-Concursos: 0 novos, 10 no total. Notícias: 63 novas, 123 no total.
+  nova notícia (institucional): 2026-12-07 Sessão de Esclarecimento sobre o novo RJUE reúne profissionais em Viana do Castelo | imagem
+Concursos: 0 novos, 10 no total. Notícias: 66 novas, 125 no total.
 Dados gravados.
-Fotógrafos: lista de 2026-12-02, ainda com menos de uma semana.
+Fotógrafos (Divisare): 94 na lista de Portugal
+Fotógrafos: 94 gravados, 94 com obras publicadas.
 
-SILUC 2026-12-08 16:53 UTC
-  a ler alterações e regulamentação de 281 diplomas
-  relações: 100 de 281
-  relações: 200 de 281
-  alterações e regulamentação lidas em 281 diplomas (0 falhas)
+SILUC 2026-12-09 19:09 UTC
+  a ler alterações e regulamentação de 274 diplomas
+  relações: 100 de 274
+  relações: 200 de 274
+  alterações e regulamentação lidas em 274 diplomas (0 falhas)
   1840 fichas recebidas de 1840
-  1840 diplomas em 7 temas gravados (281 novos ou alterados)
-Bolsa de emprego: 50 de 50 ofertas lidas em 10 páginas
-Bolsa de emprego: 50 ofertas em vigor gravadas
+  1840 diplomas em 7 temas gravados (274 novos ou alterados)
+Bolsa de emprego: 51 de 51 ofertas lidas em 11 páginas
+Bolsa de emprego: 51 ofertas em vigor gravadas

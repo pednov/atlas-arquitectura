@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-09",
  "v": 2,
  "fonte": {
   "nome": "Divisare",
@@ -418,11 +418,18 @@
    "sec": "NORTE",
    "u": "https://divisare.com/authors/2145082179-francisco-ascensao",
    "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1796133328/a5a284eb-8b7f-4b1d-a8a8-034bad5fde12/fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box.jpg",
-    "t": "variations in a box",
-    "u": "https://divisare.com/projects/581355-fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box"
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1796305899/97157ac1-b705-4cec-831f-3bd3a262090d/merooficina-francisco-ascensao-espaco-todos.jpg",
+    "t": "Espaço Todos",
+    "u": "https://divisare.com/projects/581788-merooficina-francisco-ascensao-espaco-todos"
    },
    "obras": [
+    {
+     "t": "Espaço Todos",
+     "u": "https://divisare.com/projects/581788-merooficina-francisco-ascensao-espaco-todos",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1796305899/97157ac1-b705-4cec-831f-3bd3a262090d/merooficina-francisco-ascensao-espaco-todos.jpg",
+     "l": "Porto",
+     "a": "merooficina"
+    },
     {
      "t": "variations in a box",
      "u": "https://divisare.com/projects/581355-fala-atelier-francisco-ascensao-rory-gardiner-variations-in-a-box",
@@ -457,13 +464,6 @@
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1791281491/e09a6845-6503-466e-89f5-95fd25465325/fala-atelier-francisco-ascensao-cookie-cutter-retreat.jpg",
      "l": "sobral de monte agraço",
      "a": "Fala Atelier"
-    },
-    {
-     "t": "Fabron",
-     "u": "https://divisare.com/projects/569647-continentale-francisco-ascensao-fabron",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1789639085/2f5e4d9b-acd8-4fc8-86bc-95ffef7e6fcf/continentale-francisco-ascensao-fabron.jpg",
-     "l": "Nice, França",
-     "a": "Continentale"
     }
    ],
    "mais": true

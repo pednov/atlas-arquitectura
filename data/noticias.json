@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,82 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-09",
+   "f": "construir",
+   "tema": "Habitação",
+   "t": "Paulo Martins Arquitectura desenha bairro pedonal de 11 hectares em Aveiro",
+   "m": "Paulo Martins Arquitectura · Aveiro",
+   "u": "https://construir.pt/2026/12/09/paulo-martins-arquitectura-desenha-bairro-pedonal-de-11-hectares-em-aveiro",
+   "sec": "CENTRO",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/view_07-300x170.jpg"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Teve um filho e mudou de casa? Perde desconto no IMT se comprou antes de agosto de 2024",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/09/teve-um-filho-e-mudou-de-casa-perde-desconto-no-imt-se-comprou-antes-de-agosto-de-2024",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2020/07/cropped-financcca7as01-2.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "“Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu”",
+   "m": "",
+   "u": "https://eco.sapo.pt/entrevista/limpamos-40-do-alojamento-local-e-o-ponteiro-da-habitacao-nao-mexeu",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-09",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Dialog wraps Vancouver building in mass-timber exoskeleton",
+   "m": "Canadá",
+   "u": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/dialog-the-hive-vancouver-mass-timber-office_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Curving glass walls wrap minimalist cafe on Chinese lake by LZA",
+   "m": "China",
+   "u": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/lza-luner-coffee-cafe-pavilion-china-sq2_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Kingdom Tower in Riyadh damaged by Houthi strike",
+   "m": "Arábia Saudita",
+   "u": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/kingdom-tower-riyadh-houthi-strike-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Muir Architecture designs Melbourne home to be \"viewed through the adjacent landscape\"",
+   "m": "Austrália",
+   "u": "https://www.dezeen.com/2026/12/09/muir-architecture-bruce-street-house-melbourne-australia",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/muir-architecture-bruce-street-house-melbourne-australia_dezeen_1704_col_sq-1024x1024.jpg"
+  },
   {
    "d": "2026-12-08",
    "f": "lpp",
@@ -89,6 +165,17 @@
    "u": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine",
    "sec": "INT",
    "auto": true
+  },
+  {
+   "d": "2026-12-08",
+   "f": "lpp",
+   "tema": "Cidade",
+   "t": "Quarteirão da Portugália volta à discussão: projecto inclui estudantes e renda acessível",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/08/quarteirao-portugalia-residencia-renda-acessivel",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/quarteiraoportugalia_01-300x200.jpg"
   },
   {
    "d": "2026-12-07",
@@ -185,6 +272,17 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/oeirasmoveruas_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-07",
+   "f": "inst",
+   "tema": "Actualidade",
+   "t": "Sessão de Esclarecimento sobre o novo RJUE reúne profissionais em Viana do Castelo",
+   "m": "Viana do Castelo",
+   "u": "https://www.ordemdosarquitectos.org/noticias/sessao-rjue-reune-profissionais-em-viana-do-castelo",
+   "sec": "NORTE",
+   "auto": true,
+   "img": "https://ordemdosarquitectos.org/backend/uploads/small_261204_rjue_viana_selecionadas_02_026616ccdf.jpg"
   },
   {
    "d": "2026-12-06",
@@ -432,50 +530,6 @@
    "img": "https://arquitecturaviva.com/assets/uploads/articulos/84342/av_imagen.webp?h=fcacda4e"
   },
   {
-   "d": "2026-12-02",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Herzog & de Meuron completes bluff-informed Memphis Art Museum",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/memphis-art-museum-tennessee-herzog-meuron_dezeen_2364_sq-1-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-02",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Grimshaw expands biome-building legacy with Oman Botanic Garden",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/oman-botanical-gardens-grimshaw-architecture-public-ecological-destination-arup_dezeen_1704_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-02",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings",
-   "m": "Suíça",
-   "u": "https://www.dezeen.com/2026/12/02/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/grand-hotel-sonnenhof-herzog-de-meuron-swiss-alps-sq_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-02",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Meet Xing Xiong, Ma Yansong’s pick for the most influential architect of the next 20 years",
-   "m": "China",
-   "u": "https://www.dezeen.com/2026/12/02/xing-xiong-interview-20x20-ma-yansong",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/xing-xiong-design-architecture-china-interviews_dezeen_2364_sq1-1024x1024.jpg"
-  },
-  {
    "d": "2026-12-01",
    "f": "eco",
    "tema": "Habitação",
@@ -503,27 +557,6 @@
    "t": "Souto de Moura projecta futuro Centro de Arte Digital de Matosinhos",
    "m": "",
    "u": "https://construir.pt/2026/11/30/souto-de-moura-projecta-futuro-centro-de-arte-digital-de-matosinhos",
-   "sec": "NAC",
-   "auto": true
-  },
-  {
-   "d": "2026-11-30",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Nove municípios agravaram o IMI sobre 0,7% dos prédios urbanos em 2025",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/11/30/nove-municipios-agravaram-o-imi-sobre-07-dos-predios-urbanos-em-2025",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/08/cropped-45445303-scaled-4.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-11-30",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "“Precisamos de estabilidade, porque sem capital não há habitação”",
-   "m": "",
-   "u": "https://eco.sapo.pt/entrevista/precisamos-de-estabilidade-porque-sem-capital-nao-ha-habitacao",
    "sec": "NAC",
    "auto": true
   },
@@ -1021,17 +1054,6 @@
    "sec": "INT",
    "auto": true,
    "img": "https://arquitecturaviva.com/assets/uploads/articulos/84244/av_imagen.webp?h=8407171d"
-  },
-  {
-   "d": "2026-11-03",
-   "f": "lpp",
-   "tema": "Cidadania",
-   "t": "Isto ainda é sobre casas para viver",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/03/casas-para-viver",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/casasparaviver-300x200.jpg"
   },
   {
    "d": "2026-11-02",
