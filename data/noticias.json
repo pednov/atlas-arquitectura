@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,124 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-10",
+   "f": "construir",
+   "tema": "Obra",
+   "t": "O conhecimento que dá forma à arquitectura",
+   "m": "Copenhaga",
+   "u": "https://construir.pt/2026/12/10/o-conhecimento-que-da-forma-a-arquitectura",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-10",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Construir casa nova ficou 7,5% mais caro. Subida do preço dos materiais já supera mão-de-obra",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/10/construir-casa-nova-ficou-75-mais-caro-subida-do-preco-dos-materiais-ja-supera-mao-de-obra",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/05/cropped-doc2026030546694539es2220260217.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Mais de 2.000 famílias pagam renda de cinco euros em Lisboa",
+   "m": "Lisboa",
+   "u": "https://eco.sapo.pt/2026/12/10/mais-de-2-000-familias-pagam-renda-de-cinco-euros-em-lisboa",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/09/cropped-doc2024013142247630acotrim29-01-2024-13.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "eco",
+   "tema": "Mobilidade",
+   "t": "Futura estação de Metro em Lisboa vai ter ligação pedonal ao Jardim da Estrela",
+   "m": "Lisboa",
+   "u": "https://eco.sapo.pt/2026/12/10/futura-estacao-de-metro-em-lisboa-vai-ter-ligacao-pedonal-ao-jardim-da-estrela",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-42080829-1-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Câmara de Abrantes promete apoio a data center de cinco mil milhões de euros",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/10/camara-de-abrantes-promete-apoio-a-data-center-de-cinco-mil-milhoes-de-euros",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-captura-de-ecra-2026-12-09-163558-1.png?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
+   "m": "Emirados Árabes Unidos",
+   "u": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-10",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "PUP Architects designs Devon cabin to feel like \"a well-made coat\"",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/ringmore-cabin-pup-architects-devon-architecture-residential_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "dezeen",
+   "tema": "Entrevista",
+   "t": "Who is Sol Camacho? Meet the architect Humberto Campana says will shape the next 20 years",
+   "m": "Brasil",
+   "u": "https://www.dezeen.com/2026/12/10/who-is-sol-camacho-meet-the-architect-humberto-campana-says-will-shape-the-next-20-years",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-10",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Scottish Government form group to \"ensure a sustainable and flourishing future\" for Mackintosh Building",
+   "m": "Escócia",
+   "u": "https://www.dezeen.com/2026/12/10/mackintosh-building-future-scottish-government-glasgow-school-art",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2018/07/glasgow-school-art-charles-rennie-mackintosh-architecture-education-scotland_dezeen_2364_sq2-411x411.jpg"
+  },
+  {
+   "d": "2026-12-10",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Studio Bark designs moveable timber homes that retreat with the coast",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/studio-bark-coastal-erosion-houses-suffolk-uk-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
   {
    "d": "2026-12-09",
    "f": "construir",
@@ -112,6 +230,17 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/12/muir-architecture-bruce-street-house-melbourne-australia_dezeen_1704_col_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-09",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Câmara de Lisboa aprova novo regulamento das Lojas com História com dois níveis de distinção",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/09/camara-de-lisboa-aprova-novo-regulamento-das-lojas-com-historia-com-dois-niveis-de-distincao",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/01/cropped-6p1a5532.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-08",
@@ -307,16 +436,6 @@
   },
   {
    "d": "2026-12-06",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Serie Architects arranges Singapore science park around lofty glulam-enclosed plaza",
-   "m": "Singapura",
-   "u": "https://www.dezeen.com/2026/12/06/geneo-singapore-science-park-serie-architects-multiply-glulam-plaza",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-06",
    "f": "lpp",
    "tema": "Cidadania",
    "t": "Antes do Alentejo, Seguro andou à volta de Lisboa para falar de coesão social",
@@ -334,17 +453,6 @@
    "u": "https://eco.sapo.pt/2026/12/05/contabilistas-pedem-que-autoridade-tributaria-esclareca-como-ficara-irs-das-rendas",
    "sec": "NAC",
    "auto": true
-  },
-  {
-   "d": "2026-12-05",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Kengo Kuma’s pyramidal bathhouse opens on Copenhagen waterfront",
-   "m": "Dinamarca",
-   "u": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/kengo-kumakai-water-culture-house-copenhagen_dezeen_2364_sq_6-1024x1024.jpg"
   },
   {
    "d": "2026-12-05",
@@ -402,17 +510,6 @@
    "img": "https://eco.imgix.net/uploads/2022/02/cropped-portugal-gbbb6d79ee_1920.jpg?w=300&fit=crop"
   },
   {
-   "d": "2026-12-04",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Steel columns and Japanese cedar form two-tone home in Gifu",
-   "m": "Japão",
-   "u": "https://www.dezeen.com/2026/12/04/awai-no-ya-shota-koga-nobuyasu-hattori",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/awai-no-ya-by-shota-koga-nobuyasu-hattori-_dezeen_2364_col_sq2-1024x1024.jpg"
-  },
-  {
    "d": "2026-12-03",
    "f": "construir",
    "tema": "Obra",
@@ -444,81 +541,6 @@
    "img": "https://eco.imgix.net/uploads/2026/06/cropped-6p1a1020.jpg?w=300&fit=crop"
   },
   {
-   "d": "2026-12-03",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Habitação e gestão do risco fiscal",
-   "m": "",
-   "u": "https://eco.sapo.pt/opiniao/habitacao-e-gestao-do-risco-fiscal",
-   "sec": "NAC",
-   "auto": true
-  },
-  {
-   "d": "2026-12-03",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "“Habitação” é palavra do ano em votação promovida por Porto Editora",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/03/habitacao-e-palavra-do-ano-em-votacao-promovida-por-porto-editora",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-48018800-scaled-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-03",
-   "f": "eco",
-   "tema": "Urbanismo",
-   "t": "BCP soma arte urbana à coleção. Vhils cria três obras exclusivas para a fundação",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/03/bcp-soma-arte-urbana-a-colecao-vhils-cria-tres-obras-exclusivas-para-a-fundacao",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-vhils-narc-millenium-2026-finais-credit-josepandolucas33.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-03",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Hanh Nguyen and Simon Sun design home in Vietnam for \"continuous reconfiguration\"",
-   "m": "Vietname",
-   "u": "https://www.dezeen.com/2026/12/03/hanh-nguyen-simon-sun-ho-chi-minh-city-house-vietnam",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/hanh-nguyen-simon-sun-evanescence-home-vietnam-sq_dezeen_2364_col_1-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-03",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/03/tiantian-xu-interview-20x20-sou-fujimoto",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-03",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Magnus Ström unveils pre-designed plans for “simpler, quicker and less expensive” architect-designed homes",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/03/magnus-strom-ola-mattisson-pre-designed-homes",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/magnus-strom-ola-mattisson-pre-designed-homes-sq_dezeen_2364_col_1-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-02",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Quanto precisa de ganhar para arrendar casa em Portugal? Faça as contas com o simulador do ECO",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/02/quanto-precisa-de-ganhar-para-arrendar-casa-em-portugal-faca-as-contas-com-o-simulador-do-eco",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2025/10/cropped-predios-coloridos.jpg?w=300&fit=crop"
-  },
-  {
    "d": "2026-12-02",
    "f": "arquitecturaviva",
    "tema": "Exposição",
@@ -528,17 +550,6 @@
    "sec": "INT",
    "auto": true,
    "img": "https://arquitecturaviva.com/assets/uploads/articulos/84342/av_imagen.webp?h=fcacda4e"
-  },
-  {
-   "d": "2026-12-01",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Comissão Europeia quer captar investimentos em habitação a preços acessíveis",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/01/comissao-europeia-quer-captar-investimentos-em-habitacao-a-precos-acessiveis",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc2025080645445261-ps02974.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-01",
