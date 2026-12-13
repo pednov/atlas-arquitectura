@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-13",
  "v": 2,
- "total_fonte": 53,
+ "total_fonte": 51,
  "ofertas": [
   {
    "id": 4802,
@@ -420,25 +420,6 @@
    "email": "geral@nocos.pt",
    "entrevista": "211944485",
    "site": "https://nocos.pt/"
-  },
-  {
-   "id": 4765,
-   "t": "DDN - Gestão de Projetos | Vaga para BIM Manager (m/f)",
-   "ent": "DDN - Gestão de Projetos SA",
-   "loc": "Lumiar",
-   "sec": "LVT",
-   "lat": 38.70716,
-   "lng": -9.15596,
-   "prazo": "2026-12-12",
-   "pub": "2026-11-09",
-   "resumo": "Será responsável por definir, implementar e garantir a qualidade dos processos BIM, assegurando a coordenação entre disciplinas, a conformidade dos modelos e a integração da metodologia em todas as fases do projeto.",
-   "resumo_txt": "Será responsável por definir, implementar e garantir a qualidade dos processos BIM, assegurando a coordenação entre disciplinas, a conformidade dos modelos e a integração da metodologia em todas as fases do projeto.",
-   "descricao": "• Coordenar as equipas de projeto e as várias especialidades, garantindo a interoperabilidade dos modelos; • Realizar a deteção de conflitos e a verificação da qualidade e da informação dos modelos; • Fomentar a criação de bibliotecas de famílias, modelos de projeto (templates) e standards em Revit e AutoCAD.",
-   "funcoes": "Gestão Integrada de Projetos",
-   "requisitos": "• Formação em Arquitetura; • Formação em BIM Management ou experiência comprovada como BIM Manager; • Domínio de Revit e AutoCAD.",
-   "email": "recrutamento@ddn-box.com",
-   "entrevista": "965396738",
-   "site": ""
   },
   {
    "id": 4762,
@@ -970,25 +951,6 @@
    "requisitos": "Requisitos:\n\n• Inscrição em vigor como arquitecto;\n\n• Mestrado em Arquitetura;\n\n• Visão crítica de soluções, rigor técnico e sentido de responsabilidade;\n\n• Boa capacidade de organização e gestão de processos;\n\n• Experiência nas fases de projeto (Estudo prévio, licenciamento até execução);\n\n• Capacidade de comunicação e diálogo na obtenção de soluções de consenso;\n\n• Domínio de Autocad e Sketchup - fator obrigatório;\n\n• Bons conhecimentos de Revit, Lumion, e ferramentas Office e Adobe.",
    "email": "ideiaconcretaprojectos@gmail.com",
    "entrevista": "938 998 145",
-   "site": ""
-  },
-  {
-   "id": 4216,
-   "t": "Arquitecto/a - Pombal (regime presencial)",
-   "ent": "Pedro Santos",
-   "loc": "Pombal",
-   "sec": "CENTRO",
-   "lat": 39.89354,
-   "lng": -8.58411,
-   "prazo": "2026-12-12",
-   "pub": "2026-02-05",
-   "resumo": "Estamos à procura de alguém responsável, dinâmico e com verdadeiro espírito de equipa para integrar uma prática criativa e colaborativa.",
-   "resumo_txt": "Estamos à procura de alguém responsável, dinâmico e com verdadeiro espírito de equipa para integrar uma prática criativa e colaborativa.",
-   "descricao": "O trabalho envolve o desenvolvimento de projetos desde a conceção até à execução, com tipologias diversificadas e sempre estimulantes.",
-   "funcoes": "Arquiteto/a",
-   "requisitos": "Valorizamos: Experiência em AutoCAD; Experiência em Revit; Boa capacidade de organização e gestão de processos; Visão conceptual e sentido crítico apurado.",
-   "email": "geral@pedrosantosarq.com",
-   "entrevista": "236213200",
    "site": ""
   },
   {

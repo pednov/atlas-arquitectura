@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,38 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-13",
+   "f": "lpp",
+   "tema": "Mobilidade",
+   "t": "Lisboa ganha fórum para discutir e melhorar a inclusão nos transportes públicos",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/13/forum-inclusao-transportes-publicos-tml",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/tmlforuminclusaotransportes_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-13",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Autarquias avaliam caminhos da nova Lei das Finanças Locais. O que esperar para 2027",
+   "m": "",
+   "u": "https://eco.sapo.pt/especiais/autarquias-avaliam-caminhos-da-nova-lei-das-financas-locais-o-que-esperar-para-2027",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/11/cropped-benavente07.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-13",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura",
+   "m": "México",
+   "u": "https://www.dezeen.com/2026/12/13/damajuana-hotel-espacio-18-oaxaca",
+   "sec": "INT",
+   "auto": true
+  },
   {
    "d": "2026-12-12",
    "f": "lpp",
@@ -469,27 +501,6 @@
   },
   {
    "d": "2026-12-07",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Consome água acima da média? O seu carro é poluente? Autarquias vão poder cobrar mais",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/07/consome-agua-acima-da-media-o-seu-carro-e-poluente-autarquias-vao-poder-cobrar-mais",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2020/06/piscinas-comunitarias.png?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-07",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "PRA tops rammed-earth walls of Chinese distillery with sail-shaped roofs",
-   "m": "China",
-   "u": "https://www.dezeen.com/2026/12/07/chunan-distillery-pra",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-07",
    "f": "lpp",
    "tema": "Mobilidade",
    "t": "Oeiras vai tirar os carros da rua de uma escola… e quer que seja só o começo",
@@ -841,17 +852,6 @@
    "u": "https://www.archdaily.com/1188494/the-black-timber-so-arquitetura-and-design",
    "img": "https://images.adsttc.com/media/images/6af4/6d3f/c23f/1f01/895a/f3d8/newsletter/the-black-timber-so-arquitetura-and-design_21.jpg?1794403714",
    "sec": "ACORES"
-  },
-  {
-   "d": "2026-11-16",
-   "f": "lpp",
-   "tema": "Habitação",
-   "t": "Acampada: das 10 reivindicações às “quatro exigências prioritárias” apresentadas a Seguro",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/16/acampada-reinvindicacoes-seguro-restauradores",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/acampadasegurorestauradores_01-300x200.jpg"
   },
   {
    "d": "2026-11-13",
