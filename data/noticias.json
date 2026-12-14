@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,177 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-14",
+   "f": "construir",
+   "tema": "Exposição",
+   "t": "Galinheiras em destaque na exposição sobre o futuro do Norte de Lisboa",
+   "m": "",
+   "u": "https://construir.pt/2026/12/14/galinheiras-em-destaque-na-exposicao-sobre-o-futuro-do-norte-de-lisboa",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/Futuro-Galinheiras-300x170.png"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "lpp",
+   "tema": "Habitação",
+   "t": "A tarde em que o direito à habitação voltou às ruas",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/14/marcha-direito-habitacao-lisboa-acampada",
+   "sec": "LVT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-14",
+   "f": "lpp",
+   "tema": "Exposição",
+   "t": "Bilhetes, postais, fotografias: o que fica “perdido” nos livros das bibliotecas de Lisboa",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/14/objectos-perdidos-livros-bibliotecas-lisboa",
+   "sec": "LVT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-14",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Jovens sem casa própria crescem em Portugal ao triplo do ritmo da Europa",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/14/jovens-sem-casa-propria-cresce-em-portugal-ao-triplo-do-ritmo-da-europa",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-14",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Quando o investimento cresce mais depressa do que a cidade",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/14/quando-o-investimento-cresce-mais-depressa-do-que-a-cidade",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-sines-capital-investimento65-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/14/governo-prolonga-garantia-publica-para-jovens-comprarem-casa-ate-final-de-2027",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/10/cropped-41424520-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "eco",
+   "tema": "Mobilidade",
+   "t": "Metro de Lisboa quer ser operador da ligação ao novo aeroporto",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/14/metro-de-lisboa-quer-ser-operador-da-ligacao-ao-novo-aeroporto",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/05/cropped-metro-linha-circular35.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "“Vamos fazer obra no território de Lisboa, visto que mais ninguém a faz”",
+   "m": "",
+   "u": "https://eco.sapo.pt/entrevista/vamos-fazer-obra-no-territorio-de-lisboa-visto-que-mais-ninguem-a-faz",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/11/cropped-francisco-rocha-goncalves04.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Vai comprar casa ou outros bens num leilão judicial? Há novas regras",
+   "m": "",
+   "u": "https://eco.sapo.pt/descodificador/vai-comprar-casa-ou-outros-bens-num-leilao-judicial-ha-novas-regras",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/10/cropped-ricardo-resende-rwrmmcf2qku-unsplash.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Woods + Dangaran embeds Moccasin Flats house into rugged desert site",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-14",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "PES Architects uses a palette of copper and spruce for concert hall in Finland",
+   "m": "Finlândia",
+   "u": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/turku-music-centre-fuuga-pes-architects-finland-architecture-public-leisure_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The best architecture of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/14/best-architecture-2026-review",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/06/titlis-tower-herzog-de-meuron-switzerland-infrastructure-renovations-public-leisure_dezeen_2364_sq-411x411.jpg"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "dezeen",
+   "tema": "Exposição",
+   "t": "Make Room exhibition stresses \"scale and realities of youth homelessness\" in London",
+   "m": "Inglaterra",
+   "u": "https://www.dezeen.com/2026/12/14/make-room-exhibition-new-horizon-youth-centre",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/make-room-exhibition-london-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "inst",
+   "tema": "Actualidade",
+   "t": "Projeto LIFE Plan4Cold – Comunidade de Prática Local (LCoP) do Município de Évora",
+   "m": "",
+   "u": "https://www.ordemdosarquitectos.org/noticias/noticia-projeto-life",
+   "sec": "ALT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-14",
+   "f": "inst",
+   "tema": "Actualidade",
+   "t": "Apresentação Oficial da Programação de Évora27",
+   "m": "",
+   "u": "https://www.ordemdosarquitectos.org/noticias/noticia-programacao-evora27",
+   "sec": "ALT",
+   "auto": true,
+   "img": "https://ordemdosarquitectos.org/backend/uploads/small_Evora27_programacao_FOTO_EVORA_27_f3730ca926.jpg"
+  },
+  {
+   "d": "2026-12-14",
+   "f": "inst",
+   "tema": "Património",
+   "t": "40.º Aniversário da Classificação do Centro Histórico de Évora como Património Mundial",
+   "m": "",
+   "u": "https://www.ordemdosarquitectos.org/noticias/noticia-evora-40anos-patrimonio-mundial",
+   "sec": "ALT",
+   "auto": true,
+   "img": "https://ordemdosarquitectos.org/backend/uploads/small_40_anos_UNESCO_FOTO_CMEVORA_8fb2544de6.jfif"
+  },
   {
    "d": "2026-12-13",
    "f": "lpp",
@@ -243,17 +414,6 @@
   },
   {
    "d": "2026-12-10",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Câmara de Abrantes promete apoio a data center de cinco mil milhões de euros",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/10/camara-de-abrantes-promete-apoio-a-data-center-de-cinco-mil-milhoes-de-euros",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-captura-de-ecra-2026-12-09-163558-1.png?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-10",
    "f": "dezeen",
    "tema": "Actualidade",
    "t": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
@@ -339,27 +499,6 @@
   },
   {
    "d": "2026-12-09",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Teve um filho e mudou de casa? Perde desconto no IMT se comprou antes de agosto de 2024",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/09/teve-um-filho-e-mudou-de-casa-perde-desconto-no-imt-se-comprou-antes-de-agosto-de-2024",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2020/07/cropped-financcca7as01-2.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-09",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "“Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu”",
-   "m": "",
-   "u": "https://eco.sapo.pt/entrevista/limpamos-40-do-alojamento-local-e-o-ponteiro-da-habitacao-nao-mexeu",
-   "sec": "NAC",
-   "auto": true
-  },
-  {
-   "d": "2026-12-09",
    "f": "dezeen",
    "tema": "Obra",
    "t": "Dialog wraps Vancouver building in mass-timber exoskeleton",
@@ -392,28 +531,6 @@
    "img": "https://static-2026.dezeen.com/uploads/2026/12/kingdom-tower-riyadh-houthi-strike-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
-   "d": "2026-12-09",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Muir Architecture designs Melbourne home to be \"viewed through the adjacent landscape\"",
-   "m": "Austrália",
-   "u": "https://www.dezeen.com/2026/12/09/muir-architecture-bruce-street-house-melbourne-australia",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/muir-architecture-bruce-street-house-melbourne-australia_dezeen_1704_col_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-09",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Câmara de Lisboa aprova novo regulamento das Lojas com História com dois níveis de distinção",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/09/camara-de-lisboa-aprova-novo-regulamento-das-lojas-com-historia-com-dois-niveis-de-distincao",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/01/cropped-6p1a5532.jpg?w=300&fit=crop"
-  },
-  {
    "d": "2026-12-08",
    "f": "lpp",
    "tema": "Mobilidade",
@@ -423,48 +540,6 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/carrisnovaslinhaselectrico-300x200.jpg"
-  },
-  {
-   "d": "2026-12-08",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Incerteza na habitação paira sobre senhorios, inquilinos e proprietários em 2027",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/08/incerteza-na-habitacao-paira-sobre-senhorios-inquilinos-e-proprietarios-em-2027",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc2024080743361328826a5105.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-08",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Shigeo Takizawa Architects designs minimalist Japanese home to have a \"sense of depth and expansiveness\"",
-   "m": "Japão",
-   "u": "https://www.dezeen.com/2026/12/08/shigeo-takizawa-architects-minimalist-japanese-kitamoto",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/11/house-in-kitamoto-Shigeo-Takizawa-Architects_dezeen_2364_col_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-08",
-   "f": "dezeen",
-   "tema": "Exposição",
-   "t": "Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective",
-   "m": "França",
-   "u": "https://www.dezeen.com/2026/12/08/shigeru-bans-building-better-world",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-08",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project",
-   "m": "Eslovénia",
-   "u": "https://www.dezeen.com/2026/12/08/medprostor-interview-20x20-francine-houbine",
-   "sec": "INT",
-   "auto": true
   },
   {
    "d": "2026-12-08",
@@ -487,17 +562,6 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/arroiosinvestimentos_01-300x200.jpg"
-  },
-  {
-   "d": "2026-12-07",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Doações de casas a filhos ficam isentas de imposto a partir dos 60 anos",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/07/doacoes-de-casas-a-filhos-ficam-isentas-de-imposto-a-partir-dos-60-anos",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-doc2025080645445292-ps05544.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-07",
@@ -737,17 +801,6 @@
   },
   {
    "d": "2026-11-23",
-   "f": "lpp",
-   "tema": "Habitação",
-   "t": "10 terrenos, quase 60 milhões de euros: CML vende propriedade municipal, acção popular tenta travar",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/23/lisboa-hasta-publica-terrenos-municipais-accao-popular",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/cmlhastapublicaterranos_01-300x200.jpg"
-  },
-  {
-   "d": "2026-11-23",
    "f": "inst",
    "tema": "Actualidade",
    "t": "Nova equipa de continuidade e renovação da SRMAD",
@@ -810,17 +863,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://backoffice.construir.pt/app/uploads/2026/11/Screenshot-2026-11-19-162255_edited-300x170.png"
-  },
-  {
-   "d": "2026-11-19",
-   "f": "lpp",
-   "tema": "Cidadania",
-   "t": "Quatro relatórios, um ano na gaveta: CML não divulgou auditorias aos elevadores históricos de Lisboa",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/19/relatorios-gloria-elevadores-carris",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/relatoriosgloria_01-300x200.jpg"
   },
   {
    "d": "2026-11-18",
