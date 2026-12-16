@@ -1,6 +1,7 @@
-2026-12-16 01:21 UTC
+2026-12-16 16:06 UTC
 Encomenda: 18 fichas na listagem
-  nova notícia (Construir): 2026-12-15 Quinta de São Bento prevê 146 habitações com obra a arrancar em 2027 | imagem
+  nova notícia (Construir): 2026-12-16 Fundação Abel e João de Lacerda convida cinco ateliers para ‘pensar’ novo museu | imagem
+  nova notícia (Construir): 2026-12-16 Openbook conquista três prémios nos Archello Awards 2026 | sem imagem
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
@@ -26,9 +27,9 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-21 A acampada persiste no Rossio: “Vamos construir isto como se fosse uma cidade que é nossa” | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-20 Polícia termina com a acampada no Rossio durante a terceira noite | imagem
-  nova notícia (ECO): 2026-12-15 Barraqueiro alia-se à Mota-Engil para disputar Metro do Porto com franceses e israelitas | imagem
-  nova notícia (ECO): 2026-12-15 Rendas e alunos sem aulas, o mapa que liga duas crises | imagem
-  nova notícia (ECO): 2026-12-15 Velocidade, seguro, bloqueio remoto e teste anti álcool. As novas regras para trotinetes no Porto | imagem
+  nova notícia (ECO): 2026-12-16 Fisco alerta que isenção de mais-valias para quem trabalha em casa pode beneficiar alojamento local | imagem
+  nova notícia (ECO): 2026-12-10 Construir casa nova ficou 7,5% mais caro. Subida do preço dos materiais já supera mão-de-obra | imagem
+  nova notícia (ECO): 2026-12-10 Mais de 2.000 famílias pagam renda de cinco euros em Lisboa | imagem
   nova notícia (ECO): 2026-12-09 Teve um filho e mudou de casa? Perde desconto no IMT se comprou antes de agosto de 2024 | imagem
   nova notícia (ECO): 2026-12-09 “Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu” | sem imagem
   nova notícia (ECO): 2026-12-08 Incerteza na habitação paira sobre senhorios, inquilinos e proprietários em 2027 | imagem
@@ -61,10 +62,15 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Dezeen): 2026-12-15 Architecture and design groups ask New York state to support AI transparency | imagem
-  nova notícia (Dezeen): 2026-12-15 Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper | imagem
-  nova notícia (Dezeen): 2026-12-15 Dubai's oldest standing building reopens after "almost invisible" restoration | imagem
-  nova notícia (Dezeen): 2026-12-15 Heatherwick's Humanise campaign releases spoof "Bland Bloc" Christmas toy advert | sem imagem
+  nova notícia (Dezeen): 2026-12-16 OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters | imagem
+  nova notícia (Dezeen): 2026-12-16 "Playing GTA VI has made me think more inquisitively about how I move through my own city" | imagem
+  nova notícia (Dezeen): 2026-12-16 The top 10 skyscrapers of 2026 | imagem
+  nova notícia (Dezeen): 2026-12-16 Eleven "wonderfully rich and varied" structures in the UK now eligible for heritage listing | imagem
+  nova notícia (Dezeen): 2026-12-16 HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics | imagem
+  nova notícia (Dezeen): 2026-12-10 Tod Williams and Billie Tsien win AIA Gold Medal for "enduring civic impact" | sem imagem
+  nova notícia (Dezeen): 2026-12-09 Dialog wraps Vancouver building in mass-timber exoskeleton | imagem
+  nova notícia (Dezeen): 2026-12-09 Curving glass walls wrap minimalist cafe on Chinese lake by LZA | imagem
+  nova notícia (Dezeen): 2026-12-09 Kingdom Tower in Riyadh damaged by Houthi strike | imagem
   nova notícia (Dezeen): 2026-12-09 Muir Architecture designs Melbourne home to be "viewed through the adjacent landscape" | imagem
   nova notícia (Dezeen): 2026-12-08 Shigeo Takizawa Architects designs minimalist Japanese home to have a "sense of depth and expansiveness" | imagem
   nova notícia (Dezeen): 2026-12-08 Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective | sem imagem
@@ -76,24 +82,16 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-07 Pressures of AI will "make those who are truly creative more valuable" says Norman Foster | sem imagem
   nova notícia (Dezeen): 2026-12-06 Architecture for London introduces double-height living space into renovated London terrace | imagem
   nova notícia (Dezeen): 2026-12-06 Six inside-out buildings that lay bare their bones | sem imagem
-  nova notícia (Dezeen): 2026-12-06 Serie Architects arranges Singapore science park around lofty glulam-enclosed plaza | sem imagem
-  nova notícia (Dezeen): 2026-12-05 Kengo Kuma & Associates’ pyramidal bathhouse opens on Copenhagen waterfront | imagem
-  nova notícia (Dezeen): 2026-12-04 Steel columns and Japanese cedar form two-tone home in Gifu | imagem
-  nova notícia (Dezeen): 2026-12-03 Hanh Nguyen and Simon Sun design home in Vietnam for "continuous reconfiguration" | imagem
-  nova notícia (Dezeen): 2026-12-03 Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years | sem imagem
-  nova notícia (institucional): 2026-12-15 Prémio Maria José Estanco, 2.ª edição, 2027 Chamada à submissão de candidaturas | imagem
-  nova notícia (institucional): 2026-12-15 Manuel Nicolau Costa Brandão (1942-2026) | sem imagem
-Concursos: 0 novos, 10 no total. Notícias: 71 novas, 134 no total.
+Concursos: 0 novos, 10 no total. Notícias: 70 novas, 136 no total.
 Dados gravados.
-Fotógrafos (Divisare): 94 na lista de Portugal
-Fotógrafos: 94 gravados, 94 com obras publicadas.
+Fotógrafos: lista de 2026-12-16, ainda com menos de uma semana.
 
-SILUC 2026-12-16 01:24 UTC
-  a ler alterações e regulamentação de 272 diplomas
-  relações: 100 de 272
-  relações: 200 de 272
-  alterações e regulamentação lidas em 272 diplomas (0 falhas)
-  1840 fichas recebidas de 1840
-  1840 diplomas em 7 temas gravados (272 novos ou alterados)
+SILUC 2026-12-16 16:06 UTC
+  a ler alterações e regulamentação de 275 diplomas
+  relações: 100 de 275
+  relações: 200 de 275
+  alterações e regulamentação lidas em 275 diplomas (0 falhas)
+  1841 fichas recebidas de 1841
+  1841 diplomas em 7 temas gravados (4 novos ou alterados)
 Bolsa de emprego: 50 de 50 ofertas lidas em 10 páginas
-Bolsa de emprego: 50 ofertas em vigor gravadas
+Bolsa de emprego: sem alterações

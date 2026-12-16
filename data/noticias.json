@@ -38,6 +38,93 @@
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
   {
+   "d": "2026-12-16",
+   "f": "construir",
+   "tema": "Concurso",
+   "t": "Fundação Abel e João de Lacerda convida cinco ateliers para ‘pensar’ novo museu",
+   "m": "",
+   "u": "https://construir.pt/2026/12/16/fundacao-abel-e-joao-de-lacerda-convida-cinco-ateliers-para-pensar-novo-museu",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/Hangar-Museu-Caramulo-300x170.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "construir",
+   "tema": "Prémio",
+   "t": "Openbook conquista três prémios nos Archello Awards 2026",
+   "m": "Porto",
+   "u": "https://construir.pt/2026/12/16/openbook-conquista-tres-premios-nos-archello-awards-2026",
+   "sec": "NORTE",
+   "auto": true
+  },
+  {
+   "d": "2026-12-16",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Fisco alerta que isenção de mais-valias para quem trabalha em casa pode beneficiar alojamento local",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/16/fisco-alerta-que-isencao-de-mais-valias-para-quem-trabalha-em-casa-pode-beneficiar-alojamento-local",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc2024080743361328826a5105.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Habitação",
+   "t": "OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters",
+   "m": "Eslovénia",
+   "u": "https://www.dezeen.com/2026/12/16/housing-on-the-marshes-ofis-architects",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/housing-on-the-marshes-ofis-architects-architecture-slovenia-residential-miran-kambic_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Opinião",
+   "t": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/16/playing-gta-vi-has-made-me-think-more-inquisitively-about-how-i-move-through-my-own-city",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The top 10 skyscrapers of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/07/north-tower-skyscraper-chicago-som-sq_dezeen_2364_col_0-411x411.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Eleven \"wonderfully rich and varied\" structures in the UK now eligible for heritage listing",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/16/twentieth-century-society-coming-of-age",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/twentieth-century-society-coming-of-age-list-sq_dezeen_2364_col_1-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics",
+   "m": "China",
+   "u": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq-1024x1024.jpg"
+  },
+  {
    "d": "2026-12-15",
    "f": "construir",
    "tema": "Habitação",
@@ -416,16 +503,6 @@
   },
   {
    "d": "2026-12-11",
-   "f": "eco",
-   "tema": "Urbanismo",
-   "t": "PDM de Albufeira suspenso para dessalinizadora do Algarve avançar",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/11/pdm-de-albufeira-suspenso-para-dessalinizadora-do-algarve-avancar",
-   "sec": "NAC",
-   "auto": true
-  },
-  {
-   "d": "2026-12-11",
    "f": "dezeen",
    "tema": "Actualidade",
    "t": "Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design",
@@ -497,59 +574,6 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-sq_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf",
-   "m": "Reino Unido",
-   "u": "https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "PUP Architects designs Devon cabin to feel like \"a well-made coat\"",
-   "m": "Reino Unido",
-   "u": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/ringmore-cabin-pup-architects-devon-architecture-residential_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Who is Sol Camacho? Meet the architect Humberto Campana says will shape the next 20 years",
-   "m": "Brasil",
-   "u": "https://www.dezeen.com/2026/12/10/who-is-sol-camacho-meet-the-architect-humberto-campana-says-will-shape-the-next-20-years",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Scottish Government form group to \"ensure a sustainable and flourishing future\" for Mackintosh Building",
-   "m": "Escócia",
-   "u": "https://www.dezeen.com/2026/12/10/mackintosh-building-future-scottish-government-glasgow-school-art",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2018/07/glasgow-school-art-charles-rennie-mackintosh-architecture-education-scotland_dezeen_2364_sq2-411x411.jpg"
-  },
-  {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Studio Bark designs moveable timber homes that retreat with the coast",
-   "m": "Reino Unido",
-   "u": "https://www.dezeen.com/2026/12/10/studio-bark-coastal-erosion-houses",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/studio-bark-coastal-erosion-houses-suffolk-uk-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
    "d": "2026-12-09",
