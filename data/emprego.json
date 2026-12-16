@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "v": 2,
- "total_fonte": 53,
+ "total_fonte": 50,
  "ofertas": [
   {
    "id": 4804,
@@ -365,25 +365,6 @@
    "site": ""
   },
   {
-   "id": 4779,
-   "t": "Arolla | Vaga para Arquiteto/a Júnior",
-   "ent": "Arolla, Lda.",
-   "loc": "Rua Garrett nº 19, 3º D",
-   "sec": "LVT",
-   "lat": 38.71082,
-   "lng": -9.14,
-   "prazo": "2026-12-14",
-   "pub": "2026-11-17",
-   "resumo": "Procuramos Arquiteto Júnior com gosto por desenho técnico e arquitetura de interiores. O seu principal objetivo é fazer a ponte entre as equipas de design e arquitetura, realizando o projeto de execução; concebendo, documentando e orçamentando todos os aspetos dos interiores, desde os sistemas de climatização até aos azulejos, passando pelas tomadas e fichas, pelos acabamentos das paredes, pelos eletrodomésticos e…",
-   "resumo_txt": "Procuramos Arquiteto Júnior com gosto por desenho técnico e arquitetura de interiores. O seu principal objetivo é fazer a ponte entre as equipas de design e arquitetura, realizando o projeto de execução; concebendo, documentando e orçamentando todos os aspetos dos interiores, desde os sistemas de climatização até aos azulejos, passando pelas tomadas e fichas, pelos acabamentos das paredes, pelos eletrodomésticos e cozinhas, até aos roupeiros e à iluminação.",
-   "descricao": "Na Arolla, o nosso objetivo é construir espaços bonitos sem deixar rasto. A nossa solução de construção inovadora, baseada num sistema exclusivo de madeira maciça, proporciona casas intuitivas e concebidas à medida, numa proposta «chave na mão» para cada um dos seus clientes. A nossa abordagem revolucionária permite-nos assumir o controlo de todo o processo de construção, o que significa que os nossos clientes podem confiar de que cumpriremos o prometido",
-   "funcoes": "Somos uma empresa de desenho, produção e construção de casas em madeira de luxo. Estamos a formar as equipas que irão criar estas casas, que incorporam o que há de mais recente em design e tecnologia modernos, com uma sede em Lisboa para as equipas de design e suporte e uma unidade de produção em Setúbal para as equipas de fábrica e construção civil.",
-   "requisitos": "• Conhecimentos de ArchiCAD - Conhecimentos sobre design de mobiliário, processos de fabrico e seleção de materiais - Proficiência em software CAD e ferramentas de modelação 3D - Atenção aos detalhes e criatividade - Inglês fluente (obrigatório) - Gosto pela contrução e pela madeira",
-   "email": "human.resources@arolla.pt",
-   "entrevista": "213421476",
-   "site": "https://www.arolla.pt/"
-  },
-  {
    "id": 4778,
    "t": "Arquiteto(a) Sénior - Leiria",
    "ent": "Guerra e Maurício - Arquitetos Associados",
@@ -726,25 +707,6 @@
    "site": ""
   },
   {
-   "id": 4714,
-   "t": "Arquiteto(a) Júnior / Estagiário(a) - Viana do Castelo",
-   "ent": "Arquitecto independente",
-   "loc": "VIANA DO CASTELO",
-   "sec": "NORTE",
-   "lat": 41.6947,
-   "lng": -8.82444,
-   "prazo": "2026-12-14",
-   "pub": "2026-10-15",
-   "resumo": "Atelier brunovazsousaarq, com sede em Viana do Castelo, procura para colaborar Arquiteto(a) Júnior / Estagiário(a) elegível para medida/estágio IEFP. Possível oferta de estágio profissional para a admissão à profissão.",
-   "resumo_txt": "Atelier brunovazsousaarq, com sede em Viana do Castelo, procura para colaborar Arquiteto(a) Júnior / Estagiário(a) elegível para medida/estágio IEFP. Possível oferta de estágio profissional para a admissão à profissão.",
-   "descricao": "Pretende-se um jovem colega que seja organizado e que tenha vontade de aprender numa equipa dinâmica e diversificada, para elaboração de trabalhos nas várias fases de projeto.",
-   "funcoes": "",
-   "requisitos": "Ferramentas: Cad 2d/3d, Revit, Sketchup, Twinmotion.\n\nRemuneração de acordo com experiência.",
-   "email": "brunovazsousaarq@gmail.com",
-   "entrevista": "965642620",
-   "site": "https://www.brunovazsousaarq.com/"
-  },
-  {
    "id": 4703,
    "t": "Sener | Senior Architect Data Center Projects",
    "ent": "SENER",
@@ -838,25 +800,6 @@
    "email": "marta.rafael@marsolve.net",
    "entrevista": "Marta Rafael",
    "site": "https://marsolve.net/"
-  },
-  {
-   "id": 4559,
-   "t": "Arquiteto/a",
-   "ent": "A2 arquitetura & engenharia",
-   "loc": "Monção",
-   "sec": "NORTE",
-   "lat": 42.07862,
-   "lng": -8.48122,
-   "prazo": "2026-12-14",
-   "pub": "2026-07-24",
-   "resumo": "A A2 Arquitetura & Engenharia, sediada em Monção, pretende reforçar a sua equipa com a contratação de um(a) Arquiteto(a), para integração imediata.",
-   "resumo_txt": "A A2 Arquitetura & Engenharia, sediada em Monção, pretende reforçar a sua equipa com a contratação de um(a) Arquiteto(a), para integração imediata.",
-   "descricao": "Procuramos um profissional dinâmico, responsável e com gosto pelo desenvolvimento de projetos de arquitetura, desde a fase conceptual até ao acompanhamento de obra.\n\nValorizamos candidatos com experiência em Revit (BIM), espírito de equipa, autonomia e capacidade de organização.\n\nOferecemos a oportunidade de integrar um gabinete em crescimento.\n\nDisponibilidade para trabalhar em regime presencial, em Monção, 4 dias por semana.",
-   "funcoes": "Desenvolvimento de projetos de arquitetura em todas as fases;\n\nModelação e desenvolvimento de projetos em Revit (BIM);\n\nElaboração e coordenação de peças desenhadas, peças escritas e restante documentação técnica;\n\nCompatibilização dos projetos de arquitetura com as diferentes especialidades;\n\nPreparação de processos para submissão junto das entidades competentes.",
-   "requisitos": "Mestrado em Arquitetura;\n\nInscrição em vigor como arquitecto;\n\nExperiência profissional mínima de 5 anos em desenvolvimento de projetos de arquitetura;\n\nDomínio de Revit (BIM) (fator eliminatório);\n\nBons conhecimentos de AutoCAD;\n\nConhecimentos do processo de licenciamento urbanístico e legislação aplicável;\n\nCapacidade de desenvolver projetos com autonomia;\n\nBoa capacidade de organização, gestão de prazos e atenção ao detalhe;\n\nEspírito de equipa, sentido de responsabilidade e proatividade.",
-   "email": "cterra.arq@gmail.com",
-   "entrevista": "915965837",
-   "site": ""
   },
   {
    "id": 4524,

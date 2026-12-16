@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-16",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,114 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-15",
+   "f": "construir",
+   "tema": "Habitação",
+   "t": "Quinta de São Bento prevê 146 habitações com obra a arrancar em 2027",
+   "m": "Lisboa",
+   "u": "https://construir.pt/2026/12/15/quinta-de-sao-bento-preve-146-habitacoes-em-santa-clara-com-obra-a-arrancar-em-2027",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/Lote-4_E_01_PR-300x170.jpg"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "eco",
+   "tema": "Mobilidade",
+   "t": "Barraqueiro alia-se à Mota-Engil para disputar Metro do Porto com franceses e israelitas",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/15/barraqueiro-alia-se-a-mota-engil-para-disputar-metro-do-porto-com-franceses-e-israelitas",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc2022120539953795jc-120.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Rendas e alunos sem aulas, o mapa que liga duas crises",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/15/rendas-e-alunos-sem-aulas-o-mapa-que-liga-duas-crises",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-29085493-scaled-3.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "eco",
+   "tema": "Mobilidade",
+   "t": "Velocidade, seguro, bloqueio remoto e teste anti álcool. As novas regras para trotinetes no Porto",
+   "m": "Porto",
+   "u": "https://eco.sapo.pt/2026/12/15/velocidade-seguro-bloqueio-remoto-e-teste-anti-alcool-as-novas-regras-para-trotinetes-no-porto",
+   "sec": "NORTE",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/10/cropped-amerca-trotinetes-2025-03.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Architecture and design groups ask New York state to support AI transparency",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/15/ai-transparency-coalition-new-york",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/new-york-state-capitol-sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/15/pelli-clarke-partners-the-74-terracotta-skyscraper",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/pelli-clarke-74-skyscraper-terracota-new-york_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Dubai's oldest standing building reopens after \"almost invisible\" restoration",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/al-fahidi-fort-the-lovetriangle-architecture-renovations-dubai-museum_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Heatherwick's Humanise campaign releases spoof \"Bland Bloc\" Christmas toy advert",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/15/bland-bloc-advert-humanise-heatherwick",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-15",
+   "f": "inst",
+   "tema": "Prémio",
+   "t": "Prémio Maria José Estanco, 2.ª edição, 2027 Chamada à submissão de candidaturas",
+   "m": "",
+   "u": "https://www.ordemdosarquitectos.org/noticias/PremioMJE2027_15dez26",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://ordemdosarquitectos.org/backend/uploads/small_PMJE_2027_imagem_quadrada_aa56649934.png"
+  },
+  {
+   "d": "2026-12-15",
+   "f": "inst",
+   "tema": "Actualidade",
+   "t": "Manuel Nicolau Costa Brandão (1942-2026)",
+   "m": "",
+   "u": "https://www.ordemdosarquitectos.org/noticias/noticia-290",
+   "sec": "NAC",
+   "auto": true
+  },
   {
    "d": "2026-12-14",
    "f": "construir",
@@ -381,39 +489,6 @@
   },
   {
    "d": "2026-12-10",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Construir casa nova ficou 7,5% mais caro. Subida do preço dos materiais já supera mão-de-obra",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/10/construir-casa-nova-ficou-75-mais-caro-subida-do-preco-dos-materiais-ja-supera-mao-de-obra",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/05/cropped-doc2026030546694539es2220260217.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-10",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Mais de 2.000 famílias pagam renda de cinco euros em Lisboa",
-   "m": "Lisboa",
-   "u": "https://eco.sapo.pt/2026/12/10/mais-de-2-000-familias-pagam-renda-de-cinco-euros-em-lisboa",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/09/cropped-doc2024013142247630acotrim29-01-2024-13.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-10",
-   "f": "eco",
-   "tema": "Mobilidade",
-   "t": "Futura estação de Metro em Lisboa vai ter ligação pedonal ao Jardim da Estrela",
-   "m": "Lisboa",
-   "u": "https://eco.sapo.pt/2026/12/10/futura-estacao-de-metro-em-lisboa-vai-ter-ligacao-pedonal-ao-jardim-da-estrela",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-42080829-1-scaled-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-10",
    "f": "dezeen",
    "tema": "Actualidade",
    "t": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
@@ -477,16 +552,6 @@
    "img": "https://static-2026.dezeen.com/uploads/2026/12/studio-bark-coastal-erosion-houses-suffolk-uk-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Tod Williams and Billie Tsien win AIA Gold Medal for \"enduring civic impact\"",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien",
-   "sec": "INT",
-   "auto": true
-  },
-  {
    "d": "2026-12-09",
    "f": "construir",
    "tema": "Habitação",
@@ -496,39 +561,6 @@
    "sec": "CENTRO",
    "auto": true,
    "img": "https://backoffice.construir.pt/app/uploads/2026/12/view_07-300x170.jpg"
-  },
-  {
-   "d": "2026-12-09",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Dialog wraps Vancouver building in mass-timber exoskeleton",
-   "m": "Canadá",
-   "u": "https://www.dezeen.com/2026/12/09/dialog-the-hive-vancouver-mass-timber-exoskeleton",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/dialog-the-hive-vancouver-mass-timber-office_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-09",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Curving glass walls wrap minimalist cafe on Chinese lake by LZA",
-   "m": "China",
-   "u": "https://www.dezeen.com/2026/12/09/lza-luner-coffee-cafe-pavilion-china",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/lza-luner-coffee-cafe-pavilion-china-sq2_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-09",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Kingdom Tower in Riyadh damaged by Houthi strike",
-   "m": "Arábia Saudita",
-   "u": "https://www.dezeen.com/2026/12/09/kingdom-tower-riyadh-houthi-strike",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/kingdom-tower-riyadh-houthi-strike-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
    "d": "2026-12-08",

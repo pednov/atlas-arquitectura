@@ -1,6 +1,6 @@
-2026-12-14 22:54 UTC
+2026-12-16 01:21 UTC
 Encomenda: 18 fichas na listagem
-  nova notícia (Construir): 2026-12-14 Galinheiras em destaque na exposição sobre o futuro do Norte de Lisboa | imagem
+  nova notícia (Construir): 2026-12-15 Quinta de São Bento prevê 146 habitações com obra a arrancar em 2027 | imagem
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
@@ -13,8 +13,8 @@ Encomenda: 18 fichas na listagem
 ArchDaily: 26 obras na página de Portugal
   excluída (Lisboa Para Pessoas): Prédio devoluto à venda por 6,9 milhões foi “okupado” na Rua dos Fanqueiros
   excluída (Lisboa Para Pessoas): Tempestade Charles em Lisboa esta quarta-feira. O que esperar?
-  nova notícia (Lisboa Para Pessoas): 2026-12-14 A tarde em que o direito à habitação voltou às ruas | sem imagem
-  nova notícia (Lisboa Para Pessoas): 2026-12-14 Bilhetes, postais, fotografias: o que fica “perdido” nos livros das bibliotecas de Lisboa | sem imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-23 10 terrenos, quase 60 milhões de euros: CML vende propriedade municipal, acção popular tenta travar | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-19 Quatro relatórios, um ano na gaveta: CML não divulgou auditorias aos elevadores históricos de Lisboa | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-16 Acampada: das 10 reivindicações às “quatro exigências prioritárias” apresentadas a Seguro | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-12 O fim da paciência | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-03 Isto ainda é sobre casas para viver | imagem
@@ -26,12 +26,13 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-21 A acampada persiste no Rossio: “Vamos construir isto como se fosse uma cidade que é nossa” | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-20 Polícia termina com a acampada no Rossio durante a terceira noite | imagem
-  nova notícia (ECO): 2026-12-14 Jovens sem casa própria crescem em Portugal ao triplo do ritmo da Europa | sem imagem
-  nova notícia (ECO): 2026-12-14 Quando o investimento cresce mais depressa do que a cidade | imagem
-  nova notícia (ECO): 2026-12-14 Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027 | imagem
-  nova notícia (ECO): 2026-12-14 Metro de Lisboa quer ser operador da ligação ao novo aeroporto | imagem
-  nova notícia (ECO): 2026-12-14 “Vamos fazer obra no território de Lisboa, visto que mais ninguém a faz” | imagem
-  nova notícia (ECO): 2026-12-14 Vai comprar casa ou outros bens num leilão judicial? Há novas regras | imagem
+  nova notícia (ECO): 2026-12-15 Barraqueiro alia-se à Mota-Engil para disputar Metro do Porto com franceses e israelitas | imagem
+  nova notícia (ECO): 2026-12-15 Rendas e alunos sem aulas, o mapa que liga duas crises | imagem
+  nova notícia (ECO): 2026-12-15 Velocidade, seguro, bloqueio remoto e teste anti álcool. As novas regras para trotinetes no Porto | imagem
+  nova notícia (ECO): 2026-12-09 Teve um filho e mudou de casa? Perde desconto no IMT se comprou antes de agosto de 2024 | imagem
+  nova notícia (ECO): 2026-12-09 “Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu” | sem imagem
+  nova notícia (ECO): 2026-12-08 Incerteza na habitação paira sobre senhorios, inquilinos e proprietários em 2027 | imagem
+  nova notícia (ECO): 2026-12-07 Doações de casas a filhos ficam isentas de imposto a partir dos 60 anos | imagem
   nova notícia (ECO): 2026-12-05 Contabilistas pedem que Autoridade Tributária esclareça como ficará IRS das rendas | sem imagem
   nova notícia (ECO): 2026-12-04 Um em cada cinco fogos de habitação municipal precisa de obras | imagem
   nova notícia (ECO): 2026-12-04 Câmara de Lisboa mantém hasta pública de terrenos municipais e invoca “legitimidade para o fazer” | imagem
@@ -40,14 +41,13 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (ECO): 2026-11-30 “Precisamos de estabilidade, porque sem capital não há habitação” | sem imagem
   nova notícia (ECO): 2026-11-30 Prestação da casa agrava-se em dezembro para o valor mais alto em dois anos | imagem
   nova notícia (ECO): 2026-11-25 Fica em casa. Edifício da Zara no Rossio adquirido pela família Ortega por mais de 100 milhões de euros | imagem
-  nova notícia (ECO): 2026-11-25 Portugal é o segundo país da UE onde preço das casas mais subiu | imagem
   nova notícia (Arquitectura Viva): 2026-10-09 Premios COAM 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-08 El Museo Goya de Zaragoza reabre sus puertas con la exposición ‘Solo Goya. El arte de ver’ | imagem
   nova notícia (Arquitectura Viva): 2026-10-06 Pilar Albarracín, Premio Nacional de Artes Plásticas 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Georgia O’Keeffe en el Detroit Institute of Arts | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Geoffrey Bawa en el Museo Vitra | imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Charlotte Perriand en la Fundación Miró | imagem
-  nova notícia (Arquitectura Viva): 2026-10-01 Capricho Goyesco | imagem
+  nova notícia (Arquitectura Viva): 2026-10-01 Capricho goyesco | imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Inauguración del Museo Goya en Zaragoza | imagem
   nova notícia (Arquitectura Viva): 2026-10-01 Memorias: Paredes Pedrosa | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-01 El gran interpelador | imagem
@@ -61,10 +61,14 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Dezeen): 2026-12-14 Woods + Dangaran embeds Moccasin Flats house into rugged desert site | sem imagem
-  nova notícia (Dezeen): 2026-12-14 PES Architects uses a palette of copper and spruce for concert hall in Finland | imagem
-  nova notícia (Dezeen): 2026-12-14 The best architecture of 2026 | imagem
-  nova notícia (Dezeen): 2026-12-14 Make Room exhibition stresses "scale and realities of youth homelessness" in London | imagem
+  nova notícia (Dezeen): 2026-12-15 Architecture and design groups ask New York state to support AI transparency | imagem
+  nova notícia (Dezeen): 2026-12-15 Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper | imagem
+  nova notícia (Dezeen): 2026-12-15 Dubai's oldest standing building reopens after "almost invisible" restoration | imagem
+  nova notícia (Dezeen): 2026-12-15 Heatherwick's Humanise campaign releases spoof "Bland Bloc" Christmas toy advert | sem imagem
+  nova notícia (Dezeen): 2026-12-09 Muir Architecture designs Melbourne home to be "viewed through the adjacent landscape" | imagem
+  nova notícia (Dezeen): 2026-12-08 Shigeo Takizawa Architects designs minimalist Japanese home to have a "sense of depth and expansiveness" | imagem
+  nova notícia (Dezeen): 2026-12-08 Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective | sem imagem
+  nova notícia (Dezeen): 2026-12-08 Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project | sem imagem
   nova notícia (Dezeen): 2026-12-07 PRA tops rammed-earth walls of Chinese distillery with sail-shaped roofs | sem imagem
   nova notícia (Dezeen): 2026-12-07 BIG designs church for Rome where the cross is "more than just a symbol" | imagem
   nova notícia (Dezeen): 2026-12-07 Norman Foster-designed skyscraper struck by drone in Riyadh | sem imagem
@@ -77,23 +81,19 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-04 Steel columns and Japanese cedar form two-tone home in Gifu | imagem
   nova notícia (Dezeen): 2026-12-03 Hanh Nguyen and Simon Sun design home in Vietnam for "continuous reconfiguration" | imagem
   nova notícia (Dezeen): 2026-12-03 Meet Tiantian Xu, Sou Fujimoto’s pick for the most influential architect of the next 20 years | sem imagem
-  nova notícia (Dezeen): 2026-12-03 Magnus Ström unveils pre-designed plans for “simpler, quicker and less expensive” architect-designed homes | imagem
-  nova notícia (Dezeen): 2026-12-02 Herzog & de Meuron completes bluff-informed Memphis Art Museum | imagem
-  nova notícia (Dezeen): 2026-12-02 Grimshaw expands biome-building legacy with Oman Botanic Garden | imagem
-  nova notícia (Dezeen): 2026-12-02 Herzog & de Meuron unveils design for Alpine hotel with chalet-inspired wings | imagem
-  nova notícia (institucional): 2026-12-14 Projeto LIFE Plan4Cold – Comunidade de Prática Local (LCoP) do Município de Évora | sem imagem
-  nova notícia (institucional): 2026-12-14 Apresentação Oficial da Programação de Évora27 | imagem
-  nova notícia (institucional): 2026-12-14 40.º Aniversário da Classificação do Centro Histórico de Évora como Património Mundial | imagem
-Concursos: 0 novos, 10 no total. Notícias: 72 novas, 131 no total.
+  nova notícia (institucional): 2026-12-15 Prémio Maria José Estanco, 2.ª edição, 2027 Chamada à submissão de candidaturas | imagem
+  nova notícia (institucional): 2026-12-15 Manuel Nicolau Costa Brandão (1942-2026) | sem imagem
+Concursos: 0 novos, 10 no total. Notícias: 71 novas, 134 no total.
 Dados gravados.
-Fotógrafos: lista de 2026-12-09, ainda com menos de uma semana.
+Fotógrafos (Divisare): 94 na lista de Portugal
+Fotógrafos: 94 gravados, 94 com obras publicadas.
 
-SILUC 2026-12-14 22:54 UTC
-  a ler alterações e regulamentação de 276 diplomas
-  relações: 100 de 276
-  relações: 200 de 276
-  alterações e regulamentação lidas em 276 diplomas (0 falhas)
+SILUC 2026-12-16 01:24 UTC
+  a ler alterações e regulamentação de 272 diplomas
+  relações: 100 de 272
+  relações: 200 de 272
+  alterações e regulamentação lidas em 272 diplomas (0 falhas)
   1840 fichas recebidas de 1840
-  1840 diplomas em 7 temas gravados (276 novos ou alterados)
-Bolsa de emprego: 53 de 53 ofertas lidas em 11 páginas
-Bolsa de emprego: 53 ofertas em vigor gravadas
+  1840 diplomas em 7 temas gravados (272 novos ou alterados)
+Bolsa de emprego: 50 de 50 ofertas lidas em 10 páginas
+Bolsa de emprego: 50 ofertas em vigor gravadas
