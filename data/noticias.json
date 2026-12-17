@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,38 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-17",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "Aric Chen steps down as director of Zaha Hadid Foundation",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/17/aric-chen-steps-down-zaha-hadid-foundation",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-17",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "AI agents could be \"completely transformative\" for architecture and construction",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/SketchUp-3D-software_dezeen_01sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-17",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Downloadable timber sauna by Tekla is intended to be \"recreated or reinterpreted\"",
+   "m": "Dinamarca",
+   "u": "https://www.dezeen.com/2026/12/17/downloadable-timber-sauna-tekla",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/tekla-sauna-tekla-mentze-ottenstein-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
   {
    "d": "2026-12-16",
    "f": "construir",
@@ -123,6 +155,48 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Novos códigos da construção e mediação avançam em janeiro",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/16/novos-codigos-da-construcao-e-mediacao-imobiliaria-aprovados-em-janeiro",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-16",
+   "f": "eco",
+   "tema": "Mobilidade",
+   "t": "Metro para Gondomar já tem avaliação ambiental favorável",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/16/nova-linha-do-metro-do-porto-para-gondomar-ja-tem-avaliacao-ambiental-favoravel",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Multi-tone masonry lends \"illusion of lightness\" to Bard College student dormitories",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/16/kpf-civilian-bard-dormitories-new-york",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/kpf-civilian-bard-residential-hall_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "inst",
+   "tema": "Actualidade",
+   "t": "Portal dos Arquitectos temporariamente indisponível.",
+   "m": "",
+   "u": "https://www.ordemdosarquitectos.org/noticias/noticia-293",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://ordemdosarquitectos.org/backend/uploads/small_site_20261216_d5da3f84d7.jpg"
   },
   {
    "d": "2026-12-15",
@@ -481,28 +555,6 @@
   },
   {
    "d": "2026-12-11",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Chega trava orçamento de Lisboa. Quais as implicações do chumbo na gestão da Câmara?",
-   "m": "",
-   "u": "https://eco.sapo.pt/descodificador/chega-trava-orcamento-de-lisboa-quais-as-implicacoes-do-chumbo-na-gestao-da-camara",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/02/cropped-plano-europeu-habitacao04-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-11",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Obras licenciadas descem pelo quinto trimestre consecutivo",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/11/obras-licenciadas-descem-pelo-quinto-trimestre-consecutivo",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/01/cropped-construction-worker-pouring-wet-concret-road-construction-site.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-11",
    "f": "dezeen",
    "tema": "Actualidade",
    "t": "Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design",
@@ -511,37 +563,6 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/09/washington-dc-skyline-general_dezeen_2364_sq-1-411x411.jpg"
-  },
-  {
-   "d": "2026-12-11",
-   "f": "dezeen",
-   "tema": "Património",
-   "t": "Foomann Architects carries out Victorian cottage revamp like a \"good car restoration\"",
-   "m": "Austrália",
-   "u": "https://www.dezeen.com/2026/12/11/foomann-architects-haines-ii",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/foomann-architects-haines-ii_dezeen_2364_col_3-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-11",
-   "f": "dezeen",
-   "tema": "Entrevista",
-   "t": "Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/11/maya-bird-murphy-jeanne-gang-20x20-interview",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-11",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "RIBA president calls out London architecture festival for all-male panel",
-   "m": "Inglaterra",
-   "u": "https://www.dezeen.com/2026/12/11/all-male-panel-share-festival",
-   "sec": "INT",
-   "auto": true
   },
   {
    "d": "2026-12-11",
@@ -563,17 +584,6 @@
    "u": "https://construir.pt/2026/12/10/o-conhecimento-que-da-forma-a-arquitectura",
    "sec": "INT",
    "auto": true
-  },
-  {
-   "d": "2026-12-10",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
-   "m": "Emirados Árabes Unidos",
-   "u": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
    "d": "2026-12-09",
