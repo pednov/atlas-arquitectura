@@ -1,4 +1,4 @@
-2026-12-17 11:47 UTC
+2026-12-18 11:27 UTC
 Encomenda: 18 fichas na listagem
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
@@ -25,14 +25,12 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-21 A acampada persiste no Rossio: “Vamos construir isto como se fosse uma cidade que é nossa” | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-20 Polícia termina com a acampada no Rossio durante a terceira noite | imagem
-  nova notícia (ECO): 2026-12-16 Novos códigos da construção e mediação avançam em janeiro | sem imagem
-  nova notícia (ECO): 2026-12-16 Metro para Gondomar já tem avaliação ambiental favorável | sem imagem
+  nova notícia (ECO): 2026-12-18 Governo vai flexibilizar construção com prédios sem garagem | sem imagem
+  nova notícia (ECO): 2026-12-11 Obras licenciadas descem pelo quinto trimestre consecutivo | sem imagem
   nova notícia (ECO): 2026-12-10 Construir casa nova ficou 7,5% mais caro | sem imagem
   nova notícia (ECO): 2026-12-10 Mais de 2.000 famílias pagam renda de cinco euros em Lisboa | sem imagem
-  nova notícia (ECO): 2026-12-09 Teve um filho e mudou de casa? Pode perder desconto no IMT | sem imagem
   nova notícia (ECO): 2026-12-09 "Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu” | sem imagem
   nova notícia (ECO): 2026-12-08 Incerteza na habitação paira sobre senhorios e inquilinos | sem imagem
-  nova notícia (ECO): 2026-12-07 Doações de casas a filhos sem imposto a partir dos 60 anos | sem imagem
   nova notícia (ECO): 2026-12-05 Contabilistas pedem esclarecimento à AT sobre IRS das rendas | sem imagem
   nova notícia (ECO): 2026-12-04 Uma em cada cinco casas municipais precisa de obras | sem imagem
   nova notícia (ECO): 2026-12-04 Câmara de Lisboa mantém hasta pública de terrenos municipais | sem imagem
@@ -59,11 +57,14 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Dezeen): 2026-12-17 Aric Chen steps down as director of Zaha Hadid Foundation | sem imagem
-  nova notícia (Dezeen): 2026-12-17 AI agents could be "completely transformative" for architecture and construction | imagem
-  nova notícia (Dezeen): 2026-12-17 Downloadable timber sauna by Tekla is intended to be "recreated or reinterpreted" | imagem
-  nova notícia (Dezeen): 2026-12-16 Multi-tone masonry lends "illusion of lightness" to Bard College student dormitories | imagem
+  nova notícia (Dezeen): 2026-12-18 The top 10 staircases of 2026 | imagem
+  nova notícia (Dezeen): 2026-12-18 Madeleine Blanchfield designs off-grid Australian home to let the land “reveal its own potential” | imagem
+  nova notícia (Dezeen): 2026-12-17 Waldorf Astoria supertall skyscraper tops out in Miami | imagem
+  nova notícia (Dezeen): 2026-12-11 Foomann Architects carries out Victorian cottage revamp like a "good car restoration" | imagem
+  nova notícia (Dezeen): 2026-12-11 Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years | sem imagem
+  nova notícia (Dezeen): 2026-12-11 RIBA president calls out London architecture festival for all-male panel | sem imagem
   nova notícia (Dezeen): 2026-12-10 Tod Williams and Billie Tsien win AIA Gold Medal for "enduring civic impact" | sem imagem
+  nova notícia (Dezeen): 2026-12-10 Frank Gehry's Guggenheim Abu Dhabi opens to the public | imagem
   nova notícia (Dezeen): 2026-12-10 Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf | sem imagem
   nova notícia (Dezeen): 2026-12-10 PUP Architects designs Devon cabin to feel like "a well-made coat" | imagem
   nova notícia (Dezeen): 2026-12-10 Who is Sol Camacho? Meet the architect Humberto Campana says will shape the next 20 years | sem imagem
@@ -76,20 +77,16 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-08 Shigeo Takizawa Architects designs minimalist Japanese home to have a "sense of depth and expansiveness" | imagem
   nova notícia (Dezeen): 2026-12-08 Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective | sem imagem
   nova notícia (Dezeen): 2026-12-08 Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project | sem imagem
-  nova notícia (Dezeen): 2026-12-07 PRA tops rammed-earth walls of Chinese distillery with sail-shaped roofs | sem imagem
-  nova notícia (Dezeen): 2026-12-07 BIG designs church for Rome where the cross is "more than just a symbol" | imagem
-  nova notícia (Dezeen): 2026-12-07 Norman Foster-designed skyscraper struck by drone in Riyadh | sem imagem
-  nova notícia (institucional): 2026-12-16 Portal dos Arquitectos temporariamente indisponível. | imagem
-Concursos: 0 novos, 10 no total. Notícias: 68 novas, 137 no total.
+Concursos: 0 novos, 10 no total. Notícias: 65 novas, 137 no total.
 Dados gravados.
 Fotógrafos: lista de 2026-12-16, ainda com menos de uma semana.
 
-SILUC 2026-12-17 11:47 UTC
-  a ler alterações e regulamentação de 280 diplomas
-  relações: 100 de 280
-  relações: 200 de 280
-  alterações e regulamentação lidas em 280 diplomas (0 falhas)
+SILUC 2026-12-18 11:27 UTC
+  a ler alterações e regulamentação de 286 diplomas
+  relações: 100 de 286
+  relações: 200 de 286
+  alterações e regulamentação lidas em 286 diplomas (0 falhas)
   1841 fichas recebidas de 1841
-  1841 diplomas em 7 temas gravados (280 novos ou alterados)
-Bolsa de emprego: 54 de 54 ofertas lidas em 11 páginas
-Bolsa de emprego: 54 ofertas em vigor gravadas
+  1841 diplomas em 7 temas gravados (286 novos ou alterados)
+Bolsa de emprego: 53 de 53 ofertas lidas em 11 páginas
+Bolsa de emprego: 53 ofertas em vigor gravadas

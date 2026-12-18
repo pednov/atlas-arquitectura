@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "v": 2,
- "total_fonte": 54,
+ "total_fonte": 53,
  "ofertas": [
   {
    "id": 4809,
@@ -401,25 +401,6 @@
    "email": "careers@goncalosilva.pt",
    "entrevista": "Arq. Nuno Antunes.",
    "site": "http://www.goncalosilva.pt"
-  },
-  {
-   "id": 4781,
-   "t": "Pardal Monteiro Arquitectos | Vaga para Arquiteto/a Estagiário/a ou Arquiteto/a início de carreira",
-   "ent": "Pardal Monteiro Arquitectos  Lda.",
-   "loc": "Lisboa",
-   "sec": "LVT",
-   "lat": 38.71715,
-   "lng": -9.16121,
-   "prazo": "2026-12-17",
-   "pub": "2026-11-17",
-   "resumo": "Procuramos Arquiteta(o) ou arquiteta(o) de interiores, para estágio ou emprego jovem, com hipótese de continuação.",
-   "resumo_txt": "Procuramos Arquiteta(o) ou arquiteta(o) de interiores, para estágio ou emprego jovem, com hipótese de continuação.",
-   "descricao": "Hipotese de Integração em equipa dinâmica e com uma diversidade grande de trabalhos Damos preferencia a experiência BIM e 3D Pedimos que o curriculum mencione: - Data de Nascimento - Data de fomação - Universidade - Média de curso - Nota de Mestrado e orientador/a - Experiência informática 2D e 3D Bim - Se tem hipótese de estágio IEFP",
-   "funcoes": "Arquiteto",
-   "requisitos": "Curso Completo de arquitetura ou arquitetura de interiores",
-   "email": "Geral@pardalmonteiro.com",
-   "entrevista": "João Pardal Monteiro",
-   "site": "https://pardalmonteiro.com/"
   },
   {
    "id": 4780,
