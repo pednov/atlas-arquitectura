@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "v": 2,
- "total_fonte": 53,
+ "total_fonte": 51,
  "ofertas": [
   {
    "id": 4809,
@@ -346,25 +346,6 @@
    "site": ""
   },
   {
-   "id": 4788,
-   "t": "Arolla | Vaga para Arquiteto/a Júnior",
-   "ent": "Arolla",
-   "loc": "Rua Garrett nº 19, 3º D",
-   "sec": "LVT",
-   "lat": 38.71078,
-   "lng": -9.13995,
-   "prazo": "2026-12-18",
-   "pub": "2026-11-23",
-   "resumo": "Procuramos Arquiteto/a Júnior para colaboração a tempo inteiro, com participação em estudos prévios, licenciamento, projeto de execução e preparação de elementos gráficos e técnicos.",
-   "resumo_txt": "Procuramos Arquiteto/a Júnior para colaboração a tempo inteiro, com participação em estudos prévios, licenciamento, projeto de execução e preparação de elementos gráficos e técnicos.",
-   "descricao": "A Arolla procura Arquiteto/a Júnior para integrar a equipa no Chiado. Procuramos um perfil dinâmico, rigoroso e com interesse em desenvolver projetos de arquitetura em diferentes fases. Experiência em Archicad e metodologia BIM é requisito obrigatório.",
-   "funcoes": "• Desenvolvimento de peças desenhadas e modelos em Archicad/BIM; - Apoio em estudos prévios, licenciamento e projetos de execução; - Preparação e organização de elementos gráficos e técnicos; - Compatibilização da arquitetura com os projetos de especialidades; - Apoio na produção de imagens, apresentações e documentação de projeto; - Participação na coordenação e acompanhamento dos trabalhos em curso.",
-   "requisitos": "• Formação superior em Arquitetura; - Experiência em Archicad; - Conhecimentos sólidos de metodologia BIM; - Boa capacidade de representação gráfica e organização; - Sentido de responsabilidade, rigor e capacidade de trabalho em equipa; - Disponibilidade para trabalho presencial no Chiado; - Fluente em inglês.",
-   "email": "human.resources@arolla.pt",
-   "entrevista": "213421476",
-   "site": "https://www.arolla.pt/"
-  },
-  {
    "id": 4787,
    "t": "Arquiteto(a) estagiário(a)",
    "ent": "tela",
@@ -401,25 +382,6 @@
    "email": "careers@goncalosilva.pt",
    "entrevista": "Arq. Nuno Antunes.",
    "site": "http://www.goncalosilva.pt"
-  },
-  {
-   "id": 4780,
-   "t": "ARQUITETO(A) JÚNIOR - Covilhã",
-   "ent": "Guerreiro & Teófilo, Lda.",
-   "loc": "Edifício Park Decor, Parque Industrial do Canhoso, Piso 0, Estabelecimento 4",
-   "sec": "CENTRO",
-   "lat": 40.29066,
-   "lng": -7.48363,
-   "prazo": "2026-12-18",
-   "pub": "2026-11-17",
-   "resumo": "A Guerreiro & Teófilo procura um(a) Arquiteto(a) Júnior para integrar a sua equipa de projeto, com vontade de aprender, desenvolver competências e participar de forma ativa na conceção e desenvolvimento de projetos de arquitetura em diferentes escalas e áreas de intervenção.",
-   "resumo_txt": "A Guerreiro & Teófilo procura um(a) Arquiteto(a) Júnior para integrar a sua equipa de projeto, com vontade de aprender, desenvolver competências e participar de forma ativa na conceção e desenvolvimento de projetos de arquitetura em diferentes escalas e áreas de intervenção.",
-   "descricao": "Procuramos alguém com espírito crítico, rigor técnico e criatividade. Valorizamos a capacidade de conciliar criatividade, conhecimento técnico e pragmatismo na resolução dos desafios inerentes a cada projeto. Oferecemos integração numa equipa dinâmica e multidisciplinar, participação em projetos de áreas diversificadas e oportunidade de crescimento e desenvolvimento profissional.",
-   "funcoes": "• Elaboração de projetos em diferentes fases;\n• Elaboração de apresentações a clientes recorrendo a técnicas de apresentação digital inovadoras;\n• Colaboração com equipas multidisciplinares.",
-   "requisitos": "• Mestrado em Arquitetura;\n• Experiência profissional mínima de 2 anos;\n• Domínio de AutoCAD e Revit;\n• Conhecimentos de metodologia BIM;\n• Capacidade de representação e comunicação gráfica de projetos;\n• Interesse pelo desenvolvimento técnico e construtivo da arquitetura;\n• Atenção ao detalhe, rigor e capacidade de organização;\n• Espírito de equipa, iniciativa e vontade de aprender;\n• Aceitam-se candidaturas ao abrigo do programa IEFP.",
-   "email": "geral@guerreiroteofilo.pt",
-   "entrevista": "275315229",
-   "site": ""
   },
   {
    "id": 4778,

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "fontes": [
   {
    "id": "construir",
@@ -68,6 +68,59 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/12/madeleine-blanchfield-architects-seafarm-house-australia_dezeen_1704_col_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-18",
+   "f": "construir",
+   "tema": "Exposição",
+   "t": "Centenário da Cooperativa ‘O Problema da Habitação’ abre com conferências na FAUP",
+   "m": "",
+   "u": "https://construir.pt/2026/12/18/centenario-da-cooperativa-o-problema-da-habitacao-abre-com-conferencias-na-faup",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-18",
+   "f": "construir",
+   "tema": "Urbanismo",
+   "t": "Governo prepara ajustes ao RJUE",
+   "m": "",
+   "u": "https://construir.pt/2026/12/18/governo-prepara-ajustes-ao-rjue",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/rjue-300x170.jpg"
+  },
+  {
+   "d": "2026-12-18",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Sines altera Plano de Urbanização para ter mais habitação",
+   "m": "Sines",
+   "u": "https://eco.sapo.pt/2026/12/18/sines-avanca-com-alteracao-ao-plano-de-urbanizacao-para-promover-habitacao-c-audio",
+   "sec": "ALT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-18",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
+   "m": "Brasil",
+   "u": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-18",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "PUP Architects creates self-designed studio in wood-clad shipping container",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/pup-hq-pup-architects-london-sq_dezeen_2364_col_1-1024x1024.jpg"
   },
   {
    "d": "2026-12-17",
@@ -240,6 +293,17 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_site_20261216_d5da3f84d7.jpg"
+  },
+  {
+   "d": "2026-12-16",
+   "f": "dezeen",
+   "tema": "Opinião",
+   "t": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/16/gta-vi-cities",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg"
   },
   {
    "d": "2026-12-15",
@@ -457,39 +521,6 @@
   },
   {
    "d": "2026-12-14",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "PES Architects uses a palette of copper and spruce for concert hall in Finland",
-   "m": "Finlândia",
-   "u": "https://www.dezeen.com/2026/12/14/pes-architects-music-centre-fuuga",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/turku-music-centre-fuuga-pes-architects-finland-architecture-public-leisure_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-14",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "The best architecture of 2026",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/14/best-architecture-2026-review",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/06/titlis-tower-herzog-de-meuron-switzerland-infrastructure-renovations-public-leisure_dezeen_2364_sq-411x411.jpg"
-  },
-  {
-   "d": "2026-12-14",
-   "f": "dezeen",
-   "tema": "Exposição",
-   "t": "Make Room exhibition stresses \"scale and realities of youth homelessness\" in London",
-   "m": "Inglaterra",
-   "u": "https://www.dezeen.com/2026/12/14/make-room-exhibition-new-horizon-youth-centre",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/make-room-exhibition-london-sq_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-14",
    "f": "inst",
    "tema": "Actualidade",
    "t": "Projeto LIFE Plan4Cold – Comunidade de Prática Local (LCoP) do Município de Évora",
@@ -552,17 +583,6 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/orcamentolisboa27_01-300x200.jpg"
-  },
-  {
-   "d": "2026-12-12",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Milhares de pessoas marcham em Lisboa pela habitação",
-   "m": "Lisboa",
-   "u": "https://eco.sapo.pt/2026/12/12/milhares-de-pessoas-marcham-em-lisboa-pela-habitacao",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc2026121248285216pet-9212-scaled-1.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-11",

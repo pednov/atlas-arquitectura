@@ -1,5 +1,7 @@
-2026-12-18 11:27 UTC
+2026-12-19 10:53 UTC
 Encomenda: 18 fichas na listagem
+  nova notícia (Construir): 2026-12-18 Centenário da Cooperativa ‘O Problema da Habitação’ abre com conferências na FAUP | sem imagem
+  nova notícia (Construir): 2026-12-18 Governo prepara ajustes ao RJUE | imagem
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
@@ -25,17 +27,18 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-21 A acampada persiste no Rossio: “Vamos construir isto como se fosse uma cidade que é nossa” | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-20 Polícia termina com a acampada no Rossio durante a terceira noite | imagem
-  nova notícia (ECO): 2026-12-18 Governo vai flexibilizar construção com prédios sem garagem | sem imagem
-  nova notícia (ECO): 2026-12-11 Obras licenciadas descem pelo quinto trimestre consecutivo | sem imagem
-  nova notícia (ECO): 2026-12-10 Construir casa nova ficou 7,5% mais caro | sem imagem
-  nova notícia (ECO): 2026-12-10 Mais de 2.000 famílias pagam renda de cinco euros em Lisboa | sem imagem
+  nova notícia (ECO): 2026-12-18 Sines altera Plano de Urbanização para ter mais habitação | sem imagem
+  nova notícia (ECO): 2026-12-12 Dia de luta pelos preços das casas regressa às ruas | imagem
+  nova notícia (ECO): 2026-12-11 Obras licenciadas descem pelo quinto trimestre consecutivo | imagem
+  nova notícia (ECO): 2026-12-10 Construir casa nova ficou 7,5% mais caro | imagem
+  nova notícia (ECO): 2026-12-10 Mais de 2.000 famílias pagam renda de cinco euros em Lisboa | imagem
   nova notícia (ECO): 2026-12-09 "Limpámos 40% do Alojamento Local e o ponteiro da habitação não mexeu” | sem imagem
-  nova notícia (ECO): 2026-12-08 Incerteza na habitação paira sobre senhorios e inquilinos | sem imagem
+  nova notícia (ECO): 2026-12-08 Incerteza na habitação paira sobre senhorios e inquilinos | imagem
   nova notícia (ECO): 2026-12-05 Contabilistas pedem esclarecimento à AT sobre IRS das rendas | sem imagem
-  nova notícia (ECO): 2026-12-04 Uma em cada cinco casas municipais precisa de obras | sem imagem
-  nova notícia (ECO): 2026-12-04 Câmara de Lisboa mantém hasta pública de terrenos municipais | sem imagem
-  nova notícia (ECO): 2026-12-03 Preço das casas ficou 60% mais caro desde 2021 | sem imagem
-  nova notícia (ECO): 2026-12-03 "Habitação" eleita palavra do ano pela Porto Editora | sem imagem
+  nova notícia (ECO): 2026-12-04 Uma em cada cinco casas municipais precisa de obras | imagem
+  nova notícia (ECO): 2026-12-04 Câmara de Lisboa mantém hasta pública de terrenos municipais | imagem
+  nova notícia (ECO): 2026-12-03 Preço das casas ficou 60% mais caro desde 2021 | imagem
+  nova notícia (ECO): 2026-12-03 "Habitação" eleita palavra do ano pela Porto Editora | imagem
   nova notícia (ECO): 2026-11-30 "Precisamos de estabilidade, porque sem capital não há habitação" | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-09 Premios COAM 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-08 El Museo Goya de Zaragoza reabre sus puertas con la exposición ‘Solo Goya. El arte de ver’ | imagem
@@ -57,9 +60,12 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Dezeen): 2026-12-18 The top 10 staircases of 2026 | imagem
-  nova notícia (Dezeen): 2026-12-18 Madeleine Blanchfield designs off-grid Australian home to let the land “reveal its own potential” | imagem
-  nova notícia (Dezeen): 2026-12-17 Waldorf Astoria supertall skyscraper tops out in Miami | imagem
+  nova notícia (Dezeen): 2026-12-18 JPG.Arq clads compact lake house with corrugated metal in São Paulo | imagem
+  nova notícia (Dezeen): 2026-12-18 PUP Architects creates self-designed studio in wood-clad shipping container | imagem
+  nova notícia (Dezeen): 2026-12-16 "Playing GTA VI has made me think more inquisitively about how I move through my own city" | imagem
+  nova notícia (Dezeen): 2026-12-13 Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura | sem imagem
+  nova notícia (Dezeen): 2026-12-12 Neolithic longhouses inform CobBauge community hub by Studio Dera | imagem
+  nova notícia (Dezeen): 2026-12-11 Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design | imagem
   nova notícia (Dezeen): 2026-12-11 Foomann Architects carries out Victorian cottage revamp like a "good car restoration" | imagem
   nova notícia (Dezeen): 2026-12-11 Who is Maya Bird-Murphy? Meet the architect Jeanne Gang says will shape the next 20 years | sem imagem
   nova notícia (Dezeen): 2026-12-11 RIBA president calls out London architecture festival for all-male panel | sem imagem
@@ -74,19 +80,16 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-09 Curving glass walls wrap minimalist cafe on Chinese lake by LZA | imagem
   nova notícia (Dezeen): 2026-12-09 Kingdom Tower in Riyadh damaged by Houthi strike | imagem
   nova notícia (Dezeen): 2026-12-09 Muir Architecture designs Melbourne home to be "viewed through the adjacent landscape" | imagem
-  nova notícia (Dezeen): 2026-12-08 Shigeo Takizawa Architects designs minimalist Japanese home to have a "sense of depth and expansiveness" | imagem
-  nova notícia (Dezeen): 2026-12-08 Square toilet paper and cardboard lamps among highlights of Shigeru Ban retrospective | sem imagem
-  nova notícia (Dezeen): 2026-12-08 Meet Medprostor, Francine Houbine's pick for Dezeen's 20x20 project | sem imagem
-Concursos: 0 novos, 10 no total. Notícias: 65 novas, 137 no total.
+Concursos: 0 novos, 10 no total. Notícias: 68 novas, 139 no total.
 Dados gravados.
 Fotógrafos: lista de 2026-12-16, ainda com menos de uma semana.
 
-SILUC 2026-12-18 11:27 UTC
-  a ler alterações e regulamentação de 286 diplomas
-  relações: 100 de 286
-  relações: 200 de 286
-  alterações e regulamentação lidas em 286 diplomas (0 falhas)
+SILUC 2026-12-19 10:53 UTC
+  a ler alterações e regulamentação de 279 diplomas
+  relações: 100 de 279
+  relações: 200 de 279
+  alterações e regulamentação lidas em 279 diplomas (0 falhas)
   1841 fichas recebidas de 1841
-  1841 diplomas em 7 temas gravados (286 novos ou alterados)
-Bolsa de emprego: 53 de 53 ofertas lidas em 11 páginas
-Bolsa de emprego: 53 ofertas em vigor gravadas
+  1841 diplomas em 7 temas gravados (279 novos ou alterados)
+Bolsa de emprego: 51 de 51 ofertas lidas em 11 páginas
+Bolsa de emprego: 51 ofertas em vigor gravadas
