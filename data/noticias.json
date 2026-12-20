@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,49 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-20",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The top 10 houses of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/20/top-houses-2026",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/01/clay-rise-templeton-ford_dezeen_2364_sq-411x411.jpg"
+  },
+  {
+   "d": "2026-12-19",
+   "f": "lpp",
+   "tema": "Cidade",
+   "t": "Mercados de Natal na Baixa lisboeta: uma tradição para quem?",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/19/mercados-natal-rossio-praca-figueira",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/mercadonatallisboa_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-19",
+   "f": "lpp",
+   "tema": "Exposição",
+   "t": "Biblioteca Lobo Antunes: um novo corredor cultural está a nascer em Benfica",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/19/biblioteca-antonio-lobo-antunes-benfica",
+   "sec": "LVT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-19",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Street bisects limestone-clad conference centre in Nîmes by 3XN",
+   "m": "França",
+   "u": "https://www.dezeen.com/2026/12/19/centre-des-congres-nimes-3xn",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/centre-des-congres-nimes-3xn-architecture-conference-centres-france_dezeen_2364_sq-1024x1024.jpg"
+  },
   {
    "d": "2026-12-18",
    "f": "eco",
@@ -384,16 +427,6 @@
   },
   {
    "d": "2026-12-15",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Heatherwick's Humanise campaign releases spoof \"Bland Bloc\" Christmas toy advert",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/15/bland-bloc-advert-humanise-heatherwick",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-15",
    "f": "inst",
    "tema": "Prémio",
    "t": "Prémio Maria José Estanco, 2.ª edição, 2027 Chamada à submissão de candidaturas",
@@ -508,16 +541,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://eco.imgix.net/uploads/2026/10/cropped-ricardo-resende-rwrmmcf2qku-unsplash.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-14",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Woods + Dangaran embeds Moccasin Flats house into rugged desert site",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/14/woods-dangaran-moccasin-flats-house-utah-desert",
-   "sec": "INT",
-   "auto": true
   },
   {
    "d": "2026-12-14",
@@ -832,17 +855,6 @@
    "img": "https://arquitecturaviva.com/assets/uploads/articulos/84336/av_imagen.jpeg?h=f861d9d9"
   },
   {
-   "d": "2026-11-25",
-   "f": "lpp",
-   "tema": "Cidade",
-   "t": "Isaltino, Plutónio, Japão e os gastos que estão a levantar dúvidas",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/25/isaltino-plutonio-viagem-japao-premio-melhores-alunos",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/isaltinoplutoniojapao_01-300x225.jpg"
-  },
-  {
    "d": "2026-11-24",
    "f": "construir",
    "tema": "Debate",
@@ -852,17 +864,6 @@
    "sec": "NORTE",
    "auto": true,
    "img": "https://backoffice.construir.pt/app/uploads/2026/11/06_Farol_Ventos_1©MAG-300x170.jpg"
-  },
-  {
-   "d": "2026-11-24",
-   "f": "lpp",
-   "tema": "Habitação",
-   "t": "A história da acampada que criou um “parlamento” no Rossio em 2011",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/24/acampada-2011-rossio",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/acampada2011rossio_01-300x200.jpg"
   },
   {
    "d": "2026-11-24",
