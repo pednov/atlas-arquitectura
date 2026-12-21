@@ -1,4 +1,4 @@
-2026-12-20 10:56 UTC
+2026-12-21 13:11 UTC
 Encomenda: 18 fichas na listagem
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
@@ -12,8 +12,8 @@ Encomenda: 18 fichas na listagem
 ArchDaily: 26 obras na página de Portugal
   excluída (Lisboa Para Pessoas): Prédio devoluto à venda por 6,9 milhões foi “okupado” na Rua dos Fanqueiros
   excluída (Lisboa Para Pessoas): Tempestade Charles em Lisboa esta quarta-feira. O que esperar?
-  nova notícia (Lisboa Para Pessoas): 2026-12-19 Mercados de Natal na Baixa lisboeta: uma tradição para quem? | imagem
-  nova notícia (Lisboa Para Pessoas): 2026-12-19 Biblioteca Lobo Antunes: um novo corredor cultural está a nascer em Benfica | sem imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-25 Isaltino, Plutónio, Japão e os gastos que levantaram dúvidas | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-24 A história da acampada que criou um “parlamento” no Rossio em 2011 | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-23 10 terrenos, quase 60 milhões de euros: CML vende propriedade municipal, acção popular tenta travar | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-19 Quatro relatórios, um ano na gaveta: CML não divulgou auditorias aos elevadores históricos de Lisboa | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-16 Acampada: das 10 reivindicações às “quatro exigências prioritárias” apresentadas a Seguro | imagem
@@ -25,6 +25,9 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-31 “Petição Pela Habitação” passa as 10 mil assinaturas e segue para o Parlamento | sem imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-27 “Tenho praticamente a idade da Revolução e nunca vi isto na minha vida.” A noite em que a acampada foi pelo direito à manifestação | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
+  nova notícia (ECO): 2026-12-21 Fisco não sabe quantas casas estão cedidas gratuitamente | imagem
+  nova notícia (ECO): 2026-12-21 Novas regras da construção à prova dos salários das famílias | imagem
+  nova notícia (ECO): 2026-12-21 Uma casa sem garagem também é uma casa | sem imagem
   nova notícia (ECO): 2026-12-12 Milhares de pessoas marcham em Lisboa pela habitação | imagem
   nova notícia (ECO): 2026-12-12 Dia de luta pelos preços das casas regressa às ruas | imagem
   nova notícia (ECO): 2026-12-11 Obras licenciadas descem pelo quinto trimestre consecutivo | imagem
@@ -37,7 +40,7 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (ECO): 2026-12-04 Câmara de Lisboa mantém hasta pública de terrenos municipais | imagem
   nova notícia (ECO): 2026-12-03 Preço das casas ficou 60% mais caro desde 2021 | imagem
   nova notícia (ECO): 2026-12-03 "Habitação" eleita palavra do ano pela Porto Editora | imagem
-  nova notícia (ECO): 2026-11-30 "Precisamos de estabilidade, porque sem capital não há habitação" | sem imagem
+  nova notícia (Arquitectura Viva): 2026-12-14 Pasqual Maragall (1941-2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-09 Premios COAM 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-08 El Museo Goya de Zaragoza reabre sus puertas con la exposición ‘Solo Goya. El arte de ver’ | imagem
   nova notícia (Arquitectura Viva): 2026-10-06 Pilar Albarracín, Premio Nacional de Artes Plásticas 2026 | imagem
@@ -57,9 +60,11 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-08 Daniel Libeskind, Praemium Imperiale 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
-  nova notícia (Arquitectura Viva): 2026-09-01 Memorias: Carlos Ferrater | sem imagem
-  nova notícia (Dezeen): 2026-12-20 The top 10 houses of 2026 | imagem
-  nova notícia (Dezeen): 2026-12-19 Street bisects limestone-clad conference centre in Nîmes by 3XN | imagem
+  nova notícia (Dezeen): 2026-12-21 Steel-clad home in Melbourne deliberately "gives little to the street" | sem imagem
+  nova notícia (Dezeen): 2026-12-21 Populous unveils first new Saudi World Cup stadium | imagem
+  nova notícia (Dezeen): 2026-12-20 IGArchitects stacks metal-clad boxes to create compact family home in Tokyo | imagem
+  nova notícia (Dezeen): 2026-12-15 Heatherwick's Humanise campaign releases spoof "Bland Bloc" Christmas toy advert | sem imagem
+  nova notícia (Dezeen): 2026-12-14 Woods + Dangaran embeds Moccasin Flats house into rugged desert site | sem imagem
   nova notícia (Dezeen): 2026-12-14 PES Architects uses a palette of copper and spruce for concert hall in Finland | imagem
   nova notícia (Dezeen): 2026-12-14 The best architecture of 2026 | imagem
   nova notícia (Dezeen): 2026-12-14 Make Room exhibition stresses "scale and realities of youth homelessness" in London | imagem
@@ -75,19 +80,16 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-10 PUP Architects designs Devon cabin to feel like "a well-made coat" | imagem
   nova notícia (Dezeen): 2026-12-10 Who is Sol Camacho? Meet the architect Humberto Campana says will shape the next 20 years | sem imagem
   nova notícia (Dezeen): 2026-12-10 Scottish Government form group to "ensure a sustainable and flourishing future" for Mackintosh Building | imagem
-  nova notícia (Dezeen): 2026-12-10 Studio Bark designs moveable timber homes that retreat with the coast | imagem
-  nova notícia (Dezeen): 2026-12-09 Dialog wraps Vancouver building in mass-timber exoskeleton | imagem
-  nova notícia (Dezeen): 2026-12-09 Curving glass walls wrap minimalist cafe on Chinese lake by LZA | imagem
-Concursos: 0 novos, 10 no total. Notícias: 66 novas, 139 no total.
+Concursos: 0 novos, 10 no total. Notícias: 68 novas, 139 no total.
 Dados gravados.
 Fotógrafos: lista de 2026-12-16, ainda com menos de uma semana.
 
-SILUC 2026-12-20 10:57 UTC
-  a ler alterações e regulamentação de 287 diplomas
-  relações: 100 de 287
-  relações: 200 de 287
-  alterações e regulamentação lidas em 287 diplomas (0 falhas)
+SILUC 2026-12-21 13:12 UTC
+  a ler alterações e regulamentação de 278 diplomas
+  relações: 100 de 278
+  relações: 200 de 278
+  alterações e regulamentação lidas em 278 diplomas (0 falhas)
   1841 fichas recebidas de 1841
-  1841 diplomas em 7 temas gravados (287 novos ou alterados)
-Bolsa de emprego: 51 de 51 ofertas lidas em 11 páginas
-Bolsa de emprego: sem alterações
+  1841 diplomas em 7 temas gravados (278 novos ou alterados)
+Bolsa de emprego: 49 de 49 ofertas lidas em 10 páginas
+Bolsa de emprego: 49 ofertas em vigor gravadas

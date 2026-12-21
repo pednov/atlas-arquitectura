@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "fontes": [
   {
    "id": "construir",
@@ -38,6 +38,59 @@
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
   {
+   "d": "2026-12-21",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Fisco não sabe quantas casas estão cedidas gratuitamente",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/21/fisco-admite-que-nao-sabe-quantas-casas-estao-cedidas-gratuitamente",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2025/12/cropped-casas-habitacao-2.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-21",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Novas regras da construção à prova dos salários das famílias",
+   "m": "",
+   "u": "https://eco.sapo.pt/especiais/casas-a-medida-dos-salarios-das-familias-sao-o-teste-as-novas-regras-da-construcao",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2025/10/cropped-41424544-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-21",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Uma casa sem garagem também é uma casa",
+   "m": "",
+   "u": "https://eco.sapo.pt/opiniao/uma-casa-sem-garagem-tambem-e-uma-casa",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-21",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Steel-clad home in Melbourne deliberately \"gives little to the street\"",
+   "m": "Melbourne",
+   "u": "https://www.dezeen.com/2026/12/21/eureka-sorenson-office-withwarmth-studio",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-21",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Populous unveils first new Saudi World Cup stadium",
+   "m": "Arábia Saudita",
+   "u": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
    "d": "2026-12-20",
    "f": "dezeen",
    "tema": "Obra",
@@ -47,6 +100,17 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/01/clay-rise-templeton-ford_dezeen_2364_sq-411x411.jpg"
+  },
+  {
+   "d": "2026-12-20",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
+   "m": "Japão",
+   "u": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/assembled-boxes-igarchitects-tokyo-japan-family-home-residential-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
    "d": "2026-12-19",
@@ -394,39 +458,6 @@
   },
   {
    "d": "2026-12-15",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Architecture and design groups ask New York state to support AI transparency",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/15/ai-transparency-coalition-new-york",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/new-york-state-capitol-sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-15",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/15/pelli-clarke-partners-the-74-terracotta-skyscraper",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/pelli-clarke-74-skyscraper-terracota-new-york_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-15",
-   "f": "dezeen",
-   "tema": "Património",
-   "t": "Dubai's oldest standing building reopens after \"almost invisible\" restoration",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/15/dubai-oldest-standing-building-restoration",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/al-fahidi-fort-the-lovetriangle-architecture-renovations-dubai-museum_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-15",
    "f": "inst",
    "tema": "Prémio",
    "t": "Prémio Maria José Estanco, 2.ª edição, 2027 Chamada à submissão de candidaturas",
@@ -522,28 +553,6 @@
   },
   {
    "d": "2026-12-14",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "“Vamos fazer obra no território de Lisboa, visto que mais ninguém a faz”",
-   "m": "",
-   "u": "https://eco.sapo.pt/entrevista/vamos-fazer-obra-no-territorio-de-lisboa-visto-que-mais-ninguem-a-faz",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-francisco-rocha-goncalves04.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-14",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Vai comprar casa ou outros bens num leilão judicial? Há novas regras",
-   "m": "",
-   "u": "https://eco.sapo.pt/descodificador/vai-comprar-casa-ou-outros-bens-num-leilao-judicial-ha-novas-regras",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-ricardo-resende-rwrmmcf2qku-unsplash.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-14",
    "f": "inst",
    "tema": "Actualidade",
    "t": "Projeto LIFE Plan4Cold – Comunidade de Prática Local (LCoP) do Município de Évora",
@@ -575,6 +584,16 @@
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_40_anos_UNESCO_FOTO_CMEVORA_8fb2544de6.jfif"
   },
   {
+   "d": "2026-12-14",
+   "f": "arquitecturaviva",
+   "tema": "Necrologia",
+   "t": "Pasqual Maragall (1941-2026)",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/pasqual-maragall-1941-2026",
+   "sec": "INT",
+   "auto": true
+  },
+  {
    "d": "2026-12-13",
    "f": "lpp",
    "tema": "Mobilidade",
@@ -584,17 +603,6 @@
    "sec": "LVT",
    "auto": true,
    "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/tmlforuminclusaotransportes_01-300x200.jpg"
-  },
-  {
-   "d": "2026-12-13",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Autarquias avaliam caminhos da nova Lei das Finanças Locais. O que esperar para 2027",
-   "m": "",
-   "u": "https://eco.sapo.pt/especiais/autarquias-avaliam-caminhos-da-nova-lei-das-financas-locais-o-que-esperar-para-2027",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-benavente07.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-12",
@@ -1397,16 +1405,6 @@
    "m": "Inês Carneiro · Matosinhos",
    "u": "https://construir.pt/2026/10/15/ines-carneiro-vence-premio-fernando-tavora-com-viagem-as-arquitecturas-do-cosmos",
    "sec": "NORTE"
-  },
-  {
-   "d": "2026-10-14",
-   "f": "arquitecturaviva",
-   "tema": "Prémio",
-   "t": "Junya Ishigami, Barragán Prize",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/junya-ishigami-barragan-prize",
-   "sec": "INT",
-   "auto": true
   },
   {
    "d": "2026-10-06",
