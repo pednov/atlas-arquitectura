@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,37 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-22",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Kapsimalis Architects converts old tomato-processing factory into winery",
+   "m": "Grécia",
+   "u": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/kapsimalis-factory-conversion-winery_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-22",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The top home extensions of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026",
+   "sec": "INT",
+   "auto": true
+  },
+  {
+   "d": "2026-12-22",
+   "f": "dezeen",
+   "tema": "Exposição",
+   "t": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition",
+   "sec": "INT",
+   "auto": true
+  },
   {
    "d": "2026-12-21",
    "f": "eco",
@@ -89,6 +120,28 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-21",
+   "f": "construir",
+   "tema": "Urbanismo",
+   "t": "Estúdio de Lázaro Rosa-Violán assina interiores do novo boutique de luxo em Alfama",
+   "m": "",
+   "u": "https://construir.pt/2026/12/21/estudio-de-lazaro-rosa-violan-assina-interiores-do-novo-boutique-de-luxo-em-alfama",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/TheOsorioFN0669-300x170.jpg"
+  },
+  {
+   "d": "2026-12-21",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Ten houses that \"harness the potential of nature\" in the Pacific Northwest",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/21/new-northwest-architecture-book-lauren-gallow",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/gallow-book-new-northwest-architecture_dezeen_2364_sq-1024x1024.jpg"
   },
   {
    "d": "2026-12-20",
@@ -339,28 +392,6 @@
   },
   {
    "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Eleven \"wonderfully rich and varied\" structures in the UK now eligible for heritage listing",
-   "m": "Reino Unido",
-   "u": "https://www.dezeen.com/2026/12/16/twentieth-century-society-coming-of-age",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/twentieth-century-society-coming-of-age-list-sq_dezeen_2364_col_1-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics",
-   "m": "China",
-   "u": "https://www.dezeen.com/2026/12/16/hcch-roof-for-looking-out-pavilion-chongqing",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/hcch-roof-for-looking-out-pavilion-chongqing-china_dezeen_1704_col_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-16",
    "f": "eco",
    "tema": "Habitação",
    "t": "Novos códigos da construção e mediação avançam em janeiro",
@@ -381,17 +412,6 @@
   },
   {
    "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Multi-tone masonry lends \"illusion of lightness\" to Bard College student dormitories",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/16/kpf-civilian-bard-dormitories-new-york",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/kpf-civilian-bard-residential-hall_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-16",
    "f": "inst",
    "tema": "Actualidade",
    "t": "Portal dos Arquitectos temporariamente indisponível.",
@@ -400,17 +420,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_site_20261216_d5da3f84d7.jpg"
-  },
-  {
-   "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Opinião",
-   "t": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/16/gta-vi-cities",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg"
   },
   {
    "d": "2026-12-15",

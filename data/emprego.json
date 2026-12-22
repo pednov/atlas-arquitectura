@@ -1,8 +1,27 @@
 {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "v": 2,
- "total_fonte": 49,
+ "total_fonte": 50,
  "ofertas": [
+  {
+   "id": 4811,
+   "t": "Arquiteto/a - Castelo Branco",
+   "ent": "DISTANCIA E PERSPETIVA LDA",
+   "loc": "Castelo Branco",
+   "sec": "CENTRO",
+   "lat": 39.82488,
+   "lng": -7.49111,
+   "prazo": "2027-02-01",
+   "pub": "2026-12-21",
+   "resumo": "Arquiteto/a para empresa de projeto, construção e fiscalização.",
+   "resumo_txt": "Arquiteto/a para empresa de projeto, construção e fiscalização.",
+   "descricao": "Procura-se arquiteto/a para a nossa equipa. O gabinete está sediado em Castelo Branco, onde será o local de trabalho. Empresa no ramo de projeto com trabalhos na área da fiscalização e construção. Projetos habitacionais, escolares e hospitalares.",
+   "funcoes": "• Projetista\n• Coordenação de equipa de trabalho\n• Fiscalização.\n• Preparação de obra\n• Projetos de execução",
+   "requisitos": "Inscrito como arquitecto, com inscrição válida. Valoriza-se comunicação em inglês.",
+   "email": "distancia.perspetiva@gmail.com",
+   "entrevista": "914820520",
+   "site": ""
+  },
   {
    "id": 4809,
    "t": "PMA - BIM Manager",
