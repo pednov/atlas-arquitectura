@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-23",
  "v": 2,
  "fonte": {
   "nome": "Divisare",
@@ -69,18 +69,11 @@
    "sec": "NORTE",
    "u": "https://divisare.com/authors/2144705147-joao-morgado",
    "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1759318837/a628f19d-f0ff-4ed6-b599-5b0dfe9db651/tiago-do-vale-arquitectos-joao-morgado-nery-do-vale-clinic.jpg",
-    "t": "Nery do Vale Clinic",
-    "u": "https://divisare.com/projects/541501-tiago-do-vale-arquitectos-joao-morgado-nery-do-vale-clinic"
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1765987841/28eb3025-a3ab-4852-9f28-9a28c7cfa6e0/tiago-do-vale-arquitectos-joao-morgado-sa-townhouse.jpg",
+    "t": "Sá Townhouse",
+    "u": "https://divisare.com/projects/547594-tiago-do-vale-arquitectos-joao-morgado-sa-townhouse"
    },
    "obras": [
-    {
-     "t": "Nery do Vale Clinic",
-     "u": "https://divisare.com/projects/541501-tiago-do-vale-arquitectos-joao-morgado-nery-do-vale-clinic",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1759318837/a628f19d-f0ff-4ed6-b599-5b0dfe9db651/tiago-do-vale-arquitectos-joao-morgado-nery-do-vale-clinic.jpg",
-     "l": "Braga",
-     "a": "Tiago do Vale Arquitectos"
-    },
     {
      "t": "Sá Townhouse",
      "u": "https://divisare.com/projects/547594-tiago-do-vale-arquitectos-joao-morgado-sa-townhouse",
@@ -114,6 +107,13 @@
      "u": "https://divisare.com/projects/417856-joao-morgado-152-elizabeth-street",
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1576062066/omjtw7gislat1u7ajpmu/joao-morgado-152-elizabeth-street.jpg",
      "l": "New York, EUA"
+    },
+    {
+     "t": "Eb 2/3 Taipas School",
+     "u": "https://divisare.com/projects/429964-pitagoras-group-joao-morgado-eb-2-3-taipas-school",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1600081997/g4d0nd7xmedhtpw9gfr6/pitagoras-group-joao-morgado-eb-2-3-taipas-school.jpg",
+     "l": "Guimarães",
+     "a": "Pitagoras Group"
     }
    ]
   },
@@ -124,11 +124,18 @@
    "sec": "NORTE",
    "u": "https://divisare.com/authors/2144670408-jose-campos",
    "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1776245377/309115f2-0384-4dce-bb60-3de8f975b7ac/atelier-espaco-p2-jose-campos-house-in-cerrado.jpg",
-    "t": "House in Cerrado",
-    "u": "https://divisare.com/projects/555952-atelier-espaco-p2-jose-campos-house-in-cerrado"
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1767353008/dac86ca8-e720-4304-87a9-909241bed158/pitagoras-group-jose-campos-studios-24-6.jpg",
+    "t": "studios 24.6",
+    "u": "https://divisare.com/projects/548388-pitagoras-group-jose-campos-studios-24-6"
    },
    "obras": [
+    {
+     "t": "studios 24.6",
+     "u": "https://divisare.com/projects/548388-pitagoras-group-jose-campos-studios-24-6",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1767353008/dac86ca8-e720-4304-87a9-909241bed158/pitagoras-group-jose-campos-studios-24-6.jpg",
+     "l": "GUIMARÃES",
+     "a": "Pitagoras Group"
+    },
     {
      "t": "House in Cerrado",
      "u": "https://divisare.com/projects/555952-atelier-espaco-p2-jose-campos-house-in-cerrado",
@@ -163,13 +170,6 @@
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1715865371/5f12dd2d-de2e-4bb6-98cf-1264fb9a395c/joaquim-portela-jose-campos-legal-innovation-center.jpg",
      "l": "Bragança",
      "a": "Joaquim Portela"
-    },
-    {
-     "t": "MURALHA",
-     "u": "https://divisare.com/projects/456608-antonio-cruz-lopes-jose-campos-muralha",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1646390676/w7rmabislqua2ripw6rn/antonio-cruz-lopes-jose-campos-muralha.jpg",
-     "l": "Oporto",
-     "a": "António Cruz Lopes"
     }
    ]
   },
@@ -454,62 +454,6 @@
    ]
   },
   {
-   "id": "2144714190",
-   "n": "do mal o menos",
-   "c": "Coimbra",
-   "sec": "CENTRO",
-   "u": "https://divisare.com/authors/2144714190-do-mal-o-menos",
-   "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1734445157/6b1d1694-6b43-4e8b-ad0c-1e26dfd8525f/atelier-data-do-mal-o-menos-museu-casa-do-colecionador.jpg",
-    "t": "Museu Casa do Colecionador",
-    "u": "https://divisare.com/projects/519946-atelier-data-do-mal-o-menos-museu-casa-do-colecionador"
-   },
-   "obras": [
-    {
-     "t": "Museu Casa do Colecionador",
-     "u": "https://divisare.com/projects/519946-atelier-data-do-mal-o-menos-museu-casa-do-colecionador",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1734445157/6b1d1694-6b43-4e8b-ad0c-1e26dfd8525f/atelier-data-do-mal-o-menos-museu-casa-do-colecionador.jpg",
-     "l": "Moncarapacho",
-     "a": "Atelier Data"
-    },
-    {
-     "t": "Casa do Vale",
-     "u": "https://divisare.com/projects/506233-volume-architecture-lisbon-studio-do-mal-o-menos-casa-do-vale",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1719939115/7c7cc64e-65e9-489c-9ea2-39faf203f70b/volume-architecture-lisbon-studio-do-mal-o-menos-casa-do-vale.jpg",
-     "l": "Torres Vedras",
-     "a": "Volume Architecture Lisbon Studio"
-    },
-    {
-     "t": "HOUSE IN SILVES",
-     "u": "https://divisare.com/projects/498566-bomo-arquitectos-do-mal-o-menos-house-in-silves",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1710933064/fdade190-ee2e-4d3d-b9da-6d80dee35b83/bomo-arquitectos-do-mal-o-menos-house-in-silves.jpg",
-     "l": "Silves",
-     "a": "BOMO Arquitectos"
-    },
-    {
-     "t": "IPO Footbridge",
-     "u": "https://divisare.com/projects/478360-branco-delrio-arquitectos-do-mal-o-menos-ipo-footbridge",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1681472774/b6954349-6a27-483a-999c-592cdff642c7/branco-delrio-arquitectos-do-mal-o-menos-ipo-footbridge.jpg",
-     "l": "Coimbra",
-     "a": "branco-delrio arquitectos"
-    },
-    {
-     "t": "REHABILITATION AND VALORIZATION OF THE FORMER URGEIRIÇA MINES",
-     "u": "https://divisare.com/projects/434655-organica-arquitectura-do-mal-o-menos-rehabilitation-and-valorization-of-the-former-urgeirica-mines",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1608114857/ywa44ljqlybzic8mwip9/organica-arquitectura-do-mal-o-menos-rehabilitation-and-valorization-of-the-former-urgeirica-mines.jpg",
-     "l": "URGEIRIÇA",
-     "a": "Orgânica Arquitectura"
-    },
-    {
-     "t": "Rose building",
-     "u": "https://divisare.com/projects/441870-furo-aurora-arquitectos-do-mal-o-menos-rose-building",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1620375988/kix06wnkyfkttptjzhg0/furo-aurora-arquitectos-do-mal-o-menos-rose-building.jpg",
-     "l": "Vila Real de Santo António",
-     "a": "Furo e Aurora Arquitectos"
-    }
-   ]
-  },
-  {
    "id": "2144734312",
    "n": "Hugo Santos Silva",
    "c": "Lisboa",
@@ -566,6 +510,62 @@
    ]
   },
   {
+   "id": "2144714190",
+   "n": "do mal o menos",
+   "c": "Coimbra",
+   "sec": "CENTRO",
+   "u": "https://divisare.com/authors/2144714190-do-mal-o-menos",
+   "foto": {
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1734445157/6b1d1694-6b43-4e8b-ad0c-1e26dfd8525f/atelier-data-do-mal-o-menos-museu-casa-do-colecionador.jpg",
+    "t": "Museu Casa do Colecionador",
+    "u": "https://divisare.com/projects/519946-atelier-data-do-mal-o-menos-museu-casa-do-colecionador"
+   },
+   "obras": [
+    {
+     "t": "Museu Casa do Colecionador",
+     "u": "https://divisare.com/projects/519946-atelier-data-do-mal-o-menos-museu-casa-do-colecionador",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1734445157/6b1d1694-6b43-4e8b-ad0c-1e26dfd8525f/atelier-data-do-mal-o-menos-museu-casa-do-colecionador.jpg",
+     "l": "Moncarapacho",
+     "a": "Atelier Data"
+    },
+    {
+     "t": "Casa do Vale",
+     "u": "https://divisare.com/projects/506233-volume-architecture-lisbon-studio-do-mal-o-menos-casa-do-vale",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1719939115/7c7cc64e-65e9-489c-9ea2-39faf203f70b/volume-architecture-lisbon-studio-do-mal-o-menos-casa-do-vale.jpg",
+     "l": "Torres Vedras",
+     "a": "Volume Architecture Lisbon Studio"
+    },
+    {
+     "t": "HOUSE IN SILVES",
+     "u": "https://divisare.com/projects/498566-bomo-arquitectos-do-mal-o-menos-house-in-silves",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1710933064/fdade190-ee2e-4d3d-b9da-6d80dee35b83/bomo-arquitectos-do-mal-o-menos-house-in-silves.jpg",
+     "l": "Silves",
+     "a": "BOMO Arquitectos"
+    },
+    {
+     "t": "IPO Footbridge",
+     "u": "https://divisare.com/projects/478360-branco-delrio-arquitectos-do-mal-o-menos-ipo-footbridge",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1681472774/b6954349-6a27-483a-999c-592cdff642c7/branco-delrio-arquitectos-do-mal-o-menos-ipo-footbridge.jpg",
+     "l": "Coimbra",
+     "a": "branco-delrio arquitectos"
+    },
+    {
+     "t": "REHABILITATION AND VALORIZATION OF THE FORMER URGEIRIÇA MINES",
+     "u": "https://divisare.com/projects/434655-organica-arquitectura-do-mal-o-menos-rehabilitation-and-valorization-of-the-former-urgeirica-mines",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1608114857/ywa44ljqlybzic8mwip9/organica-arquitectura-do-mal-o-menos-rehabilitation-and-valorization-of-the-former-urgeirica-mines.jpg",
+     "l": "URGEIRIÇA",
+     "a": "Orgânica Arquitectura"
+    },
+    {
+     "t": "Rose building",
+     "u": "https://divisare.com/projects/441870-furo-aurora-arquitectos-do-mal-o-menos-rose-building",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1620375988/kix06wnkyfkttptjzhg0/furo-aurora-arquitectos-do-mal-o-menos-rose-building.jpg",
+     "l": "Vila Real de Santo António",
+     "a": "Furo e Aurora Arquitectos"
+    }
+   ]
+  },
+  {
    "id": "2144717288",
    "n": "Ricardo Oliveira Alves",
    "c": "Lisboa",
@@ -605,16 +605,17 @@
      "a": "MMVARQUITECTO"
     },
     {
-     "t": "Sea Front Villa",
-     "u": "https://divisare.com/projects/428763-ricardo-oliveira-alves-sea-front-villa",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1596720903/czswhzsj7gi6d5v8wq23/ricardo-oliveira-alves-sea-front-villa.jpg",
-     "l": "Cascais"
-    },
-    {
      "t": "Graça",
      "u": "https://divisare.com/projects/349816-arriba-ricardo-oliveira-alves-graca",
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1501577885/wlqnoa7w0ewwiyfoqiy1/arriba-ricardo-oliveira-alves-graca.jpg",
      "l": "Lisbon",
+     "a": "ARRIBA"
+    },
+    {
+     "t": "Galvão",
+     "u": "https://divisare.com/projects/348372-arriba-ricardo-oliveira-alves-galvao",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1500621184/uaq5lalbfsq6s6b0hyzr/arriba-ricardo-oliveira-alves-galvao.jpg",
+     "l": "Ajuda",
      "a": "ARRIBA"
     }
    ]
@@ -1404,61 +1405,6 @@
    ]
   },
   {
-   "id": "2144818614",
-   "n": "emontenegro",
-   "c": "Lisboa",
-   "sec": "LVT",
-   "u": "https://divisare.com/authors/2144818614-emontenegro",
-   "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1619017251/zkhk0ohni61q1tpqkgpx/emontenegro-e336-apartment.jpg",
-    "t": "E336 Apartment",
-    "u": "https://divisare.com/projects/438595-emontenegro-e336-apartment"
-   },
-   "obras": [
-    {
-     "t": "E336 Apartment",
-     "u": "https://divisare.com/projects/438595-emontenegro-e336-apartment",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1619017251/zkhk0ohni61q1tpqkgpx/emontenegro-e336-apartment.jpg",
-     "l": "Amadora"
-    },
-    {
-     "t": "Freitas Reis Villa",
-     "u": "https://divisare.com/projects/424858-commerzn-emontenegro-freitas-reis-villa",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1589309236/bssqfblx7kh5zlgfas8m/commerzn-emontenegro-freitas-reis-villa.jpg",
-     "l": "Cascais",
-     "a": "Commerzn"
-    },
-    {
-     "t": "SO HOUSE",
-     "u": "https://divisare.com/projects/411127-phyd-arquitectura-emontenegro-so-house",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1563990806/gt5xzazyfirdfa1pa2op/phyd-arquitectura-emontenegro-so-house.jpg",
-     "l": "Serra de Aire e Candeeiros",
-     "a": "Phyd Arquitectura"
-    },
-    {
-     "t": "A Square in Summer",
-     "u": "https://divisare.com/projects/415292-promontorio-francisco-nogueira-emontenegro-a-square-in-summer",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1571814560/dearpkttvtvfak0rkhat/promontorio-francisco-nogueira-emontenegro-a-square-in-summer.jpg",
-     "l": "Lisbon",
-     "a": "PROMONTORIO"
-    },
-    {
-     "t": "Shepherd's House",
-     "u": "https://divisare.com/projects/386901-linha-de-terra-architecture-emontenegro-shepherd-s-house",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1527588508/z4efcy8qfelvdbowotmx/linha-de-terra-architecture-emontenegro-shepherd-s-house.jpg",
-     "l": "Torres Vedras",
-     "a": "Linha de Terra Architecture"
-    },
-    {
-     "t": "Apartment in Chiado",
-     "u": "https://divisare.com/projects/365655-commerzn-emontenegro-apartment-in-chiado",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1504778692/klqm39yfxdbwmzqfsbso/commerzn-emontenegro-apartment-in-chiado.jpg",
-     "l": "Lisboa",
-     "a": "Commerzn"
-    }
-   ]
-  },
-  {
    "id": "2144669997",
    "n": "Pedro Lobo",
    "c": "Porto",
@@ -1567,6 +1513,62 @@
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1463740461/q30fclb1utdg0jd3igdg/joao-carmo-simoes-jcs-lima-apartment.jpg",
      "l": "Cascais",
      "a": "João Carmo Simões"
+    }
+   ]
+  },
+  {
+   "id": "2144818614",
+   "n": "emontenegro",
+   "c": "Lisboa",
+   "sec": "LVT",
+   "u": "https://divisare.com/authors/2144818614-emontenegro",
+   "foto": {
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1589309236/bssqfblx7kh5zlgfas8m/commerzn-emontenegro-freitas-reis-villa.jpg",
+    "t": "Freitas Reis Villa",
+    "u": "https://divisare.com/projects/424858-commerzn-emontenegro-freitas-reis-villa"
+   },
+   "obras": [
+    {
+     "t": "Freitas Reis Villa",
+     "u": "https://divisare.com/projects/424858-commerzn-emontenegro-freitas-reis-villa",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1589309236/bssqfblx7kh5zlgfas8m/commerzn-emontenegro-freitas-reis-villa.jpg",
+     "l": "Cascais",
+     "a": "Commerzn"
+    },
+    {
+     "t": "SO HOUSE",
+     "u": "https://divisare.com/projects/411127-phyd-arquitectura-emontenegro-so-house",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1563990806/gt5xzazyfirdfa1pa2op/phyd-arquitectura-emontenegro-so-house.jpg",
+     "l": "Serra de Aire e Candeeiros",
+     "a": "Phyd Arquitectura"
+    },
+    {
+     "t": "A Square in Summer",
+     "u": "https://divisare.com/projects/415292-promontorio-francisco-nogueira-emontenegro-a-square-in-summer",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1571814560/dearpkttvtvfak0rkhat/promontorio-francisco-nogueira-emontenegro-a-square-in-summer.jpg",
+     "l": "Lisbon",
+     "a": "PROMONTORIO"
+    },
+    {
+     "t": "Shepherd's House",
+     "u": "https://divisare.com/projects/386901-linha-de-terra-architecture-emontenegro-shepherd-s-house",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1527588508/z4efcy8qfelvdbowotmx/linha-de-terra-architecture-emontenegro-shepherd-s-house.jpg",
+     "l": "Torres Vedras",
+     "a": "Linha de Terra Architecture"
+    },
+    {
+     "t": "Apartment in Chiado",
+     "u": "https://divisare.com/projects/365655-commerzn-emontenegro-apartment-in-chiado",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1504778692/klqm39yfxdbwmzqfsbso/commerzn-emontenegro-apartment-in-chiado.jpg",
+     "l": "Lisboa",
+     "a": "Commerzn"
+    },
+    {
+     "t": "Apartment in Campo de Ourique",
+     "u": "https://divisare.com/projects/346357-commerzn-emontenegro-apartment-in-campo-de-ourique",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1497260585/qte5vtpwk9tbn30icbep/commerzn-emontenegro-apartment-in-campo-de-ourique.jpg",
+     "l": "Lisboa",
+     "a": "Commerzn"
     }
    ]
   },
@@ -2703,6 +2705,34 @@
    ]
   },
   {
+   "id": "2145011390",
+   "n": "Estudio Peso",
+   "c": "Lisboa",
+   "sec": "LVT",
+   "u": "https://divisare.com/authors/2145011390-estudio-peso",
+   "foto": {
+    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1620690142/rqsx7z85aucynupcblil/estudio-ods-estudio-peso-house-in-olhao.jpg",
+    "t": "House in Olhão",
+    "u": "https://divisare.com/projects/441995-estudio-ods-estudio-peso-house-in-olhao"
+   },
+   "obras": [
+    {
+     "t": "House in Olhão",
+     "u": "https://divisare.com/projects/441995-estudio-ods-estudio-peso-house-in-olhao",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1620690142/rqsx7z85aucynupcblil/estudio-ods-estudio-peso-house-in-olhao.jpg",
+     "l": "Olhão",
+     "a": "estudio ODS"
+    },
+    {
+     "t": "Bairro Operário House",
+     "u": "https://divisare.com/projects/451805-taep-aap-estudio-peso-bairro-operario-house",
+     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1638799224/veyemvbuigpr2ctmfflb/taep-aap-estudio-peso-bairro-operario-house.jpg",
+     "l": "Lagos",
+     "a": "TAEP+AAP"
+    }
+   ]
+  },
+  {
    "id": "2144725786",
    "n": "Pedro Sadio Photography",
    "c": "Lisboa",
@@ -3028,27 +3058,6 @@
      "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1/project_images/3317697/00-3/luisa-valente-rui-correia-ampliacao-e-conservacao-do-cemiterio-de-sendim-no-2-tanatorio.jpg",
      "l": "Matosinhos",
      "a": "Luísa Valente"
-    }
-   ]
-  },
-  {
-   "id": "2145011390",
-   "n": "Estudio Peso",
-   "c": "Lisboa",
-   "sec": "LVT",
-   "u": "https://divisare.com/authors/2145011390-estudio-peso",
-   "foto": {
-    "src": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1638799224/veyemvbuigpr2ctmfflb/taep-aap-estudio-peso-bairro-operario-house.jpg",
-    "t": "Bairro Operário House",
-    "u": "https://divisare.com/projects/451805-taep-aap-estudio-peso-bairro-operario-house"
-   },
-   "obras": [
-    {
-     "t": "Bairro Operário House",
-     "u": "https://divisare.com/projects/451805-taep-aap-estudio-peso-bairro-operario-house",
-     "i": "https://images.divisare.com//images/w_400,q_auto,f_auto/v1638799224/veyemvbuigpr2ctmfflb/taep-aap-estudio-peso-bairro-operario-house.jpg",
-     "l": "Lagos",
-     "a": "TAEP+AAP"
     }
    ]
   },

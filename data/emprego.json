@@ -1,8 +1,27 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "v": 2,
- "total_fonte": 50,
+ "total_fonte": 51,
  "ofertas": [
+  {
+   "id": 4812,
+   "t": "Arquiteto(a) | DGN, LDA - Aveiro",
+   "ent": "DGN, Lda",
+   "loc": "Rua Dr Mário Sacramento, Edificio Colombo II, Bloco III, 836 - 3810-106 Aveiro",
+   "sec": "CENTRO",
+   "lat": 40.6285,
+   "lng": -8.64799,
+   "prazo": "2027-01-15",
+   "pub": "2026-12-22",
+   "resumo": "Arquiteto(a) a tempo inteiro em Aveiro, para projetos de arquitetura, obras e remodelação de habitações. Candidaturas com CV + portfólio para geral@mioconcept.com",
+   "resumo_txt": "Arquiteto(a) a tempo inteiro em Aveiro, para projetos de arquitetura, obras e remodelação de habitações. Candidaturas com CV + portfólio para geral@mioconcept.com",
+   "descricao": "Atelier Mioconcept, especialista em arquitetura, obras e remodelações, procura Arquiteto(a) para Aveiro, a tempo inteiro. Procuramos formação em Arquitetura, portfólio criativo, domínio de 2D/3D (AutoCAD, SketchUp, 3ds Max, Revit ou similares), acompanhamento de obras e espírito comercial. Oferecemos projetos desafiantes, equipa especializada e crescimento profissional.",
+   "funcoes": "Arquiteto(a)",
+   "requisitos": "• Formação e experiência em Arquitetura de habitação, comércio e serviços;\n• Inscrição em vigor como arquitecto;\n• Portfólio que demonstre criatividade e atenção ao detalhe;\n• Domínio de desenho 2D e modelação 3D (AutoCAD, SketchUp, 3ds Max, Revit ou similares);\n• Espírito comercial e capacidade de comunicação;\n• Autonomia e proatividade.",
+   "email": "geral@mioconcept.com",
+   "entrevista": "João Fonseca - 910827331 | Arqta Ana Alves - 910827333",
+   "site": ""
+  },
   {
    "id": 4811,
    "t": "Arquiteto/a - Castelo Branco",

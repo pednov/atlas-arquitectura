@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "fontes": [
   {
    "id": "construir",
@@ -38,6 +38,50 @@
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
   {
+   "d": "2026-12-23",
+   "f": "eco",
+   "tema": "Urbanismo",
+   "t": "Serviços mínimos para greves da higiene urbana em Lisboa",
+   "m": "Lisboa",
+   "u": "https://eco.sapo.pt/2026/12/23/decretados-servicos-minimos-para-greves-da-higiene-urbana-em-lisboa",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-44138763-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Obras nas escolas atrasam devido a custos 'excessivos'",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/23/obras-nas-escolas-enfrentam-entraves-nos-custos-e-151-projetos-continuam-a-espera-de-aprovacao",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/07/cropped-leiria-kristin-6meses11.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Sebastian Ferrão celebrates structural timber in self-built London home",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/23/wood-house-sebastian-ferrao",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/wood-house-sebastian-ferrao-london-timber-sq_dezeen_2364_col_1-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "The 10 biggest architecture stories of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/biggest-architecture-stories-2026_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
    "d": "2026-12-22",
    "f": "dezeen",
    "tema": "Património",
@@ -67,6 +111,28 @@
    "u": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition",
    "sec": "INT",
    "auto": true
+  },
+  {
+   "d": "2026-12-22",
+   "f": "construir",
+   "tema": "Habitação",
+   "t": "Amura: a memória de um edifício reinventado",
+   "m": "Fragmentos",
+   "u": "https://construir.pt/2026/12/22/amura-a-memoria-de-um-edificio-reinventado",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://backoffice.construir.pt/app/uploads/2026/12/Saboia_Exterior_Cam02_01-300x170.jpg"
+  },
+  {
+   "d": "2026-12-22",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Empresas de lixo exigem mais dinheiro às autarquias no Natal",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/22/empresas-de-recolha-do-lixo-exigem-reforco-financeiro-no-natal-as-autarquias",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-doc2024122744138762jsg-6801.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-21",
@@ -370,28 +436,6 @@
   },
   {
    "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Opinião",
-   "t": "\"Playing GTA VI has made me think more inquisitively about how I move through my own city\"",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/16/playing-gta-vi-has-made-me-think-more-inquisitively-about-how-i-move-through-my-own-city",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/gta-VI-vice-city-rockstar_dezeen_2364_col_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "The top 10 skyscrapers of 2026",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/16/top-skyscrapers-2026-review",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/07/north-tower-skyscraper-chicago-som-sq_dezeen_2364_col_0-411x411.jpg"
-  },
-  {
-   "d": "2026-12-16",
    "f": "eco",
    "tema": "Habitação",
    "t": "Novos códigos da construção e mediação avançam em janeiro",
@@ -526,39 +570,6 @@
    "u": "https://eco.sapo.pt/2026/12/14/jovens-sem-casa-propria-cresce-em-portugal-ao-triplo-do-ritmo-da-europa",
    "sec": "NAC",
    "auto": true
-  },
-  {
-   "d": "2026-12-14",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Quando o investimento cresce mais depressa do que a cidade",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/14/quando-o-investimento-cresce-mais-depressa-do-que-a-cidade",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-sines-capital-investimento65-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-14",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Governo prolonga garantia pública para jovens comprarem casa até ao final de 2027",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/14/governo-prolonga-garantia-publica-para-jovens-comprarem-casa-ate-final-de-2027",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-41424520-scaled-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-14",
-   "f": "eco",
-   "tema": "Mobilidade",
-   "t": "Metro de Lisboa quer ser operador da ligação ao novo aeroporto",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/14/metro-de-lisboa-quer-ser-operador-da-ligacao-ao-novo-aeroporto",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/05/cropped-metro-linha-circular35.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-14",
