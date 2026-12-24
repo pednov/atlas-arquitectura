@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,50 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-24",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Em 5 anos, só 1 imóvel da Defesa para habitação teve obras",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/24/defesa-deu-oito-imoveis-para-habitacao-so-um-teve-obras-cinco-anos-depois",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2023/11/cropped-37155651-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-24",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Casas fora do PRR vão ter apoio europeu entre 85% e 60%",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/24/casas-fora-do-prr-vao-ter-apoio-europeu-entre-85-e-60",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/08/cropped-45445303-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-24",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "MVRDV \"pushes the boundaries of what we see as normal\" with photovoltaic-covered building in Taiwan",
+   "m": "Taiwan",
+   "u": "https://www.dezeen.com/2026/12/24/mvrdv-sun-rock-solar-panels",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/sun-rock-mvrdv-architecture-taiwan-solar-power-renewables-offices-workshop_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-24",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The top 10 holiday homes and cabins of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/24/top-holiday-homes-2026-review",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/05/yogis-cabin-built-works-east-sussex-uk-residential-holiday-homes_dezeen_2364_sq-411x411.jpg"
+  },
   {
    "d": "2026-12-23",
    "f": "eco",
@@ -80,6 +124,48 @@
    "sec": "INT",
    "auto": true,
    "img": "https://static-2026.dezeen.com/uploads/2026/12/biggest-architecture-stories-2026_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "construir",
+   "tema": "Obra",
+   "t": "Black Timber: A casa escura e rugosa por fora e luminosa por dentro",
+   "m": "SO Arquitetura & Design",
+   "u": "https://construir.pt/2026/12/23/black-timber-a-casa-escura-e-rugosa-por-fora-e-luminosa-por-dentro",
+   "sec": "NAC",
+   "auto": true
+  },
+  {
+   "d": "2026-12-23",
+   "f": "eco",
+   "tema": "Mobilidade",
+   "t": "Câmara de Comércio de Ponta Delgada insiste que quebra contratual retirou Ryanair dos Açores",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/23/camara-de-comercio-de-ponta-delgada-insiste-que-quebra-contratual-retirou-ryanair-dos-acores",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2023/08/cropped-40095714-scaled-6.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "dezeen",
+   "tema": "Actualidade",
+   "t": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-23",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida",
+   "sec": "INT",
+   "auto": true
   },
   {
    "d": "2026-12-22",
@@ -359,39 +445,6 @@
    "auto": true
   },
   {
-   "d": "2026-12-17",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "AI agents could be \"completely transformative\" for architecture and construction",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/17/ai-agents-trimble-dimensions",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/SketchUp-3D-software_dezeen_01sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-17",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Downloadable timber sauna by Tekla is intended to be \"recreated or reinterpreted\"",
-   "m": "Dinamarca",
-   "u": "https://www.dezeen.com/2026/12/17/downloadable-timber-sauna-tekla",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/tekla-sauna-tekla-mentze-ottenstein-sq_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-17",
-   "f": "dezeen",
-   "tema": "Actualidade",
-   "t": "Waldorf Astoria supertall skyscraper tops out in Miami",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/waldorf-miami-topping-out_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
    "d": "2026-12-16",
    "f": "construir",
    "tema": "Concurso",
@@ -422,17 +475,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc2024080743361328826a5105.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-16",
-   "f": "dezeen",
-   "tema": "Habitação",
-   "t": "OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters",
-   "m": "Eslovénia",
-   "u": "https://www.dezeen.com/2026/12/16/housing-on-the-marshes-ofis-architects",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/housing-on-the-marshes-ofis-architects-architecture-slovenia-residential-miran-kambic_dezeen_2364_sq-1024x1024.jpg"
   },
   {
    "d": "2026-12-16",
@@ -489,28 +531,6 @@
   },
   {
    "d": "2026-12-15",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Rendas e alunos sem aulas, o mapa que liga duas crises",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/15/rendas-e-alunos-sem-aulas-o-mapa-que-liga-duas-crises",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/12/cropped-29085493-scaled-3.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-15",
-   "f": "eco",
-   "tema": "Mobilidade",
-   "t": "Velocidade, seguro, bloqueio remoto e teste anti álcool. As novas regras para trotinetes no Porto",
-   "m": "Porto",
-   "u": "https://eco.sapo.pt/2026/12/15/velocidade-seguro-bloqueio-remoto-e-teste-anti-alcool-as-novas-regras-para-trotinetes-no-porto",
-   "sec": "NORTE",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/10/cropped-amerca-trotinetes-2025-03.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-15",
    "f": "inst",
    "tema": "Prémio",
    "t": "Prémio Maria José Estanco, 2.ª edição, 2027 Chamada à submissão de candidaturas",
@@ -559,16 +579,6 @@
    "m": "Lisboa",
    "u": "https://lisboaparapessoas.pt/2026/12/14/objectos-perdidos-livros-bibliotecas-lisboa",
    "sec": "LVT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-14",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Jovens sem casa própria crescem em Portugal ao triplo do ritmo da Europa",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/14/jovens-sem-casa-propria-cresce-em-portugal-ao-triplo-do-ritmo-da-europa",
-   "sec": "NAC",
    "auto": true
   },
   {
