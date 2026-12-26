@@ -1,4 +1,4 @@
-2026-12-25 12:23 UTC
+2026-12-26 11:47 UTC
 Encomenda: 18 fichas na listagem
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
@@ -25,7 +25,6 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-27 “Tenho praticamente a idade da Revolução e nunca vi isto na minha vida.” A noite em que a acampada foi pelo direito à manifestação | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
   nova notícia (ECO): 2026-12-14 Jovens sem casa própria crescem ao triplo do ritmo da Europa | sem imagem
-  nova notícia (ECO): 2026-12-14 Quando o investimento cresce mais depressa do que a cidade | imagem
   nova notícia (ECO): 2026-12-14 Comprar casa ou bens num leilão judicial? Há novas regras | imagem
   nova notícia (ECO): 2026-12-12 Dia de luta pelos preços das casas regressa às ruas | imagem
   nova notícia (ECO): 2026-12-11 Obras licenciadas descem pelo quinto trimestre consecutivo | imagem
@@ -59,8 +58,11 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-08 Daniel Libeskind, Praemium Imperiale 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-09-04 María Moreno en el MUREC | imagem
   nova notícia (Arquitectura Viva): 2026-09-02 Elia Zenghelis (1937–2026) | sem imagem
-  nova notícia (Dezeen): 2026-12-24 Dado Castello Branco creates "shared center for everyday life" in São Paulo house | imagem
+  nova notícia (Dezeen): 2026-12-26 Edward McCann Architects transforms 1980s garage into light-filled artist's studio | imagem
+  nova notícia (Dezeen): 2026-12-26 The best hotels of 2026 | imagem
+  nova notícia (Dezeen): 2026-12-26 Scott Brownrigg transforms Singapore cinema into "library-plex" | imagem
   nova notícia (Dezeen): 2026-12-17 Waldorf Astoria supertall skyscraper tops out in Miami | imagem
+  nova notícia (Dezeen): 2026-12-17 Aric Chen steps down as director of Zaha Hadid Foundation | sem imagem
   nova notícia (Dezeen): 2026-12-17 AI agents could be "completely transformative" for architecture and construction | imagem
   nova notícia (Dezeen): 2026-12-16 Multi-tone masonry lends "illusion of lightness" to Bard College student dormitories | imagem
   nova notícia (Dezeen): 2026-12-16 OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters | imagem
@@ -76,19 +78,16 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-14 PES Architects uses a palette of copper and spruce for concert hall in Finland | imagem
   nova notícia (Dezeen): 2026-12-14 The best architecture of 2026 | imagem
   nova notícia (Dezeen): 2026-12-14 Make Room exhibition stresses "scale and realities of youth homelessness" in London | imagem
-  nova notícia (Dezeen): 2026-12-13 Grey-green walls and wood accents add warmth to concrete hotel in Mexico by Espacio 18 Arquitectura | sem imagem
-  nova notícia (Dezeen): 2026-12-12 Neolithic longhouses inform CobBauge community hub by Studio Dera | imagem
-  nova notícia (Dezeen): 2026-12-11 Former White House ballroom architect unseats Kengo Kuma on War on Terrorism memorial design | imagem
-Concursos: 0 novos, 10 no total. Notícias: 68 novas, 142 no total.
+Concursos: 0 novos, 10 no total. Notícias: 67 novas, 142 no total.
 Dados gravados.
 Fotógrafos: lista de 2026-12-23, ainda com menos de uma semana.
 
-SILUC 2026-12-25 12:23 UTC
-  a ler alterações e regulamentação de 286 diplomas
-  relações: 100 de 286
-  relações: 200 de 286
-  alterações e regulamentação lidas em 286 diplomas (0 falhas)
+SILUC 2026-12-26 11:47 UTC
+  a ler alterações e regulamentação de 278 diplomas
+  relações: 100 de 278
+  relações: 200 de 278
+  alterações e regulamentação lidas em 278 diplomas (0 falhas)
   1842 fichas recebidas de 1842
-  1842 diplomas em 7 temas gravados (286 novos ou alterados)
-Bolsa de emprego: 51 de 51 ofertas lidas em 11 páginas
-Bolsa de emprego: sem alterações
+  1842 diplomas em 7 temas gravados (278 novos ou alterados)
+Bolsa de emprego: 50 de 50 ofertas lidas em 10 páginas
+Bolsa de emprego: 50 ofertas em vigor gravadas

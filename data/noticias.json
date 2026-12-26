@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,39 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-26",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Edward McCann Architects transforms 1980s garage into light-filled artist's studio",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/26/translucent-artists-studio-edward-mccann-architects",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/fionas-studio-edward-mccann-architects-renovation-hertfordshire-uk_dezeen_2364_sq_18-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-26",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The best hotels of 2026",
+   "m": "",
+   "u": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/04/not-a-hotel-setouchi-big-architecture-hotels-villas-japan-rammed-earth_dezeen_2364_sq2-411x411.jpg"
+  },
+  {
+   "d": "2026-12-26",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Scott Brownrigg transforms Singapore cinema into \"library-plex\"",
+   "m": "Singapura",
+   "u": "https://www.dezeen.com/2026/12/26/scott-brownrigg-ang-mo-kio-library-plex",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/scott-brownrigg-ang-mo-kio-library-plex_dezeen_2364_col_0-1024x1024.jpg"
+  },
   {
    "d": "2026-12-24",
    "f": "eco",
@@ -383,17 +416,6 @@
   },
   {
    "d": "2026-12-18",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Madeleine Blanchfield designs off-grid Australian home to let the land “reveal its own potential”",
-   "m": "Austrália",
-   "u": "https://www.dezeen.com/2026/12/18/madeleine-blanchfield-seafarm-house-australia",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/madeleine-blanchfield-architects-seafarm-house-australia_dezeen_1704_col_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-18",
    "f": "construir",
    "tema": "Exposição",
    "t": "Centenário da Cooperativa ‘O Problema da Habitação’ abre com conferências na FAUP",
@@ -422,28 +444,6 @@
    "u": "https://eco.sapo.pt/2026/12/18/sines-avanca-com-alteracao-ao-plano-de-urbanizacao-para-promover-habitacao-c-audio",
    "sec": "ALT",
    "auto": true
-  },
-  {
-   "d": "2026-12-18",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "JPG.Arq clads compact lake house with corrugated metal in São Paulo",
-   "m": "Brasil",
-   "u": "https://www.dezeen.com/2026/12/18/jpg-arq-clads-compact-lake-house-with-corrugated-metal-in-sao-paulo",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/jpg-arq-ibiuna-house-brazil_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-18",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "PUP Architects creates self-designed studio in wood-clad shipping container",
-   "m": "Reino Unido",
-   "u": "https://www.dezeen.com/2026/12/18/pup-architects-hq-london",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/pup-hq-pup-architects-london-sq_dezeen_2364_col_1-1024x1024.jpg"
   },
   {
    "d": "2026-12-16",
