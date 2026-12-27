@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recolha diária do ATLAS: concursos (plataforma Encomenda) e notícias (Construir, ArchDaily, Lisboa Para Pessoas,
+"""Recolha diária do ATLAS: concursos (plataforma Encomenda, Portal BASE com os anúncios do Diário da República, e TED) e notícias (Construir, ArchDaily, Lisboa Para Pessoas,
 ECO, Arquitectura Viva, Dezeen e as notícias institucionais, que a página não identifica).
 
 Lê data/concursos.json e data/noticias.json, junta o que é novo e grava-os de volta.
@@ -631,14 +631,292 @@ def archdaily(existentes):
         novos.append(n)
     return novos
 
+# ---------------------------------------------------------------- concursos públicos: Portal BASE (anúncios do Diário da República) e TED
+# Pedido do Pedro, 27 Dez. 2026: «o separador de concursos tem de ser constantemente actualizado porque há concursos a sair
+# diariamente». A Encomenda publica poucos; os procedimentos de projecto saem todos os dias no Diário da República, 2.ª série,
+# e o Portal BASE reúne esses anúncios com o código CPV. O TED traz os que passam os limiares europeus (também saem no DR,
+# por isso só entram os que o BASE ainda não trouxe).
+# O BASE tem uma firewall (WebKnight) que bloqueia quem faz muitos pedidos seguidos: poucos pedidos, com pausa entre eles,
+# e pára ao primeiro bloqueio.
+
+BASE = 'https://www.base.gov.pt/Base4/pt'
+BASE_PAUSA = 2.5
+# serviços de arquitectura e afins (7120 a 7125), urbanismo e arquitectura paisagista (7140 a 7142)
+CPV_ARQ = ['71200000', '71210000', '71220000', '71221000', '71222000', '71223000', '71230000', '71240000', '71241000',
+           '71242000', '71243000', '71244000', '71245000', '71246000', '71247000', '71248000', '71250000', '71251000',
+           '71400000', '71410000', '71420000', '71421000']
+CPV_PREF = ('7120', '7121', '7122', '7123', '7124', '7125', '7140', '7141', '7142')
+OBRA = (r'edif[ií]c|escola|escolar|liceu|habita[cç]|fogos|requalifica|reabilita|remodela|amplia[cç]|arquitet|arquitect|equipament|'
+        r'museu|biblioteca|teatro|cine|audit[oó]rio|centro de sa[uú]de|unidade de sa[uú]de|hospital|lar\b|creche|pavilh|mercado|'
+        r'piscina|jardim|parque urbano|pra[cç]a|largo|espa[cç]o p[uú]blico|frente ribeirinha|pal[aá]cio|convento|igreja|quartel|'
+        r'tribunal|pa[cç]os do concelho|resid[eê]ncia')
+NAO_OBRA = (r'\brede[s]? de|abastecimento de [aá]gua|saneamento|drenagem|[aá]guas residuais|estrada|rodovi|ferrovi|\bETAR\b|'
+            r'barragem|reservat[oó]rio|aplicacional|software|inform[aá]tic|impress[aã]o|seguran[cç]a em fase|coordena[cç][aã]o de seguran|'
+            r'fiscaliza|via de liga[cç]|variante|rotunda|n[oó] de liga|portos? de pesca|molhe|quebra-mar|dragagem')
+GENERICAS = set('concurso publico internacional limitado previa qualificacao concecao concepcao aquisicao servico servicos elaboracao '
+                'projeto projetos projecto projectos execucao prestacao destinado destinada para de da do das dos e a o em no na nos '
+                'nas com ao aos procedimento estudo estudos previo previa especialidades arquitetura arquitectura engenharia lote lotes '
+                'adjudicar por relativo relativa referente servicos tecnicos tecnico'.split())
+
+def _ddmmaaaa(s):
+    m = re.match(r'(\d{2})-(\d{2})-(\d{4})', s or '')
+    return f'{m.group(3)}-{m.group(2)}-{m.group(1)}' if m else None
+
+def _eur(s):
+    if not s: return None
+    try: return round(float(re.sub(r'[^\d,]', '', str(s)).replace(',', '.')))
+    except ValueError: return None
+
+def _chave(t):
+    return {w for w in re.findall(r'[a-z0-9]+', fold(t)) if len(w) > 2 and w not in GENERICAS}
+
+def titulo_publico(t):
+    """Designação do anúncio arrumada para a ficha: sem a referência interna à cabeça, sem fórmulas e sem maiúsculas a gritar."""
+    t = limpar(re.sub(r'\s+', ' ', t or '')).strip(' .;')
+    t = re.sub(r'^[A-Z0-9][A-Z0-9/_.\-ºª ]{2,30}?\s*[-–:]\s+(?=[A-Za-zÀ-ú])', '', t)          # «CP/2026/36_DEGA - », «CT-26/01420: »
+    t = re.sub(r'^(concurso p[uú]blico( internacional)?|procedimento),?\s+(destinad[oa] [àa]|para a|para)\s+', '', t, flags=re.I)
+    t = re.sub(r'^presta[cç][aã]o de servi[cç]os (para|de) (a )?', '', t, flags=re.I)
+    letras = [c for c in t if c.isalpha()]
+    if letras and sum(c.isupper() for c in letras) / len(letras) > .7:
+        t = t.lower()
+    return (t[:1].upper() + t[1:]) if t else t
+
+def programa_de(t):
+    f = fold(t)
+    for prog, rx in [('Ensino', r'escol|liceu|jardim de infancia|ensino|universidad|faculdade|instituto superior'),
+                     ('Saúde e acção social', r'saude|hospital|\busf\b|\bucc\b|cuidados|\blar\b|creche|residencia senior|apoio social'),
+                     ('Habitação', r'habitac|fogos|realojamento|residencia(s)? (de estudantes|universitaria)|bairro'),
+                     ('Cultura', r'museu|biblioteca|teatro|cine|cultur|auditorio|arquivo|palacio|convento|patrimonio|monumento'),
+                     ('Desporto', r'pavilhao|piscina|desportiv|estadio|campo de jogos'),
+                     ('Espaço público', r'praca|largo|jardim|parque|espaco publico|requalificacao urbana|frente ribeirinha|percurso|ciclovia|marginal|avenida|rua'),
+                     ('Equipamento público', r'mercado|pacos do concelho|edificio municipal|quartel|tribunal|bombeiros|esquadra|loja do cidadao|cemiterio'),
+                     ('Urbanismo', r'plano de pormenor|plano de urbanizacao|plano diretor|loteamento|urbanismo')]:
+        if re.search(rx, f): return prog
+    return None
+
+def tipo_publico(modelo, contrato, t):
+    f = fold(' '.join([modelo or '', t or '']))
+    if 'ideias' in f: return 'Concurso de ideias'
+    if 'concec' in f or 'concep' in f: return (modelo or 'Concurso de concepção').replace('conceção', 'concepção')
+    return f'{modelo or "Procedimento"} para aquisição de serviços de projecto'
+
+def _local(*textos):
+    """Concelho citado («no concelho de Oeiras», «em Moreira, Maia») ou entidade («Município da Maia»)."""
+    for t in textos:
+        ft = fold(t)
+        m = re.search(r'(?:munic[i]pio|camara municipal|junta de freguesia) d[eoa]s? ([a-z \-]+)', ft)
+        if m:
+            nome = re.sub(r'\s+', ' ', m.group(1)).strip()
+            for k, sec in sorted(CONC_F.items(), key=lambda kv: -len(kv[0])):
+                if nome.startswith(k): return _nome(k), sec
+        m = re.search(r'concelho d[eoa]s? ([a-z \-]+)', ft)
+        if m:
+            for k, sec in sorted(CONC_F.items(), key=lambda kv: -len(kv[0])):
+                if m.group(1).strip().startswith(k): return _nome(k), sec
+    c, s = regiao_de(*textos)
+    if s: return c, s
+    for t in textos:
+        c, s = regiao_do_local(t)
+        if s: return c, s
+    return None, None
+
+class Bloqueado(Exception):
+    pass
+
+def _base_sessao():
+    s = requests.Session(); s.headers.update(UA)
+    r = s.get(BASE + '/pesquisa/?type=anuncios', timeout=30)
+    m = re.search(r"version['\"]?\s*[:=]\s*['\"]?(\d+\.\d+)", r.text)
+    return s, (m.group(1) if m else '138.0')
+
+def _base_post(s, versao, dados):
+    time.sleep(BASE_PAUSA)
+    r = s.post(BASE + '/resultados/', data=dict(dados, version=versao), timeout=40,
+               headers={'X-Requested-With': 'XMLHttpRequest', 'Referer': BASE + '/pesquisa/?type=anuncios'})
+    if r.status_code == 999 or 'WebKnight' in r.text[:600]:
+        raise Bloqueado('firewall do BASE')
+    r.raise_for_status()
+    return r.json()
+
+def _base_pesquisa(s, versao, desde, ate, **filtro):
+    q = '&'.join(f'{k}={requests.utils.quote(str(v))}' for k, v in
+                 dict({'texto': '', 'desdedatapublicacao': desde, 'atedatapublicacao': ate}, **filtro).items())
+    itens, p = [], 0
+    while p < 5:
+        d = _base_post(s, versao, {'type': 'search_anuncios', 'query': q, 'sort': '-drPublicationDate', 'page': p, 'size': 100})
+        itens += d.get('items', [])
+        if (p + 1) * 100 >= d.get('total', 0): break
+        p += 1
+    return itens
+
+def base_aceita(d):
+    cpv = re.sub(r'\D', '', (d.get('cpvs') or '')[:10])[:8]
+    t = d.get('contractDesignation') or ''
+    if re.search(NAO_OBRA, t, flags=re.I): return False
+    if 'conce' in fold(d.get('modelType')) and not cpv.startswith('45'): return True
+    if cpv.startswith(CPV_PREF): return True
+    if cpv.startswith('713') and re.search(OBRA, t, flags=re.I): return True
+    return False
+
+def base(C, vistos):
+    """Anúncios de procedimento com serviços de arquitectura publicados no Diário da República, lidos no Portal BASE."""
+    tem = [c for c in C['concursos'] if c.get('base_id')]
+    desde = (HOJE - timedelta(days=12 if tem else 45)).isoformat()
+    ate = HOJE.isoformat()
+    try:
+        s, versao = _base_sessao()
+        cand = {}
+        for cpv in CPV_ARQ:
+            for it in _base_pesquisa(s, versao, desde, ate, cpv=cpv): cand[it['id']] = it
+        n_cpv = len(cand)
+        for txt in ['conceção', 'projeto', 'projetos', 'arquitetura']:
+            for it in _base_pesquisa(s, versao, desde, ate, texto=txt): cand.setdefault(it['id'], it)
+        log(f'BASE: {n_cpv} anúncios pelos códigos CPV de arquitectura e {len(cand) - n_cpv} pelo texto, desde {desde}')
+        conhecidos = {c['base_id'] for c in tem} | set(vistos.get('base', {}))
+        novos = []
+        for i, it in sorted(cand.items()):
+            if i in conhecidos: continue
+            d = _base_post(s, versao, {'type': 'detail_anuncios', 'id': i})
+            vistos.setdefault('base', {})[i] = HOJE.isoformat()
+            if not base_aceita(d): continue
+            novos.append((it, d))
+    except Bloqueado as ex:
+        log('BASE: interrompido,', ex, '(fica para a próxima recolha)'); return []
+    except Exception as ex:
+        log('BASE: falhou', repr(ex)); return []
+    fichas = []
+    for it, d in novos:
+        t = d.get('contractDesignation') or it.get('contractDesignation') or ''
+        pub = _ddmmaaaa(d.get('drPublicationDate') or it.get('drPublicationDate'))
+        entrega = _ddmmaaaa(it.get('proposalDeadline') or '') or _ddmmaaaa(d.get('proposalDeadline') or '')
+        m = re.match(r'\s*(\d+)\s*dias', str(d.get('proposalDeadline') or it.get('proposalDeadline') or ''))
+        if not entrega and m and pub:
+            entrega = (date.fromisoformat(pub) + timedelta(days=int(m.group(1)))).isoformat()
+        if not entrega: continue
+        ent = '; '.join(e.get('description', '') for e in d.get('contractingEntities') or []) or it.get('contractingEntity', '')
+        concelho, sec = _local(t, ent)
+        links = []
+        if d.get('reference'): links.append(['Anúncio no DR', d['reference']])
+        if d.get('contractingProcedureUrl'): links.append(['Peças na plataforma', d['contractingProcedureUrl']])
+        fichas.append({'titulo': titulo_publico(t), 'promotor': limpar(ent) or None, 'concelho': concelho, 'sec': sec,
+                       'local': concelho, 'programa': programa_de(t), 'tipo': tipo_publico(d.get('modelType'), d.get('contractType'), t),
+                       'entrega': entrega, 'esclarecimentos': None, 'premios': [], 'valor_base': _eur(d.get('basePrice') or it.get('basePrice')),
+                       'custo_obra': None, 'fonte': 'base', 'url': f'{BASE}/detalhe/?type=anuncios&id={it["id"]}', 'links': links,
+                       'recomendacao': None, 'publicado': pub, 'auto': True, 'base_id': it['id'],
+                       'proc': d.get('contractingProcedureId'), 'alteracao': 'altera' in fold(d.get('type'))})
+    return fichas
+
+TED_API = 'https://api.ted.europa.eu/v3/notices/search'
+NUTS_SEC = {'PT11': 'NORTE', 'PT16': 'CENTRO', 'PT19': 'CENTRO', 'PT17': 'LVT', 'PT1A': 'LVT', 'PT1B': 'LVT', 'PT1D': 'LVT',
+            'PT18': 'ALT', 'PT1C': 'ALT', 'PT15': 'ALG', 'PT20': 'ACORES', 'PT30': 'MAD'}
+
+def ted(C):
+    """Anúncios de concurso portugueses com serviços de arquitectura no TED (Jornal Oficial da União Europeia)."""
+    tem = [c for c in C['concursos'] if c.get('ted')]
+    desde = (HOJE - timedelta(days=21 if tem else 60)).strftime('%Y%m%d')
+    q = (f'classification-cpv IN ({" ".join(CPV_ARQ)}) AND buyer-country IN (PRT) AND publication-date >= {desde} '
+         'AND notice-type IN (cn-standard cn-social cn-desg pin-cfc-standard pin-cfc-social)')
+    campos = ['publication-number', 'publication-date', 'notice-title', 'buyer-name', 'buyer-city', 'notice-type',
+              'deadline-receipt-tender-date-lot', 'deadline-receipt-request', 'classification-cpv', 'place-of-performance']
+    try:
+        r = requests.post(TED_API, json={'query': q, 'fields': campos, 'limit': 100, 'page': 1, 'scope': 'ALL'},
+                          headers={'User-Agent': UA['User-Agent']}, timeout=60)
+        r.raise_for_status(); avisos = r.json().get('notices', [])
+    except Exception as ex:
+        log('TED: falhou', repr(ex)); return []
+    log(f'TED: {len(avisos)} anúncios portugueses com serviços de arquitectura desde {desde}')
+    conhecidos = {c['ted'] for c in tem}
+    fichas = []
+    for n in avisos:
+        num = n.get('publication-number')
+        if not num or num in conhecidos: continue
+        cpvs = n.get('classification-cpv') or []
+        tit = (n.get('notice-title') or {}).get('por') or next(iter((n.get('notice-title') or {}).values()), '')
+        t = tit.split(' – ', 2)[-1] if tit.count(' – ') >= 2 else tit
+        if cpvs and cpvs[0].startswith('45') and n.get('notice-type') != 'cn-desg': continue        # empreitadas
+        if re.search(NAO_OBRA, t, flags=re.I): continue
+        if cpvs and not cpvs[0].startswith(CPV_PREF) and not re.search(OBRA, t, flags=re.I): continue
+        prazos = sorted(set(x[:10] for x in (n.get('deadline-receipt-tender-date-lot') or []) + (n.get('deadline-receipt-request') or [])))
+        if not prazos: continue
+        futuros = [x for x in prazos if x >= HOJE.isoformat()]
+        entrega = futuros[0] if futuros else prazos[-1]
+        comprador = '; '.join(sum(((n.get('buyer-name') or {}).get(k, []) for k in ('por',)), [])) or \
+                    '; '.join(sum((v for v in (n.get('buyer-name') or {}).values()), []))
+        cidade = ' '.join(sum((v for v in (n.get('buyer-city') or {}).values()), [])) if isinstance(n.get('buyer-city'), dict) else ''
+        concelho, sec = _local(t, comprador, cidade)
+        if not sec:
+            for p in n.get('place-of-performance') or []:
+                if p[:4] in NUTS_SEC: sec = NUTS_SEC[p[:4]]; break
+        tipo = 'Concurso de concepção' if n.get('notice-type') == 'cn-desg' else 'Concurso público para aquisição de serviços de projecto'
+        fichas.append({'titulo': titulo_publico(t), 'promotor': limpar(comprador) or None, 'concelho': concelho, 'sec': sec,
+                       'local': concelho, 'programa': programa_de(t), 'tipo': tipo, 'entrega': entrega, 'esclarecimentos': None,
+                       'premios': [], 'valor_base': None, 'custo_obra': None, 'fonte': 'ted',
+                       'url': f'https://ted.europa.eu/pt/notice/-/detail/{num}', 'links': [['Anúncio no TED', f'https://ted.europa.eu/pt/notice/-/detail/{num}']],
+                       'recomendacao': None, 'publicado': (n.get('publication-date') or '')[:10] or None, 'auto': True, 'ted': num})
+    return fichas
+
+def _mesmo(a, b):
+    """Duas fichas do mesmo procedimento (fontes diferentes): mesma região, títulos parecidos e prazos próximos."""
+    if a.get('proc') and a.get('proc') == b.get('proc'): return True
+    if a.get('sec') and b.get('sec') and a['sec'] != b['sec']: return False
+    ka, kb = _chave(a['titulo']), _chave(b['titulo'])
+    if not ka or not kb: return False
+    jac = len(ka & kb) / len(ka | kb); cob = len(ka & kb) / min(len(ka), len(kb))
+    perto = abs((date.fromisoformat(a['entrega'][:10]) - date.fromisoformat(b['entrega'][:10])).days) <= 45
+    return (jac >= .5 or cob >= .8) and perto
+
+def juntar_publicos(C, novos):
+    """Junta as fichas do BASE e do TED às que já existem, sem repetir procedimentos (a ficha que já lá está fica e ganha as ligações)."""
+    entram = []
+    usados = {fold(c['id']) for c in C['concursos']}
+    for f in novos:
+        alvo = next((c for c in C['concursos'] + entram if _mesmo(c, f)), None)
+        if alvo:
+            for lk in f['links']:                       # uma ligação de cada tipo (o TED repete o procedimento nas rectificações)
+                if lk[0] not in {x[0] for x in alvo.get('links', [])} and lk[1] not in {x[1] for x in alvo.get('links', [])}:
+                    alvo.setdefault('links', []).append(lk)
+            for k in ('base_id', 'ted', 'proc'):
+                if f.get(k) and not alvo.get(k): alvo[k] = f[k]
+            if not alvo.get('valor_base') and f.get('valor_base'): alvo['valor_base'] = f['valor_base']
+            if f.get('alteracao') and f['entrega'] > alvo['entrega'][:10]:
+                log('  prazo alterado', alvo['titulo'][:60], alvo['entrega'][:10], '->', f['entrega'])
+                alvo['entrega'] = f['entrega']
+            continue
+        if excluir(f['titulo'], f['promotor'] or ''): continue
+        if f['entrega'] < (HOJE - timedelta(days=30)).isoformat(): continue       # procedimento antigo, já fora de prazo
+        base_id = re.sub(r'[^a-z0-9]+', '-', fold(f['titulo'])).strip('-')[:60] or 'concurso'
+        i, n = base_id, 2
+        while i in usados: i, n = f'{base_id}-{n}', n + 1
+        usados.add(i)
+        f = dict({'id': i}, **{k: v for k, v in f.items() if k != 'alteracao'})
+        log(f'  novo concurso ({f["fonte"]}):', f['titulo'][:90], f['entrega'], f['sec'])
+        entram.append(f)
+    return entram
+
 # ---------------------------------------------------------------- principal
 def main():
     C = load('concursos.json'); N = load('noticias.json')
     antes_c = json.dumps(C, sort_keys=True); antes_n = json.dumps(N, sort_keys=True)
 
     novos_c = encomenda(C['concursos'])
+    C['concursos'] += novos_c
+    # concursos públicos do Diário da República (pelo Portal BASE) e do TED (pedido do Pedro, 27 Dez. 2026)
+    VP = DATA / 'concursos-vistos.json'
+    vistos = json.loads(VP.read_text(encoding='utf-8')) if VP.exists() else {}
+    publicos = juntar_publicos(C, base(C, vistos) + ted(C))
+    novos_c += publicos; C['concursos'] += publicos
+    vistos['base'] = {k: v for k, v in vistos.get('base', {}).items() if v >= (HOJE - timedelta(days=90)).isoformat()}
+    VP.write_text(json.dumps(vistos, ensure_ascii=False, sort_keys=True) + '\n', encoding='utf-8')
+    for f in C['fontes']:
+        if f['id'] in ('base', 'dr', 'ted') and f.get('estado') != 'ligada':
+            f['estado'] = 'ligada'
+            f['nota'] = {'base': 'Anúncios de procedimentos de serviços de arquitectura, urbanismo e arquitectura paisagista (códigos CPV 7120 a 7125 e 7140 a 7142), lidos todos os dias.',
+                         'dr': 'Os anúncios da 2.ª série chegam pelo Portal BASE, com a ligação ao anúncio publicado.',
+                         'ted': 'Concursos portugueses acima dos limiares europeus que ainda não tenham chegado pelo Diário da República.'}[f['id']]
+            f['curto'] = {'base': 'BASE', 'dr': 'Diário da República', 'ted': 'TED'}[f['id']]
     limite_c = (HOJE - timedelta(days=550)).isoformat()      # fichas encerradas há mais de 18 meses saem
-    C['concursos'] = [c for c in C['concursos'] + novos_c if c['entrega'][:10] >= limite_c]
+    limite_auto = (HOJE - timedelta(days=60)).isoformat()    # as do BASE e do TED saem dois meses depois do prazo
+    C['concursos'] = [c for c in C['concursos'] if c['entrega'][:10] >= (limite_auto if c.get('fonte') in ('base', 'ted') else limite_c)]
 
     novos_n = (construir(N['noticias']) + archdaily(N['noticias']) + lisboaparapessoas(N['noticias'])
                + eco(N['noticias']) + arquitecturaviva(N['noticias']) + dezeen(N['noticias']) + institucional(N['noticias']))
@@ -680,8 +958,9 @@ def main():
 
     mudou_c = json.dumps(C, sort_keys=True) != antes_c
     mudou_n = json.dumps(N, sort_keys=True) != antes_n
-    if mudou_c: C['actualizado'] = HOJE.isoformat(); save('concursos.json', C)
-    if mudou_n: N['actualizado'] = HOJE.isoformat(); save('noticias.json', N)
+    # a data mostrada nas páginas é a da última verificação das fontes, mesmo quando não há nada novo
+    C['actualizado'] = HOJE.isoformat(); save('concursos.json', C)
+    N['actualizado'] = HOJE.isoformat(); save('noticias.json', N)
     log(f'Concursos: {len(novos_c)} novos, {len(C["concursos"])} no total. Notícias: {len(novos_n)} novas, {len(N["noticias"])} no total.')
     log('Sem alterações.' if not (mudou_c or mudou_n) else 'Dados gravados.')
     (ROOT / 'ultima-recolha.txt').write_text(f'{datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC\n' + '\n'.join(LOG) + '\n', encoding='utf-8')

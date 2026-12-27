@@ -109,7 +109,8 @@ def oferta(i, geo):
          'resumo': texto(i.get('resumo_oferta'), 420), 'resumo_txt': texto_longo(i.get('resumo_oferta')),
          'descricao': texto_longo(i.get('descricao')), 'funcoes': texto_longo(i.get('funcoes')), 'requisitos': texto_longo(i.get('requisitos_minimos')),
          'email': email_ok(i.get('email_para_envio_cv')) or email_ok(i.get('email')),
-         'entrevista': texto(i.get('contacto_entrevista'), 300), 'site': url_ok(i.get('website'))}
+         'entrevista': texto(i.get('contacto_entrevista'), 300), 'site': url_ok(i.get('website')),
+         'u': f'{BASE}/bolsa_emprego/oferta/{slug}' if slug else ''}       # anúncio original (pedido do Pedro, 27 Dez. 2026: indicar onde a informação é recolhida)
     if o['descricao'] and o['descricao'] == o['resumo_txt']: o['descricao'] = ''
     if o['entrevista'] and re.sub(r'\W', '', o['entrevista'].lower()) in (re.sub(r'\W', '', o['email']), re.sub(r'\W', '', o['site'].lower())): o['entrevista'] = ''
     return o
