@@ -19,9 +19,9 @@
   {
    "id": "base",
    "nome": "Portal BASE",
-   "url": "https://www.base.gov.pt/Base4/pt/pesquisa/?type=anuncios",
+   "url": "https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/",
    "estado": "ligada",
-   "nota": "Anúncios de procedimentos de serviços de arquitectura, urbanismo e arquitectura paisagista (códigos CPV 7120 a 7125 e 7140 a 7142), lidos todos os dias.",
+   "nota": "Anúncios de procedimentos de serviços de arquitectura, urbanismo e arquitectura paisagista, lidos no ficheiro de dados abertos que o IMPIC publica no dados.gov.pt, refeito cerca de duas vezes por mês.",
    "curto": "BASE"
   },
   {
@@ -29,7 +29,7 @@
    "nome": "Diário da República, 2.ª série",
    "url": "https://diariodarepublica.pt/dr/pesquisa-avancada",
    "estado": "ligada",
-   "nota": "Os anúncios da 2.ª série chegam pelo Portal BASE, com a ligação ao anúncio publicado.",
+   "nota": "Os anúncios da 2.ª série chegam pelo ficheiro de dados abertos do IMPIC, com a ligação ao anúncio publicado.",
    "curto": "Diário da República"
   },
   {
@@ -37,7 +37,7 @@
    "nome": "TED, Jornal Oficial da União Europeia",
    "url": "https://ted.europa.eu/pt/",
    "estado": "ligada",
-   "nota": "Concursos portugueses acima dos limiares europeus que ainda não tenham chegado pelo Diário da República.",
+   "nota": "Concursos portugueses acima dos limiares europeus, lidos todos os dias.",
    "curto": "TED"
   }
  ],
@@ -438,7 +438,7 @@
    "local": "Porto",
    "programa": null,
    "tipo": "Concurso público para aquisição de serviços de projecto",
-   "entrega": "2026-12-14",
+   "entrega": "2027-01-18",
    "esclarecimentos": null,
    "premios": [],
    "valor_base": null,
