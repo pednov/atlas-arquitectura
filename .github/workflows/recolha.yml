@@ -3,6 +3,7 @@ name: Recolha diária
 on:
   schedule:
     - cron: '17 5 * * *'        # todos os dias às 05:17 (UTC)
+    - cron: '17 14 * * *'       # e às 14:17, para apanhar os anúncios do Diário da República publicados durante o dia
   workflow_dispatch:            # permite correr à mão, em Actions > Recolha diária > Run workflow
 
 permissions:
@@ -25,7 +26,7 @@ jobs:
           cache-dependency-path: scripts/requirements.txt
       - name: Instalar
         run: pip install -r scripts/requirements.txt
-      - name: Recolher concursos e notícias
+      - name: Recolher concursos (Encomenda, Portal BASE, TED) e notícias
         run: python scripts/actualizar.py
       - name: Instalar o navegador sem janela (para o SILUC e o Divisare)
         run: python -m playwright install --with-deps chromium
