@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-27",
  "fontes": [
   {
    "id": "encomenda",
@@ -20,22 +20,25 @@
    "id": "base",
    "nome": "Portal BASE",
    "url": "https://www.base.gov.pt/Base4/pt/pesquisa/?type=anuncios",
-   "estado": "a ligar",
-   "nota": "Anúncios de procedimentos ao abrigo do Código dos Contratos Públicos, a filtrar por serviços de arquitectura."
+   "estado": "ligada",
+   "nota": "Anúncios de procedimentos de serviços de arquitectura, urbanismo e arquitectura paisagista (códigos CPV 7120 a 7125 e 7140 a 7142), lidos todos os dias.",
+   "curto": "BASE"
   },
   {
    "id": "dr",
    "nome": "Diário da República, 2.ª série",
    "url": "https://diariodarepublica.pt/dr/pesquisa-avancada",
-   "estado": "a ligar",
-   "nota": "Anúncios de concursos de concepção e de aquisição de serviços de projecto."
+   "estado": "ligada",
+   "nota": "Os anúncios da 2.ª série chegam pelo Portal BASE, com a ligação ao anúncio publicado.",
+   "curto": "Diário da República"
   },
   {
    "id": "ted",
    "nome": "TED, Jornal Oficial da União Europeia",
    "url": "https://ted.europa.eu/pt/",
-   "estado": "a ligar",
-   "nota": "Concursos de concepção portugueses acima dos limiares europeus."
+   "estado": "ligada",
+   "nota": "Concursos portugueses acima dos limiares europeus que ainda não tenham chegado pelo Diário da República.",
+   "curto": "TED"
   }
  ],
  "concursos": [
@@ -147,11 +150,16 @@
     [
      "Processo do concurso",
      "http://www.oasrn.org/concursos.php?pag=detalhe&id=1157"
+    ],
+    [
+     "Anúncio no TED",
+     "https://ted.europa.eu/pt/notice/-/detail/853016-2026"
     ]
    ],
    "sec": "NORTE",
    "recomendacao": "sim",
-   "publicado": "2026-10-15"
+   "publicado": "2026-10-15",
+   "ted": "853016-2026"
   },
   {
    "id": "eugenio-dos-santos",
@@ -420,6 +428,87 @@
    "sec": "LVT",
    "recomendacao": "sim",
    "publicado": "2025-08-07"
+  },
+  {
+   "id": "aquisicao-de-servicos-tecnicos-para-a-elaboracao-das-pecas-e",
+   "titulo": "Aquisição de serviços técnicos para a elaboração das peças escritas e desenhadas de projetos de execução",
+   "promotor": "Ágora - Cultura e Desporto do Porto, EM, SA",
+   "concelho": "Porto",
+   "sec": "NORTE",
+   "local": "Porto",
+   "programa": null,
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-14",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": null,
+   "custo_obra": null,
+   "fonte": "ted",
+   "url": "https://ted.europa.eu/pt/notice/-/detail/795563-2026",
+   "links": [
+    [
+     "Anúncio no TED",
+     "https://ted.europa.eu/pt/notice/-/detail/795563-2026"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-16",
+   "auto": true,
+   "ted": "795563-2026"
+  },
+  {
+   "id": "espacos-jogo-e-recreio-2-beneficiacao-projeto",
+   "titulo": "Espaços Jogo e Recreio 2 - Beneficiação - Projeto",
+   "promotor": "Gestão e Obras do Porto, EM",
+   "concelho": "Porto",
+   "sec": "NORTE",
+   "local": "Porto",
+   "programa": null,
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-19",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": null,
+   "custo_obra": null,
+   "fonte": "ted",
+   "url": "https://ted.europa.eu/pt/notice/-/detail/812851-2026",
+   "links": [
+    [
+     "Anúncio no TED",
+     "https://ted.europa.eu/pt/notice/-/detail/812851-2026"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-23",
+   "auto": true,
+   "ted": "812851-2026"
+  },
+  {
+   "id": "contratacao-de-servicos-de-elaboracao-dos-projetos-de-execuc",
+   "titulo": "Contratação de serviços de elaboração dos projetos de execução, para a empreitada de “arruamentos em loulé (viadutos, arruamentos e obras complementares) – requalificação da urbanização boa entrada\"",
+   "promotor": "Município de Loulé",
+   "concelho": "Loulé",
+   "sec": "ALG",
+   "local": "Loulé",
+   "programa": "Espaço público",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-30",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": null,
+   "custo_obra": null,
+   "fonte": "ted",
+   "url": "https://ted.europa.eu/pt/notice/-/detail/821905-2026",
+   "links": [
+    [
+     "Anúncio no TED",
+     "https://ted.europa.eu/pt/notice/-/detail/821905-2026"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-26",
+   "auto": true,
+   "ted": "821905-2026"
   }
  ]
 }
