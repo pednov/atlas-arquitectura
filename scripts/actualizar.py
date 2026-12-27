@@ -664,7 +664,10 @@ def _ddmmaaaa(s):
 
 def _eur(s):
     if not s: return None
-    try: return round(float(re.sub(r'[^\d,]', '', str(s)).replace(',', '.')))
+    s = str(s).strip()
+    try: return round(float(s))                                         # «215868.75» (ficheiro do IMPIC)
+    except ValueError: pass
+    try: return round(float(re.sub(r'[^\d,]', '', s).replace(',', '.')))  # «160.750,00 €» (página do BASE)
     except ValueError: return None
 
 def _chave(t):
@@ -676,6 +679,7 @@ def titulo_publico(t):
     t = re.sub(r'^[A-Z0-9][A-Z0-9/_.\-ºª ]{2,30}?\s*[-–:]\s+(?=[A-Za-zÀ-ú])', '', t)          # «CP/2026/36_DEGA - », «CT-26/01420: »
     t = re.sub(r'^(concurso p[uú]blico( internacional)?|procedimento),?\s+(destinad[oa] [àa]|para a|para)\s+', '', t, flags=re.I)
     t = re.sub(r'^presta[cç][aã]o de servi[cç]os (para|de) (a )?', '', t, flags=re.I)
+    t = re.sub(r'^(\w+) d[eoa]s? (?=\1\b)', '', t, flags=re.I)                 # «Elaboração de Elaboração do Projeto…»
     letras = [c for c in t if c.isalpha()]
     if letras and sum(c.isupper() for c in letras) / len(letras) > .7:
         t = t.lower()
@@ -685,7 +689,7 @@ def programa_de(t):
     f = fold(t)
     for prog, rx in [('Ensino', r'escol|liceu|jardim de infancia|ensino|universidad|faculdade|instituto superior'),
                      ('Saúde e acção social', r'saude|hospital|\busf\b|\bucc\b|cuidados|\blar\b|creche|residencia senior|apoio social'),
-                     ('Habitação', r'habitac|fogos|realojamento|residencia(s)? (de estudantes|universitaria)|bairro'),
+                     ('Habitação', r'habitac|fogos|moradia|realojamento|residencia(s)? (de estudantes|universitaria)|bairro'),
                      ('Cultura', r'museu|biblioteca|teatro|cine|cultur|auditorio|arquivo|palacio|convento|patrimonio|monumento'),
                      ('Desporto', r'pavilhao|piscina|desportiv|estadio|campo de jogos'),
                      ('Espaço público', r'praca|largo|jardim|parque|espaco publico|requalificacao urbana|frente ribeirinha|percurso|ciclovia|marginal|avenida|rua'),
@@ -718,6 +722,12 @@ def _local(*textos):
     for t in textos:
         c, s = regiao_do_local(t)
         if s: return c, s
+    ft = ' '.join(fold(t) for t in textos)
+    if re.search(r'ilha (de |do |da )?(sao miguel|terceira|faial|pico|flores|graciosa|santa maria|sao jorge|corvo)|acores|acoriano', ft): return None, 'ACORES'
+    if re.search(r'madeira|porto santo|madeirense', ft): return None, 'MAD'
+    ent = ' ' + re.sub(r'[^a-z0-9]+', ' ', fold(textos[-1] if textos else '')) + ' '   # concelho no nome da entidade («Lisboa Ocidental, SRU»)
+    for k, sec in sorted(CONC_F.items(), key=lambda kv: -len(kv[0])):
+        if len(k) >= 5 and f' {k} ' in ent: return _nome(k), sec
     return None, None
 
 class Bloqueado(Exception):
@@ -749,14 +759,72 @@ def _base_pesquisa(s, versao, desde, ate, **filtro):
         p += 1
     return itens
 
+PROJ = r'projet|projecto|arquitet|arquitect|estudo pr[eé]vio|anteprojet|conce[cç][aã]o'
+NAO_PROJ = (r'manuten[cç][aã]o|assist[eê]ncia t[eé]cnica|geot[eé]cn|geol[oó]g|autoprote[cç]|capacidade de carga|levantamento topogr|'
+            r'certifica[cç][aã]o energ|auditoria|inspe[cç][aã]o')
+
+def aceita_projecto(cpvs, modelo, t):
+    """Procedimento de projecto de arquitectura, urbanismo ou paisagismo (lista de códigos CPV, modelo do anúncio, designação)."""
+    if re.search(NAO_OBRA, t, flags=re.I) or re.search(NAO_PROJ, t, flags=re.I): return False
+    if 'conce' in fold(modelo) and not (cpvs and cpvs[0].startswith('45')): return True
+    if any(c.startswith(CPV_PREF) for c in cpvs): return True
+    if any(c.startswith('71') for c in cpvs) and re.search(PROJ, t, flags=re.I) and re.search(OBRA, t, flags=re.I):
+        return not (re.search(r'especialidades', t, flags=re.I) and not re.search(r'arquitet|arquitect', t, flags=re.I))
+    return False
+
 def base_aceita(d):
     cpv = re.sub(r'\D', '', (d.get('cpvs') or '')[:10])[:8]
-    t = d.get('contractDesignation') or ''
-    if re.search(NAO_OBRA, t, flags=re.I): return False
-    if 'conce' in fold(d.get('modelType')) and not cpv.startswith('45'): return True
-    if cpv.startswith(CPV_PREF): return True
-    if cpv.startswith('713') and re.search(OBRA, t, flags=re.I): return True
-    return False
+    return aceita_projecto([cpv] if cpv else [], d.get('modelType'), d.get('contractDesignation') or '')
+
+# Ficheiro aberto do IMPIC no dados.gov.pt (pedido do Pedro, 27 Dez. 2026: «via A»): todos os anúncios do Portal BASE de cada ano,
+# em domínio público, refeito pelo IMPIC cerca de duas vezes por mês. Ligação de transferência de cada ano, como aparece na página
+# do conjunto de dados («Transferir ficheiro»); em Janeiro de cada ano é preciso juntar a ligação do ficheiro do ano novo.
+IMPIC_FICHEIROS = {2026: 'https://dados.gov.pt/api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/'}
+
+def impic(C, vistos):
+    """Anúncios do Diário da República com serviços de arquitectura, lidos no ficheiro de dados abertos do IMPIC."""
+    estado = vistos.setdefault('impic', {})
+    fichas = []
+    for ano in sorted({HOJE.year, (HOJE - timedelta(days=60)).year}):
+        url = IMPIC_FICHEIROS.get(ano)
+        if not url:
+            log(f'IMPIC: falta a ligação do ficheiro de {ano} (anuncios{ano}.json no dados.gov.pt)'); continue
+        try:
+            h = requests.head(url, headers=UA, timeout=60, allow_redirects=True)
+            marca = ' '.join(filter(None, [h.headers.get('ETag'), h.headers.get('Last-Modified'), h.headers.get('Content-Length')]))
+            if marca and estado.get(str(ano)) == marca:
+                log(f'IMPIC: ficheiro de {ano} igual ao da última leitura ({h.headers.get("Last-Modified") or marca})'); continue
+            r = requests.get(url, headers=UA, timeout=300, allow_redirects=True); r.raise_for_status()
+            anuncios = r.json()
+        except Exception as ex:
+            log(f'IMPIC: falhou o ficheiro de {ano}', repr(ex)); continue
+        desde = (HOJE - timedelta(days=60)).isoformat()
+        conhecidos = {c.get('dr_id') for c in C['concursos'] if c.get('dr_id')}
+        n = 0
+        for a in anuncios:
+            pub = a.get('dataPublicacao') or ''
+            if pub < desde or str(a.get('IdIncm')) in conhecidos: continue
+            t = a.get('descricaoAnuncio') or ''
+            cpvs = [re.sub(r'\D', '', c[:10])[:8] for c in a.get('CPVs') or []]
+            if not aceita_projecto(cpvs, a.get('modeloAnuncio'), t): continue
+            entrega = (a.get('DataLimitePropostas') or '')[:10] or None
+            if not entrega and a.get('PrazoPropostas') and pub:
+                try: entrega = (date.fromisoformat(pub) + timedelta(days=int(a['PrazoPropostas']))).isoformat()
+                except (ValueError, TypeError): entrega = None
+            if not entrega: continue
+            ent = a.get('designacaoEntidade') or ''
+            concelho, sec = _local(t, ent)
+            links = [['Anúncio no DR', a['url']]] if a.get('url') else []
+            if a.get('PecasProcedimento'): links.append(['Peças na plataforma', a['PecasProcedimento']])
+            n += 1
+            fichas.append({'titulo': titulo_publico(t), 'promotor': limpar(ent) or None, 'concelho': concelho, 'sec': sec, 'local': concelho,
+                           'programa': programa_de(t), 'tipo': tipo_publico(a.get('modeloAnuncio'), (a.get('tiposContrato') or [None])[0], t),
+                           'entrega': entrega, 'esclarecimentos': None, 'premios': [], 'valor_base': _eur(a.get('PrecoBase')), 'custo_obra': None,
+                           'fonte': 'dr', 'url': a.get('url') or '', 'links': links, 'recomendacao': None, 'publicado': pub, 'auto': True,
+                           'dr_id': str(a.get('IdIncm')), 'alteracao': bool(re.search(r'altera|retifica|rectifica', fold(a.get('tipoActo'))))})
+        log(f'IMPIC: {len(anuncios)} anúncios no ficheiro de {ano}, {n} de arquitectura publicados desde {desde}')
+        if marca: estado[str(ano)] = marca
+    return fichas
 
 def base(C, vistos):
     """Anúncios de procedimento com serviços de arquitectura publicados no Diário da República, lidos no Portal BASE."""
@@ -875,10 +943,10 @@ def juntar_publicos(C, novos):
             for lk in f['links']:                       # uma ligação de cada tipo (o TED repete o procedimento nas rectificações)
                 if lk[0] not in {x[0] for x in alvo.get('links', [])} and lk[1] not in {x[1] for x in alvo.get('links', [])}:
                     alvo.setdefault('links', []).append(lk)
-            for k in ('base_id', 'ted', 'proc'):
+            for k in ('base_id', 'ted', 'proc', 'dr_id'):
                 if f.get(k) and not alvo.get(k): alvo[k] = f[k]
             if not alvo.get('valor_base') and f.get('valor_base'): alvo['valor_base'] = f['valor_base']
-            if f.get('alteracao') and f['entrega'] > alvo['entrega'][:10]:
+            if f['entrega'] > alvo['entrega'][:10] and (f.get('alteracao') or (f.get('publicado') or '') > (alvo.get('publicado') or '')):
                 log('  prazo alterado', alvo['titulo'][:60], alvo['entrega'][:10], '->', f['entrega'])
                 alvo['entrega'] = f['entrega']
             continue
@@ -903,20 +971,22 @@ def main():
     # concursos públicos do Diário da República (pelo Portal BASE) e do TED (pedido do Pedro, 27 Dez. 2026)
     VP = DATA / 'concursos-vistos.json'
     vistos = json.loads(VP.read_text(encoding='utf-8')) if VP.exists() else {}
-    publicos = juntar_publicos(C, base(C, vistos) + ted(C))
+    # o Portal BASE bloqueia a leitura automática (firewall, 27 Dez. 2026): os anúncios do DR vêm do ficheiro aberto do IMPIC
+    publicos = juntar_publicos(C, impic(C, vistos) + ted(C))
     novos_c += publicos; C['concursos'] += publicos
     vistos['base'] = {k: v for k, v in vistos.get('base', {}).items() if v >= (HOJE - timedelta(days=90)).isoformat()}
     VP.write_text(json.dumps(vistos, ensure_ascii=False, sort_keys=True) + '\n', encoding='utf-8')
+    NOTAS = {'base': ('Anúncios de procedimentos de serviços de arquitectura, urbanismo e arquitectura paisagista, lidos no ficheiro de dados abertos '
+                      'que o IMPIC publica no dados.gov.pt, refeito cerca de duas vezes por mês.', 'BASE', 'https://dados.gov.pt/pt/datasets/contratos-publicos-portal-base-impic-anuncios-de-2012-a-2026/'),
+             'dr': ('Os anúncios da 2.ª série chegam pelo ficheiro de dados abertos do IMPIC, com a ligação ao anúncio publicado.', 'Diário da República', None),
+             'ted': ('Concursos portugueses acima dos limiares europeus, lidos todos os dias.', 'TED', None)}
     for f in C['fontes']:
-        if f['id'] in ('base', 'dr', 'ted') and f.get('estado') != 'ligada':
-            f['estado'] = 'ligada'
-            f['nota'] = {'base': 'Anúncios de procedimentos de serviços de arquitectura, urbanismo e arquitectura paisagista (códigos CPV 7120 a 7125 e 7140 a 7142), lidos todos os dias.',
-                         'dr': 'Os anúncios da 2.ª série chegam pelo Portal BASE, com a ligação ao anúncio publicado.',
-                         'ted': 'Concursos portugueses acima dos limiares europeus que ainda não tenham chegado pelo Diário da República.'}[f['id']]
-            f['curto'] = {'base': 'BASE', 'dr': 'Diário da República', 'ted': 'TED'}[f['id']]
+        if f['id'] in NOTAS:
+            f['estado'] = 'ligada'; f['nota'], f['curto'], u = NOTAS[f['id']]
+            if u: f['url'] = u
     limite_c = (HOJE - timedelta(days=550)).isoformat()      # fichas encerradas há mais de 18 meses saem
     limite_auto = (HOJE - timedelta(days=60)).isoformat()    # as do BASE e do TED saem dois meses depois do prazo
-    C['concursos'] = [c for c in C['concursos'] if c['entrega'][:10] >= (limite_auto if c.get('fonte') in ('base', 'ted') else limite_c)]
+    C['concursos'] = [c for c in C['concursos'] if c['entrega'][:10] >= (limite_auto if c.get('fonte') in ('base', 'ted', 'dr') else limite_c)]
 
     novos_n = (construir(N['noticias']) + archdaily(N['noticias']) + lisboaparapessoas(N['noticias'])
                + eco(N['noticias']) + arquitecturaviva(N['noticias']) + dezeen(N['noticias']) + institucional(N['noticias']))
