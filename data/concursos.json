@@ -834,7 +834,7 @@
    "local": null,
    "programa": "Espaço público",
    "tipo": "Concurso público para aquisição de serviços de projecto",
-   "entrega": "2026-12-21",
+   "entrega": "2026-12-28",
    "esclarecimentos": null,
    "premios": [],
    "valor_base": 35000,
@@ -917,6 +917,68 @@
    "publicado": "2026-12-14",
    "auto": true,
    "dr_id": "419979640"
+  },
+  {
+   "id": "elaboracao-do-projeto-da-requalificacao-da-area-de-acolhimen",
+   "titulo": "Elaboração do Projeto da “Requalificação da Área de Acolhimento Empresarial da Palmeira",
+   "promotor": "Município de Santo Tirso",
+   "concelho": "Santo Tirso",
+   "sec": "NORTE",
+   "local": "Santo Tirso",
+   "programa": null,
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2027-01-11",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 85000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/12/245/419980397.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/12/245/419980397.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/RlozMHMzempwVXlSb1A1VE9RT2k4dG0xWkxiM2lDdEwxcDJnU3Myb2F1MVZFVldQVy9pUkdTN3drQ09ick8zQlFUTlhKa2hiaWw0WDhnaVVab3JPM1E9PVZaYihK"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-12-21",
+   "auto": true,
+   "dr_id": "419980397"
+  },
+  {
+   "id": "aquisicao-de-servicos-de-elaboracao-dos-projetos-de-execucao",
+   "titulo": "Aquisição de serviços de elaboração dos projetos de execução, a adjudicar por lotes, da remodelação dos edifícios Santa Cruz e 6 da ANAC",
+   "promotor": "Autoridade Nacional da Aviação Civil",
+   "concelho": null,
+   "sec": null,
+   "local": null,
+   "programa": null,
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2027-01-28",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 181700,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/12/247/419980607.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/12/247/419980607.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/RmM1Z1JoNjV5QU5HaVlwUnVtYW8veGhRbEI4aW1QWTFQRUJQK0ozOVpmMXhVMndKd0NadUtTOXdWN1I2S2E1WmtnSStleit4d01FZmk4cFFteElma3c9PUluY1FG"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-12-23",
+   "auto": true,
+   "dr_id": "419980607"
   }
  ]
 }
