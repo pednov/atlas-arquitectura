@@ -1,8 +1,19 @@
-2026-12-27 04:47 UTC
+2026-12-27 04:55 UTC
 Encomenda: 18 fichas na listagem
-IMPIC: falhou o ficheiro de 2026 ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7f312bb0e360>, 'Connection to dados.gov.pt timed out. (connect timeout=60)'))"))
+IMPIC: 29335 anúncios no ficheiro de 2026, 24 de arquitectura publicados desde 2026-10-28
 TED: 6 anúncios portugueses com serviços de arquitectura desde 20261206
-  prazo alterado Aquisição de serviços técnicos para a elaboração das peças e 2026-12-14 -> 2027-01-18
+  novo concurso (dr): Aquisição de serviços para elaboração do projeto de execução para requalificação da escola 2026-12-26 NORTE
+  novo concurso (dr): Elaboração do Projeto de Execução para Obras de Reabilitação e Restauro do Palácio da Quin 2026-11-29 LVT
+  novo concurso (dr): Aquisição de serviços para a elaboração de projetode requalificação e ampliação da escola  2026-11-28 LVT
+  novo concurso (dr): Concurso público de conceção para a recuperação, valorização e requalificação da mata muni 2027-01-01 CENTRO
+  novo concurso (dr): Aquisição de serviços para a elaboração de projeto de reabilitação de edifício municipal p 2026-12-09 LVT
+  novo concurso (dr): Contratação de serviços de elaboração dos projetos de execução e especialidades para o lan 2026-12-02 ALG
+  novo concurso (dr): Elaboração de Projeto de Execução para a Requalificação da Piscina Municipal Coberta de El 2026-12-04 ALT
+  novo concurso (dr): Projeto de execução Para Reabilitação de 3 moradias, localizadas na Rua Luís Lobo, n.ºs 34 2026-12-11 NORTE
+  novo concurso (dr): Elaboração do projeto de execução para a reconversão de uma antiga residência de estudante 2026-12-11 NORTE
+  novo concurso (dr): Aquisição serviços para elaboração do projeto do parque de verdes da ilha de São Miguel 2026-12-21 ACORES
+  novo concurso (dr): Contratação da prestação de serviços de revisão de projetos de arquitetura e especialidade 2026-12-21 ALG
+  novo concurso (dr): Elaboração de Estudos e Projetos de Arquitetura, Paisagismo e Especialidades de Engenharia 2026-12-23 LVT
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
@@ -64,11 +75,11 @@ Arquitectura Viva: falhou a categoria 43 Expecting value: line 1 column 1 (char 
   nova notícia (Dezeen): 2026-12-14 Woods + Dangaran embeds Moccasin Flats house into rugged desert site | sem imagem
   nova notícia (Dezeen): 2026-12-14 PES Architects uses a palette of copper and spruce for concert hall in Finland | imagem
   nova notícia (Dezeen): 2026-12-14 The best architecture of 2026 | imagem
-Concursos: 0 novos, 13 no total. Notícias: 45 novas, 142 no total.
+Concursos: 12 novos, 25 no total. Notícias: 45 novas, 142 no total.
 Dados gravados.
 Fotógrafos: lista de 2026-12-23, ainda com menos de uma semana.
 
-SILUC 2026-12-27 04:47 UTC
+SILUC 2026-12-27 04:55 UTC
   a ler alterações e regulamentação de 288 diplomas
   relações: 100 de 288
   relações: 200 de 288

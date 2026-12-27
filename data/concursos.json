@@ -87,11 +87,20 @@
     [
      "Plataforma acinGov",
      "https://www.acingov.pt"
+    ],
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/212/419976580.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE2MDE5OQ"
     ]
    ],
    "sec": "LVT",
    "recomendacao": "sim",
-   "publicado": "2026-11-02"
+   "publicado": "2026-11-02",
+   "dr_id": "419976580"
   },
   {
    "id": "sao-novo-porto",
@@ -154,12 +163,21 @@
     [
      "Anúncio no TED",
      "https://ted.europa.eu/pt/notice/-/detail/853016-2026"
+    ],
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/12/237/419979259.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE1MzIyMA"
     ]
    ],
    "sec": "NORTE",
    "recomendacao": "sim",
    "publicado": "2026-10-15",
-   "ted": "853016-2026"
+   "ted": "853016-2026",
+   "dr_id": "419979259"
   },
   {
    "id": "eugenio-dos-santos",
@@ -441,7 +459,7 @@
    "entrega": "2027-01-18",
    "esclarecimentos": null,
    "premios": [],
-   "valor_base": null,
+   "valor_base": 270400,
    "custo_obra": null,
    "fonte": "ted",
    "url": "https://ted.europa.eu/pt/notice/-/detail/795563-2026",
@@ -449,12 +467,21 @@
     [
      "Anúncio no TED",
      "https://ted.europa.eu/pt/notice/-/detail/795563-2026"
+    ],
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/222/419977597.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE2Njk5MQ"
     ]
    ],
    "recomendacao": null,
    "publicado": "2026-11-16",
    "auto": true,
-   "ted": "795563-2026"
+   "ted": "795563-2026",
+   "dr_id": "419977597"
   },
   {
    "id": "espacos-jogo-e-recreio-2-beneficiacao-projeto",
@@ -495,7 +522,7 @@
    "entrega": "2026-12-30",
    "esclarecimentos": null,
    "premios": [],
-   "valor_base": null,
+   "valor_base": 15000,
    "custo_obra": null,
    "fonte": "ted",
    "url": "https://ted.europa.eu/pt/notice/-/detail/821905-2026",
@@ -503,12 +530,393 @@
     [
      "Anúncio no TED",
      "https://ted.europa.eu/pt/notice/-/detail/821905-2026"
+    ],
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978307.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/dmlvOExRUCs3T3lCMlZzVGVJa0xyNW9zYkE4WGhUWDVsaTFuY3d1WFZyckU3OFp3dEVYbjRHNjBwWWFrOWtTYVJONFljTFJNUHhpeThFdjhGODFJTmc9PSorckRZ"
     ]
    ],
    "recomendacao": null,
    "publicado": "2026-11-26",
    "auto": true,
-   "ted": "821905-2026"
+   "ted": "821905-2026",
+   "dr_id": "419978307"
+  },
+  {
+   "id": "aquisicao-de-servicos-para-elaboracao-do-projeto-de-execucao",
+   "titulo": "Aquisição de serviços para elaboração do projeto de execução para requalificação da escola Diogo Cão",
+   "promotor": "Município de Vila Real",
+   "concelho": "Vila Real",
+   "sec": "NORTE",
+   "local": "Vila Real",
+   "programa": "Ensino",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-26",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 90000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/221/419977464.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/221/419977464.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/MlhkTnYzTnRGbW90RnN2SUVhM0JGV1IyUXlBZmx0eHdZb1M5NXhwUGc0ZDhBL01hRmUzbjYyMytXNzkxUFlKa0dqdFV0RGw3UE5FZithTnhiT3FvM2c9PVJ1I2Zn"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-13",
+   "auto": true,
+   "dr_id": "419977464"
+  },
+  {
+   "id": "elaboracao-do-projeto-de-execucao-para-obras-de-reabilitacao",
+   "titulo": "Elaboração do Projeto de Execução para Obras de Reabilitação e Restauro do Palácio da Quinta de Santa Clara e Requalificação do Jardim",
+   "promotor": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
+   "concelho": "Lisboa",
+   "sec": "LVT",
+   "local": "Lisboa",
+   "programa": "Cultura",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-11-29",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 500000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/215/419976683.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/215/419976683.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.anogov.com/lisboaocidental-sru/faces/app/acessoDocs.jsp?codigoAcesso=a8FYH59fABCD8cXTib59xZB4mW8zq4Glz33QZyLj8soHmvNMKN"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-05",
+   "auto": true,
+   "dr_id": "419976683"
+  },
+  {
+   "id": "aquisicao-de-servicos-para-a-elaboracao-de-projetode-requali",
+   "titulo": "Aquisição de serviços para a elaboração de projetode requalificação e ampliação da escola básica do condado, freguesia de marvila",
+   "promotor": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
+   "concelho": "Lisboa",
+   "sec": "LVT",
+   "local": "Lisboa",
+   "programa": "Ensino",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-11-28",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 385000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/212/419976496.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/212/419976496.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.anogov.com/lisboaocidental-sru/faces/app/acessoDocs.jsp?codigoAcesso=bHvN3FZkSR68dwXjQNpzeg6aFGpAbQKdrGW1zm5DDtOSrnYz2E"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-02",
+   "auto": true,
+   "dr_id": "419976496"
+  },
+  {
+   "id": "concurso-publico-de-concecao-para-a-recuperacao-valorizacao-",
+   "titulo": "Concurso público de conceção para a recuperação, valorização e requalificação da mata municipal de ansião",
+   "promotor": "Município de Ansião",
+   "concelho": "Ansião",
+   "sec": "CENTRO",
+   "local": "Ansião",
+   "programa": null,
+   "tipo": "Concurso de concepção",
+   "entrega": "2027-01-01",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 25000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/212/419976775.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/212/419976775.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE2MTAwNA"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-02",
+   "auto": true,
+   "dr_id": "419976775"
+  },
+  {
+   "id": "aquisicao-de-servicos-para-a-elaboracao-de-projeto-de-reabil",
+   "titulo": "Aquisição de serviços para a elaboração de projeto de reabilitação de edifício municipal para unidade de integração local, freguesia de arroios",
+   "promotor": "Lisboa Ocidental, SRU - Sociedade de Reabilitação Urbana EM, SA",
+   "concelho": "Lisboa",
+   "sec": "LVT",
+   "local": "Lisboa",
+   "programa": "Equipamento público",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-09",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 255874,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/220/419977247.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/220/419977247.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.anogov.com/lisboaocidental-sru/faces/app/acessoDocs.jsp?codigoAcesso=QVpH78g9t09yq70m0yglDNi7Z25KHrKLTii7D9GJCfH9QC8Pju"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-12",
+   "auto": true,
+   "dr_id": "419977247"
+  },
+  {
+   "id": "contratacao-de-servicos-de-elaboracao-dos-projetos-de-execuc-2",
+   "titulo": "Contratação de serviços de elaboração dos projetos de execução e especialidades para o lançamento da empreitada “construção do parque de estacionamento charles bonnet em loulé'",
+   "promotor": "Município de Loulé",
+   "concelho": "Loulé",
+   "sec": "ALG",
+   "local": "Loulé",
+   "programa": "Espaço público",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-02",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 15000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/221/419977400.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/221/419977400.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/RkFOcnRSSDJsTUJBaHFVUW1DR29YN2tjVUVpSWF0cU5DaGRMdEN5bWhkS25rbG5JWTBReHY1YzhsN3hOKzhOaHlCamdjRi9Ma3crU09SOEIyRkpCK2c9PVZOeV5J"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-13",
+   "auto": true,
+   "dr_id": "419977400"
+  },
+  {
+   "id": "elaboracao-de-projeto-de-execucao-para-a-requalificacao-da-p",
+   "titulo": "Elaboração de Projeto de Execução para a Requalificação da Piscina Municipal Coberta de Elvas – Especialidades",
+   "promotor": "Município de Elvas",
+   "concelho": "Elvas",
+   "sec": "ALT",
+   "local": "Elvas",
+   "programa": "Desporto",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-04",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 7500,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978553.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/230/419978553.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/dXJ0WlZOc0dhZ2RsZk1rTVM5akdiR0lLaVNsMnE4WDRUUlVzb0ozcEJKMlRIQkJWRE04S0xpYzRUWDB4ZjV4aXFHdHZ1SERWdnBnWkl2UHlhNEFub2c9PXo2byUh"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-26",
+   "auto": true,
+   "dr_id": "419978553"
+  },
+  {
+   "id": "projeto-de-execucao-para-reabilitacao-de-3-moradias-localiza",
+   "titulo": "Projeto de execução Para Reabilitação de 3 moradias, localizadas na Rua Luís Lobo, n.ºs 34, 32 e 30",
+   "promotor": "Município de Bragança",
+   "concelho": "Bragança",
+   "sec": "NORTE",
+   "local": "Bragança",
+   "programa": "Habitação",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-11",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 35000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/231/419978682.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/231/419978682.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE3NDk0NQ"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-27",
+   "auto": true,
+   "dr_id": "419978682"
+  },
+  {
+   "id": "elaboracao-do-projeto-de-execucao-para-a-reconversao-de-uma-",
+   "titulo": "Elaboração do projeto de execução para a reconversão de uma antiga residência de estudantes em habitação",
+   "promotor": "Município de Bragança",
+   "concelho": "Bragança",
+   "sec": "NORTE",
+   "local": "Bragança",
+   "programa": "Habitação",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-11",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 60000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/11/231/419978689.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/11/231/419978689.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.acingov.pt/acingovprod/2/zonaPublica/zona_publica_c/donwloadProcedurePiece/MTE3NTAwMw"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-11-27",
+   "auto": true,
+   "dr_id": "419978689"
+  },
+  {
+   "id": "aquisicao-servicos-para-elaboracao-do-projeto-do-parque-de-v",
+   "titulo": "Aquisição serviços para elaboração do projeto do parque de verdes da ilha de São Miguel",
+   "promotor": "MUSAMI - Operações Municipais do Ambiente, EIM, SA",
+   "concelho": null,
+   "sec": "ACORES",
+   "local": null,
+   "programa": "Espaço público",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-21",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 35000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/12/242/419979898.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/12/242/419979898.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://www.anogov.com/em-musami/faces/app/acessoDocs.jsp?codigoAcesso=UWFyzZdNUo0pZZZ3gUxH0Wxf6MJ7QXcYIrilKi0ICxkCi9YXcy"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-12-16",
+   "auto": true,
+   "dr_id": "419979898"
+  },
+  {
+   "id": "contratacao-da-prestacao-de-servicos-de-revisao-de-projetos-",
+   "titulo": "Contratação da prestação de serviços de revisão de projetos de arquitetura e especialidades de edifícios municipais em zona aru",
+   "promotor": "Município de Loulé",
+   "concelho": "Loulé",
+   "sec": "ALG",
+   "local": "Loulé",
+   "programa": null,
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-21",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 33000,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/12/234/419978899.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/12/234/419978899.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/a2hWekp4Z3JXbUFucHg3MEtzMk9ZdnJSWDhhNDdWRE5nekpQdU1ZRE1Fa0wwbmN3eG9lUXB4K2FxaERpT0NuN3RQbVpyUjE3aC9sT0RGTVZWdC9MblE9PVFadE4l"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-12-03",
+   "auto": true,
+   "dr_id": "419978899"
+  },
+  {
+   "id": "elaboracao-de-estudos-e-projetos-de-arquitetura-paisagismo-e",
+   "titulo": "Elaboração de Estudos e Projetos de Arquitetura, Paisagismo e Especialidades de Engenharia, para os novos acessos à Creche do Sabugo",
+   "promotor": "Município de Sintra",
+   "concelho": "Sintra",
+   "sec": "LVT",
+   "local": "Sintra",
+   "programa": "Saúde e acção social",
+   "tipo": "Concurso público para aquisição de serviços de projecto",
+   "entrega": "2026-12-23",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": 126354,
+   "custo_obra": null,
+   "fonte": "dr",
+   "url": "https://files.diariodarepublica.pt/cp_hora/2026/12/240/419979640.pdf",
+   "links": [
+    [
+     "Anúncio no DR",
+     "https://files.diariodarepublica.pt/cp_hora/2026/12/240/419979640.pdf"
+    ],
+    [
+     "Peças na plataforma",
+     "https://community.vortal.biz/Public/public-tender-documents/bm11Z0J6WkFYZ3hobFVFTjFwZ3d1aXBKdXZISmJUckIyaDRPTGlzbnNiM1lVdnlYRDIxeGxWTlhZaGJTeVQxZ1MzcFVja3UrWnEwZ2JOemluMS9mbHc9PWhoVVVV"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-12-14",
+   "auto": true,
+   "dr_id": "419979640"
   }
  ]
 }
