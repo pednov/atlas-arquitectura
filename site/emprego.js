@@ -33,7 +33,7 @@ function visiveis(){
 }
 
 /* ---------------------------------------------------------------- lista */
-const NAO_LIGAR = /ordemdosarquitectos|arquitectos\.pt/i;          /* o ATLAS não leva ao sítio de origem (pedido do Pedro, 19 Nov. 2026) */
+const NAO_LIGAR = /ordemdosarquitectos|arquitectos\.pt/i;          /* ligações no texto dos anúncios; a origem vai no fim de cada anúncio (pedido do Pedro, 27 Dez. 2026) */
 function ligar(t){                                                  /* emails e endereços no texto passam a ligações */
   return esc(t).replace(/\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b/g, m => `<a href="mailto:${m}">${m}</a>`)
     .replace(/\bhttps?:\/\/[^\s<]+[^\s<.,;:)]/g, m => NAO_LIGAR.test(m) ? m : `<a href="${m}" target="_blank" rel="noopener">${m}</a>`);
@@ -93,7 +93,7 @@ function anuncio(id){
 ${sec('A oferta', o.resumo_txt || o.resumo)}${sec('Descrição', o.descricao)}${sec('Funções', o.funcoes)}${sec('Requisitos mínimos', o.requisitos)}
 <section class="ed-cand"><h3>Candidatura</h3><dl>${linhas.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
 <div class="lnks">${o.email ? `<a class="lnk dark" href="mailto:${esc(o.email)}?subject=${assunto}">Candidatar-me por email</a>` : ''}<button class="lnk" type="button" data-copia="${o.id}">Copiar a ligação do anúncio</button>${o.lat != null ? `<button class="lnk" type="button" data-ver="${o.id}">Ver no mapa</button>` : ''}</div></section>
-<div class="src">${o.pub ? `Publicada a ${dlonga(o.pub)} · ` : ''}Anúncio n.º ${o.id}</div></div>`;
+<div class="src">${o.pub ? `Publicada a ${dlonga(o.pub)} · ` : ''}Anúncio n.º ${o.id} · Fonte: <a href="${esc(o.u || 'https://www.ordemdosarquitectos.org/bolsa_emprego')}" target="_blank" rel="noopener">Bolsa de Emprego da Ordem dos Arquitectos</a></div></div>`;
   if (location.hash !== '#oferta-' + o.id) history.replaceState(null, '', '#oferta-' + o.id);
   if (!dlg.open) dlg.showModal();
   dlg.querySelector('.ed-b').scrollTop = 0;

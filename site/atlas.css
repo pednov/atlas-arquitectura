@@ -875,4 +875,7 @@ html:has(.edlg[open]){overflow:hidden}
 .cpin:hover,.cpin.on{transform:scale(1.25);box-shadow:0 0 0 2.5px #1b1b1b,0 2px 6px rgba(0,0,0,.35)}
 .cc.cc-sel{outline:3px solid var(--ink);outline-offset:3px;transition:outline-color .3s}
 @media (max-width:900px){.cwrap{grid-template-columns:1fr}.cmap-w{position:relative;top:0;margin-bottom:6px}.cmap{height:380px;min-height:0}}
-
+/* rodapé com os princípios e nota legal (27 Dez. 2026) */
+.atlas-rodape{max-width:1280px;margin:48px auto 0;padding:18px 24px 28px;border-top:1px solid rgba(0,0,0,.09);display:flex;flex-wrap:wrap;gap:10px;font:500 13px/1.4 var(--body);color:var(--ink-2)}
+.atlas-rodape a{color:inherit;text-decoration:none}
+.atlas-rodape a:hover{text-decoration:underline;color:var(--ink)}

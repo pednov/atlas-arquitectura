@@ -154,7 +154,7 @@ function renderNoticias(d){
     const [yy, mo] = ym.split('-').map(Number);
     return `<section class="nmes" data-group="${esc(ym)}"><h2 class="nmonth">${MESF[mo - 1]} de ${yy}<span class="gn num"></span></h2><div class="nlist">${items.map(n => {
       const [y, mm, dd] = n.d.split('-').map(Number);
-      const f = fontes[n.f] || {nome: ''};                /* notícias de fonte não listada (institucionais) não dizem de onde vêm (pedido do Pedro, 19 Nov. 2026) */
+      const f = fontes[n.f] || (n.f === 'inst' ? {nome: 'Ordem dos Arquitectos'} : {nome: ''});   /* a origem das notícias institucionais passa a ser indicada (pedido do Pedro, 27 Dez. 2026) */
       const id = nsecId(n), s = nsecOf(id);
       /* fotografia pequena à direita, na altura do texto, para não aumentar o espaço de cada notícia (pedido do Pedro, 18 Nov. 2026) */
       const th = n.img ? `<a class="th" href="${esc(n.u)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(n.img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var a=this.parentNode,e=a.parentNode;e.classList.remove('ci');a.remove()"></a>` : '';
@@ -591,4 +591,35 @@ if ($('#mini-c') || $('#mini-n')) {
   renderHome(sc, sn);
   Promise.all([fresh('concursos.json', sc), fresh('noticias.json', sn)]).then(([c, n]) => { if (c !== sc || n !== sn) renderHome(c, n); });
 }
+})();
+
+/* ---------------------------------------------------------------- rodapé e medição anónima das visitas (pedido do Pedro, 27 Dez. 2026)
+   Rodapé com a ligação aos princípios e nota legal. Contagem, no GoatCounter, das ligações seguidas para fora do ATLAS,
+   dos PDF abertos e do tempo aproximado em cada página, sem cookies e sem identificar quem visita. */
+(function(){
+  if (!document.querySelector('.atlas-rodape') && !/\/principios\/obrigado/.test(location.pathname)) {
+    const f = document.createElement('footer'); f.className = 'atlas-rodape';
+    f.innerHTML = '<a href="/principios/">Princípios e nota legal</a><span aria-hidden="true">·</span><a href="/principios/#contacto">Contacto</a>';
+    const m = document.querySelector('main'); if (m && m.parentNode) m.parentNode.insertBefore(f, m.nextSibling); else document.body.appendChild(f);
+  }
+  const gc = (path, title) => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: path.slice(0, 250), title: (title || path).slice(0, 200), event: true}); } catch (e) {} };
+  document.addEventListener('click', ev => {
+    const a = ev.target.closest && ev.target.closest('a[href]'); if (!a) return;
+    let u; try { u = new URL(a.getAttribute('href'), location.href); } catch (e) { return; }
+    const txt = (a.textContent || '').replace(/\s+/g, ' ').trim();
+    if (u.protocol === 'mailto:') return gc('email' + location.pathname, 'Email a partir de ' + location.pathname);
+    if (!/^https?:$/.test(u.protocol)) return;
+    if (u.host !== location.host) return gc('saida/' + u.host + u.pathname.replace(/\/$/, ''), txt || u.host);
+    if (/\.pdf$/i.test(u.pathname)) return gc('pdf' + u.pathname, txt || u.pathname);
+  }, true);
+  let ativo = 0, desde = document.visibilityState === 'visible' ? Date.now() : 0, feito = false;
+  const fim = () => {
+    if (desde) { ativo += Date.now() - desde; desde = 0; }
+    if (feito) return; feito = true;
+    const s = ativo / 1000;
+    const faixa = s < 10 ? 'menos de 10 s' : s < 30 ? '10 a 30 s' : s < 120 ? '30 s a 2 min' : s < 600 ? '2 a 10 min' : 'mais de 10 min';
+    gc('tempo' + location.pathname + ' (' + faixa + ')', 'Tempo na página: ' + faixa);
+  };
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') fim(); else if (!feito) desde = Date.now(); });
+  addEventListener('pagehide', fim);
 })();
