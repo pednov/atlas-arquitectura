@@ -158,6 +158,7 @@
    "temas": [],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/PT_22_Regulamento_Digital_b87242d331.pdf",
    "fontes": [
+    "https://ordemdosarquitectos.org/premios/fernando-tavora-22ed",
     "https://casadaarquitectura.pt/en/noticias/22-edicao-do-premio-fernando-tavora-recebe-candidaturas-ate-10-de-agosto-2026-08-10/"
    ],
    "notas": "O regulamento consultado não refere taxa de inscrição.",
@@ -476,7 +477,7 @@
    "ambito": "municipal",
    "tipo": "obra",
    "desde": null,
-   "periodicidade": "edições em 2024 e 2026",
+   "periodicidade": "bienal",
    "modo": "candidatura",
    "quem_pode": "Obras de reabilitação no concelho de Odemira, com o consentimento do autor do projecto e do proprietário.",
    "inscricao": {
@@ -487,11 +488,11 @@
    "valor_premio": "5.000 € ao 1.º classificado e 1.500 € a cada menção honrosa (até duas)",
    "juri": "2026: Presidente da Câmara, Inês Sousa Marcelino (Ordem dos Arquitectos) e José Carvalho Araújo (Câmara Municipal)",
    "proxima_edicao": {
-    "ano": null,
+    "ano": 2028,
     "abertura": null,
     "prazo": null,
     "estado": "por anunciar",
-    "notas": "Em 2026 decorreu de 1 de Abril a 30 de Junho."
+    "notas": "A 3.ª edição recebeu candidaturas de 1 de Abril a 30 de Junho de 2026; resultados anunciados a 4 de Setembro. A edição de 2028 deduz-se da periodicidade."
    },
    "ultima_edicao": {
     "ano": 2026,
@@ -502,7 +503,7 @@
    ],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regras_PRUMO_2026_f86e807dde.pdf",
    "fontes": [
-    "https://encomenda.oasrs.org/premios"
+    "https://ordemdosarquitectos.org/premios/premio-1-PRUMO-3-edicao"
    ],
    "notas": "As regras não referem taxa. Vencedores por confirmar.",
    "verificado": "2026-12-28",
@@ -592,30 +593,32 @@
    "desde": 2025,
    "periodicidade": "bienal",
    "modo": "candidatura",
-   "quem_pode": "Obras de qualidade da autoria ou co-autoria de arquitectas. Na 1.ª edição, obras concluídas entre 1 de Janeiro de 2020 e 31 de Dezembro de 2024.",
+   "quem_pode": "Arquitectas, autoras ou co-autoras, membros efectivos da Ordem. Na 2.ª edição, obras de habitação individual ou colectiva, nova ou de intervenção, construídas na Europa e concluídas entre 1 de Janeiro de 2025 e 31 de Dezembro de 2026. Até duas obras por autora.",
    "inscricao": {
     "tipo": "gratuita",
     "valor": null,
-    "notas": "Inscrição online na plataforma do prémio."
+    "notas": "Inscrição online em premio-mje.ordemdosarquitectos.org."
    },
-   "valor_premio": "15.000 €",
-   "juri": "1.ª edição: Teresa Nunes da Ponte, Sofia Pontes e Ana Bordalo",
+   "valor_premio": "15.000 € brutos, diploma e placa para a obra",
+   "juri": "2.ª edição: Helena Roseta (presidente), Sofia Pontes (Câmara de Loulé) e Vânia Fernandes (Ordem dos Arquitectos, Algarve); coordenação de Sofia Aleixo",
    "proxima_edicao": {
     "ano": 2027,
-    "abertura": null,
-    "prazo": null,
-    "estado": "por anunciar",
-    "notas": "O prémio é entregue a 26 de Março, dia do nascimento de Maria José Estanco. A edição de 2027 deduz-se da periodicidade."
+    "abertura": "2026-12-15",
+    "prazo": "2027-02-19",
+    "estado": "aberto",
+    "notas": "Até às 17h00. Esclarecimentos até 15 de Janeiro; entrega do prémio em Loulé, a 24 de Março de 2027."
    },
    "ultima_edicao": {
     "ano": 2025,
     "vencedor": "Praça e Posto de Turismo do Piódão, em Arganil, de Paula del Río Huesa"
    },
    "temas": [
-    "igualdade"
+    "igualdade",
+    "habitacao"
    ],
-   "fonte": "https://ordemdosarquitectos.org/backend/uploads/REGULAMENTO_PMJE_OA_CML_21jan_VF_c085b1e4ba.pdf",
+   "fonte": "https://ordemdosarquitectos.org/noticias/PremioMJE2027_15dez26",
    "fontes": [
+    "https://ordemdosarquitectos.org/backend/uploads/REGULAMENTO_PMJE_OA_CML_2027_e87016606f.pdf",
     "https://www.barlavento.pt/paula-del-rio-distinguida-em-loule-com-premio-de-arquitetura-maria-jose-estanco"
    ],
    "notas": "Homenageia a primeira arquitecta portuguesa, natural de Loulé.",
@@ -663,6 +666,196 @@
    "verificado": "2026-12-28",
    "estrelas": 4,
    "porque": "Prémio da Fundação Gulbenkian com quase vinte anos, júri de referência e valor elevado, dedicado ao património."
+  },
+  {
+   "id": "joao-alvaro-rocha",
+   "nome": "Prémio Municipal de Arquitectura João Álvaro Rocha",
+   "organizador": "Câmara Municipal da Maia, com a APJAR e a Ordem dos Arquitectos, Secção Regional do Norte",
+   "ambito": "municipal",
+   "tipo": "obra",
+   "desde": 2022,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Edificações e espaços públicos construídos no concelho da Maia (na 3.ª edição, entre 31 de Outubro de 2016 e 31 de Outubro de 2023). Candidatam-se os arquitectos, os proprietários ou os construtores.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Não pecuniário: publicação, filme, conferência e visita guiada, com até quatro menções honrosas",
+   "juri": "3.ª edição: Presidente da Câmara da Maia (presidente), José Mateus (APJAR), José Godinho (Ordem dos Arquitectos, Norte), Luís Filipe Ramalhão e Nuno Lopes (Câmara)",
+   "proxima_edicao": {
+    "ano": 2026,
+    "abertura": null,
+    "prazo": "2026-10-31",
+    "estado": "por anunciar",
+    "notas": "Resultados da 3.ª edição por anunciar."
+   },
+   "ultima_edicao": {
+    "ano": 2024,
+    "vencedor": "Ex aequo: renovação da Casa TT (ADOFF arquitetos) e ampliação da Escola Secundária do Castêlo da Maia (Atelier Carvalho Araújo)"
+   },
+   "temas": [],
+   "fonte": "https://ordemdosarquitectos.org/premios/premio-jar-3ed",
+   "fontes": [],
+   "notas": "Valoriza o período depois da construção, a resposta da obra à encomenda e a sua função social e urbana.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio municipal com júri misto (a Câmara tem maioria) e sem valor em dinheiro, mas com critério original centrado no uso da obra."
+  },
+  {
+   "id": "arquetipo",
+   "nome": "Prémio Arquétipo",
+   "organizador": "Ordem dos Arquitectos, Secção Regional do Norte (projecto Norte 41°), com a Exponor/Concreta",
+   "ambito": "nacional",
+   "tipo": "investigacao",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos que proponham produtos, conceitos ou técnicas para a indústria da construção, respondendo aos desafios das empresas associadas (na 5.ª edição, EFAPEL, METALLIK, MICROCRETE e WEWOOD). Tema da 5.ª edição: modularidade.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "2.000 € por empresa à melhor proposta (Prémio Inovação N41°) e 6.000 € para o Master Prémio Investigação N41°, para desenvolver o produto",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": "2026-11-18",
+    "prazo": "2027-06-30",
+    "estado": "aberto",
+    "notas": "Entrega até às 23h59. Visitas às empresas em Março de 2027; pedidos de esclarecimento até 15 de Abril."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [
+    "material"
+   ],
+   "fonte": "https://ordemdosarquitectos.org/premios/arquetipo-5-edicao",
+   "fontes": [],
+   "notas": "O produto vencedor do Master Prémio é desenvolvido até Novembro de 2028 e apresentado na Feira Concreta. A periodicidade deduz-se do calendário da Feira Concreta.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio da Ordem ligado à indústria, com valor modesto mas com hipótese real de o produto ser fabricado."
+  },
+  {
+   "id": "concreta-under40",
+   "nome": "Prémio Concreta UNDER 40",
+   "organizador": "Exponor, com a Ordem dos Arquitectos (Conselho Directivo Regional do Norte) e patrocínio da Tintas CIN",
+   "ambito": "nacional",
+   "tipo": "jovens",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos portugueses com idade média até 40 anos, com obras construídas em Portugal e concluídas, na 5.ª edição, entre 1 de Janeiro de 2024 e 30 de Junho de 2026.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "3.000 €, 2.000 € e 1.000 € líquidos aos três primeiros, com espaço de exposição na Feira Concreta seguinte",
+   "juri": "5.ª edição: Andreia Garcia, Diogo Aguiar, Filipa Varela (CIN), Jorge Carvalho e Paulo Dias (Ordem dos Arquitectos, Norte)",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 5.ª edição recebeu candidaturas de 6 a 23 de Outubro de 2026 e foi entregue na Feira Concreta, a 18 de Novembro."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://ordemdosarquitectos.org/premios/premio-concreta-under-40-5-edicao",
+   "fontes": [
+    "https://exponor.pt/wp-content/uploads/2026/04/concreta-26-under40-regulamento.pdf"
+   ],
+   "notas": "Vencedores de 2026 por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio para a nova geração, com júri de arquitectos reconhecidos e o apoio da Ordem, organizado por uma feira com patrocínio da indústria."
+  },
+  {
+   "id": "reabilita-braga",
+   "nome": "Reabilita Braga, Prémio Municipal de Reabilitação Urbana",
+   "organizador": "Câmara Municipal de Braga",
+   "ambito": "municipal",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": null,
+   "modo": "candidatura",
+   "quem_pode": "Obras de restauro e reabilitação, ou edifícios novos em Áreas de Reabilitação Urbana, no concelho de Braga. Em 2026, obras concluídas entre Janeiro de 2024 e Dezembro de 2025. Candidata o proprietário com autorização dos autores, ou o inverso.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "10.000 € (restauro e reabilitação) e 5.000 € (nova edificação em ARU), repartidos em partes iguais entre o proprietário e a equipa projectista, com troféu",
+   "juri": "Nove membros, entre eles o Presidente da Câmara, representantes da CCDR Norte, da Ordem dos Engenheiros, da Ordem dos Arquitectos (Filipe Fontes), da Universidade do Minho, da APRUPP e da ASPA",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2026 recebeu candidaturas de 15 de Maio a 19 de Junho e foi entregue a 9 de Julho. Periodicidade por confirmar."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [
+    "reabilitacao"
+   ],
+   "fonte": "https://ordemdosarquitectos.org/premios/reabilita-braga-2026",
+   "fontes": [
+    "https://events.iberinmo.com/event/iberinmo/rebraga26"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio municipal com valor relevante e júri alargado, mas em que os arquitectos são minoria."
+  },
+  {
+   "id": "sustentabilidade-inovacao",
+   "nome": "Prémios Sustentabilidade e Inovação",
+   "organizador": "Fundo Ambiental e Ordem dos Arquitectos",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": null,
+   "modo": "candidatura",
+   "quem_pode": "Membros efectivos da Ordem, em duas categorias: obra construída em Portugal nos quatro anos civis anteriores, e dissertação concluída nos cinco anos anteriores, ambas sobre sustentabilidade e ecoeficiência.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "20.000 € (Obra) e 10.000 € (Dissertação), com diploma e troféu",
+   "juri": "Presidente nomeado pelo Fundo Ambiental e pela Ordem, e membros designados pelo Ministério do Ambiente (ou da Ciência, na Dissertação) e pela Ordem",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A página da Ordem refere o protocolo renovado para 2023 e um prazo a 5 de Junho. Não foi encontrada edição mais recente."
+   },
+   "ultima_edicao": {
+    "ano": null,
+    "vencedor": null
+   },
+   "temas": [
+    "sustentabilidade"
+   ],
+   "fonte": "https://ordemdosarquitectos.org/premios/premio-si",
+   "fontes": [],
+   "notas": "Confirmar com a Ordem se o protocolo com o Fundo Ambiental continua em vigor.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Valor elevado e júri com a Ordem, mas sem edição recente confirmada."
   },
   {
    "id": "fad",
