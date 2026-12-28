@@ -21,6 +21,8 @@ const AMB_ORD = ['Portugal', 'Ibérico e lusófono', 'Europeu', 'Internacional']
 const INSC = p => { const t = fold(p.inscricao && p.inscricao.tipo); return p.modo === 'nomeação' || /nomeac/.test(t) ? 'nomeacao' : /paga/.test(t) ? 'paga' : /gratuit/.test(t) ? 'gratuita' : 'nd'; };
 const TIPO = {obra: 'Obra construída', projecto: 'Projecto por construir', carreira: 'Carreira', jovens: 'Jovens arquitectos', estudantes: 'Estudantes', investigacao: 'Investigação e viagem'};
 const TIPO_ORD = ['obra', 'projecto', 'carreira', 'jovens', 'investigacao', 'estudantes'];
+const TEMA = {reabilitacao: 'Reabilitação e património', habitacao: 'Habitação', espaco_publico: 'Espaço público e paisagem', interiores: 'Interiores', sustentabilidade: 'Sustentabilidade', material: 'Materiais', igualdade: 'Arquitectas'};
+const DIN = p => { const v = String(p.valor_premio || ''); return !v ? 'nd' : (/\d/.test(v) && /(€|US\$|£|euros|bolsa)/i.test(v)) ? 'sim' : 'nao'; };
 const INSC_TXT = {gratuita: 'Inscrição gratuita', paga: 'Inscrição paga', nomeacao: 'Por nomeação', nd: 'Inscrição por confirmar'};
 
 /* estado do prazo, calculado hoje */
@@ -39,13 +41,15 @@ function estado(p){
 const ESTRELAS = n => { n = Math.max(1, Math.min(5, Math.round(n || 0))); return `<span class="prm-est" role="img" aria-label="${n} ${n === 1 ? 'estrela' : 'estrelas'} em 5">${'★'.repeat(n)}<i>${'★'.repeat(5 - n)}</i></span>`; };
 
 let DADOS = null;
-const F = {amb: '', tipo: '', insc: '', est: '', min: 0, q: '', ord: 'prazo'};
+const F = {amb: '', tipo: '', tema: '', insc: '', din: '', est: '', min: 0, q: '', ord: 'prazo'};
 
 box.innerHTML = `
 <div class="filters prm-f">
   <div class="frow" id="prm-amb"><span class="lab">Âmbito</span></div>
   <div class="frow" id="prm-tipo"><span class="lab">Distingue</span></div>
+  <div class="frow" id="prm-tema"><span class="lab">Tema</span></div>
   <div class="frow" id="prm-insc"><span class="lab">Inscrição</span></div>
+  <div class="frow" id="prm-din"><span class="lab">Prémio</span></div>
   <div class="frow" id="prm-est"><span class="lab">Prazo</span></div>
   <div class="frow" id="prm-min"><span class="lab">Classificação</span></div>
   <div class="frow"><span class="lab">Procurar</span><label class="qbox"><svg width="15" height="15" viewBox="0 0 14 14" aria-hidden="true"><circle cx="6" cy="6" r="4.6" fill="none" stroke="#1b1b1b" stroke-width="1.6"/><path d="M9.4 9.4L13 13" stroke="#1b1b1b" stroke-width="1.6" stroke-linecap="round"/></svg><input id="prm-q" type="search" placeholder="Prémio, organizador ou júri" aria-label="Procurar"></label>
@@ -83,7 +87,7 @@ function cartao(p){
   <div class="prm-tit"><h2>${esc(p.nome)}</h2><p>${esc(p.organizador || '')}</p></div>
   <div class="prm-prazo" data-k="${st.k}"><b>${esc(st.txt)}</b>${st.sub ? `<span>${esc(st.sub)}</span>` : ''}</div>
 </div>
-<div class="prm-pills">${ESTRELAS(p.estrelas)}<span class="pill">${esc(AMB[p.ambito] || p.ambito || '')}</span>${TIPO[p.tipo] ? `<span class="pill">${esc(TIPO[p.tipo])}</span>` : ''}${p.periodicidade ? `<span class="pill">${esc(p.periodicidade)}</span>` : ''}<span class="pill ${ins === 'paga' ? 'pg' : ins === 'gratuita' ? 'gr' : ''}">${esc(INSC_TXT[ins])}${ins === 'paga' && i.valor ? ' · ' + esc(i.valor) : ''}</span>${p.desde ? `<span class="pill out">desde ${esc(p.desde)}</span>` : ''}</div>
+<div class="prm-pills">${ESTRELAS(p.estrelas)}<span class="pill">${esc(AMB[p.ambito] || p.ambito || '')}</span>${TIPO[p.tipo] ? `<span class="pill">${esc(TIPO[p.tipo])}</span>` : ''}${(p.temas || []).filter(t => TEMA[t]).map(t => `<span class="pill">${esc(TEMA[t])}</span>`).join('')}${p.periodicidade ? `<span class="pill">${esc(p.periodicidade)}</span>` : ''}<span class="pill ${ins === 'paga' ? 'pg' : ins === 'gratuita' ? 'gr' : ''}">${esc(INSC_TXT[ins])}${ins === 'paga' && i.valor ? ' · ' + esc(i.valor) : ''}</span>${p.desde ? `<span class="pill out">desde ${esc(p.desde)}</span>` : ''}</div>
 <dl class="prm-dl">
 ${p.valor_premio ? `<div><dt>Prémio</dt><dd>${esc(p.valor_premio)}</dd></div>` : ''}
 ${p.quem_pode ? `<div><dt>Quem pode concorrer</dt><dd>${esc(p.quem_pode)}</dd></div>` : ''}
@@ -104,12 +108,14 @@ function desenha(){
     const st = estado(p);
     if (F.amb && AMB[p.ambito] !== F.amb) return false;
     if (F.tipo && p.tipo !== F.tipo) return false;
+    if (F.tema && !(p.temas || []).includes(F.tema)) return false;
     if (F.insc && INSC(p) !== F.insc) return false;
+    if (F.din && DIN(p) !== F.din) return false;
     if (F.est === 'abertos' && !['aberto', 'perto', 'urgente', 'breve'].includes(st.k)) return false;
     if (F.est === 'anunciar' && st.k !== 'anunciar') return false;
     if (F.est === 'ativos' && ['extinto'].includes(st.k)) return false;
     if (F.min && (p.estrelas || 0) < F.min) return false;
-    if (q && !fold([p.nome, p.organizador, p.juri, p.quem_pode].join(' ')).includes(q)) return false;
+    if (q && !fold([p.nome, p.organizador, p.juri, p.quem_pode, (p.ultima_edicao || {}).vencedor].join(' ')).includes(q)) return false;
     return true;
   });
   const cmp = {
@@ -135,6 +141,9 @@ async function carrega(){
   chips('prm-amb', [['', 'Todos']].concat(ambs.map(a => [a, a])), 'amb');
   const tipos = TIPO_ORD.filter(t => DADOS.premios.some(p => p.tipo === t));
   if (tipos.length > 1) chips('prm-tipo', [['', 'Todos']].concat(tipos.map(t => [t, TIPO[t]])), 'tipo'); else $('#prm-tipo').remove();
+  const temas = Object.keys(TEMA).filter(t => DADOS.premios.some(p => (p.temas || []).includes(t)));
+  if (temas.length) chips('prm-tema', [['', 'Todos']].concat(temas.map(t => [t, TEMA[t]])), 'tema'); else $('#prm-tema').remove();
+  chips('prm-din', [['', 'Todos'], ['sim', 'Com valor em dinheiro'], ['nao', 'Troféu, medalha ou honorífico']], 'din');
   chips('prm-insc', [['', 'Todas'], ['gratuita', 'Gratuita'], ['paga', 'Paga'], ['nomeacao', 'Por nomeação']], 'insc');
   chips('prm-est', [['', 'Todos'], ['abertos', 'A correr ou a abrir'], ['anunciar', 'Por anunciar'], ['ativos', 'Sem os extintos']], 'est');
   chips('prm-min', [['0', 'Todas'], ['3', '3 ★ ou mais'], ['4', '4 ★ ou mais'], ['5', '5 ★']], 'min');
