@@ -223,9 +223,20 @@ function contexto(D){
   m = /altura (?:da utilizacao[- ]tipo|da ut|do edificio)[^.\d]{0,40}?(\d{1,3}(?:[.,]\d{1,2})?)\s*m\b/.exec(t);
   if (m) c.altura = num(m[1]);
   m = /(\d|um|uma|dois|duas|tres|quatro|cinco|seis)\s+pisos? (?:abaixo|enterrados?|em cave|subterraneos?)/.exec(t);
-  if (m) c.abaixo = NUMS[m[1]] ?? +m[1]; else if (/\bcaves?\b/.test(t)) c.abaixo = 1;
-  m = /efe(?:c)?tivo(?: total| maximo| previsto| da utilizacao[- ]tipo)?[^.\d]{0,40}?(\d{1,3}(?:[. ]?\d{3})*|\d+)\s*(?:pessoas|ocupantes|utentes)?/.exec(t);
-  if (m) c.efectivo = num(m[1].replace(/ /g, ''), true);
+  if (m) c.abaixo = NUMS[m[1]] ?? +m[1];
+  else if (/\b(sem|nenhum|nao (tem|ha|existem?)) pisos? (abaixo|enterrados?|em cave)/.test(t)) c.abaixo = 0;   /* teste de 28 Dez. 2026 */
+  else if (/\bcaves?\b/.test(t)) c.abaixo = 1;
+  const NUMX = '(\\d{1,3}(?:[. ]?\\d{3})*|\\d+)';
+  m = new RegExp('efe(?:c)?tivo (?:em|nos) locais de risco d ou e[^.\\d]{0,30}?' + NUMX).exec(t);
+  if (m) c.efectivoDE = num(m[1].replace(/ /g, ''), true);
+  m = new RegExp('efe(?:c)?tivo (?:em|nos) locais de risco e\\b[^.\\d]{0,30}?' + NUMX).exec(t);
+  if (m) c.efectivoE = num(m[1].replace(/ /g, ''), true);
+  for (const mm of t.matchAll(/efe(?:c)?tivo(?: total| maximo| previsto| da utilizacao[- ]tipo)?[^.\d]{0,40}?(\d{1,3}(?:[. ]?\d{3})*|\d+)\s*(?:pessoas|ocupantes|utentes)?/g)) {
+    if (/^efe(?:c)?tivo (?:em|nos) locais/.test(mm[0])) continue;      /* o efectivo dos locais de risco não é o total */
+    c.efectivo = num(mm[1].replace(/ /g, ''), true); break;
+  }
+  m = /densidade de carga de incendio(?: modificada)?[^.\d]{0,30}?(\d{1,3}(?:[. ]?\d{3})*|\d+)\s*mj/.exec(t);
+  if (m) c.carga = num(m[1].replace(/ /g, ''), true);
   m = /area bruta[^.\d]{0,40}?(\d{1,3}(?:[. ]?\d{3})*(?:,\d{1,2})?|\d+(?:[.,]\d{1,2})?)\s*m(?:²|2)/.exec(t);
   if (m) c.area = num(m[1].replace(/ /g, ''), true);
   return c;
@@ -298,15 +309,22 @@ function categoria(ctx){
   if (!ctx.ut) return {cat: null, falta: ['utilização-tipo']};
   if (!crit) return {cat: null, manual: true};
   const NOMES = {altura: 'altura', abaixo: 'pisos abaixo do plano de referência', efectivo: 'efectivo', efectivoDE: 'efectivo em locais de risco D ou E',
-                 efectivoE: 'efectivo em locais de risco E', area: 'área bruta'};
+                 efectivoE: 'efectivo em locais de risco E', area: 'área bruta', carga: 'densidade de carga de incêndio modificada'};
+  const todo = ULT && ULT.D ? ULT.D.todo : '';
+  const armazem = ctx.ut === 'XII' && /exclusivamente (de |a |para )?armaz/.test(todo);   /* armazéns: limites de carga dez vezes superiores */
   let cat = 1; const falta = [], porque = [];
-  for (const [k, lim] of Object.entries(crit)) {
+  for (const [k, lim0] of Object.entries(crit)) {
     const v = ctx[k];
+    if (!lim0) { if (v == null || isNaN(v)) falta.push(NOMES[k]); else porque.push(`${NOMES[k]} ${fmtN(v)} MJ/m²: confirme no quadro do anexo III`); continue; }
     if (v == null || isNaN(v)) { falta.push(NOMES[k]); continue; }
+    const lim = k === 'carga' && armazem ? lim0.map(x => x * 10) : lim0;
     let c = 4; for (let i = 0; i < 3; i++) if (v <= lim[i]) { c = i + 1; break; }
     if (c > cat) cat = c;
-    porque.push(`${NOMES[k]} ${fmtN(v)}${k === 'altura' ? ' m' : k === 'area' ? ' m²' : ''}: ${c}.ª`);
+    porque.push(`${NOMES[k]} ${fmtN(v)}${k === 'altura' ? ' m' : k === 'area' ? ' m²' : k === 'carga' ? ' MJ/m²' + (armazem ? ' (só armazém)' : '') : ''}: ${c}.ª`);
   }
+  /* na 1.ª categoria, os locais de risco D (UT IV e V) ou E (UT VII) têm de ter saídas independentes directas ao exterior (anexo III) */
+  const locais = ['IV', 'V'].includes(ctx.ut) ? ctx.efectivoDE : ctx.ut === 'VII' ? ctx.efectivoE : null;
+  if (cat === 1 && locais > 0 && !/saidas? independentes?/.test(todo)) falta.push(`saída independente directa ao exterior dos locais de risco ${ctx.ut === 'VII' ? 'E' : 'D'}`);
   return {cat, falta, porque};
 }
 const nUP = e => e <= 50 ? 1 : e <= 500 ? Math.ceil(e / 100) + 1 : Math.ceil(e / 100);
@@ -327,8 +345,9 @@ const CALC = {
     const k = categoria(ctx), cat = k.cat || ctx.catDecl, r = {p, ev: {refs: []}};
     const t = D.todo, ficha = /ficha de seguranca/.test(t), proj = /proje(c)?to de (especialidade de )?(scie|seguranca contra incendio)/.test(t);
     if (!cat || !ctx.ut) return Object.assign(r, {st: 'nd', nota: 'Depende da utilização-tipo e da categoria de risco.'});
-    const basta = cat === 1 && !['IV', 'V'].includes(ctx.ut);
-    if (basta) return Object.assign(r, {st: ficha || proj ? 'ok' : 'nd', achado: ficha ? 'Ficha de segurança referida' : proj ? 'Projecto de SCIE referido' : '', nota: 'Basta a ficha de segurança (1.ª categoria).'});
+    const basta = cat === 1;                                          /* art. 17.º, n.º 2, na redacção da Lei 123/2019 (teste de 28 Dez. 2026) */
+    if (basta) return Object.assign(r, {st: ficha || proj ? 'ok' : 'nd', achado: ficha ? 'Ficha de segurança referida' : proj ? 'Projecto de SCIE referido' : '',
+      nota: 'Na 1.ª categoria basta a ficha de segurança, salvo perigosidade atípica (artigo 14.º) ou soluções para edifícios existentes (artigo 14.º-A).'});
     if (proj) return Object.assign(r, {st: 'ok', achado: 'Projecto de SCIE referido'});
     return Object.assign(r, {st: ficha ? 'nok' : 'nd', achado: ficha ? 'Só ficha de segurança' : '', nota: `Com a ${cat}.ª categoria de risco exige-se projecto de especialidade de SCIE.`});
   },
@@ -383,7 +402,7 @@ const CALC = {
       if (tot > achado) { achado = tot; ref = {doc: 'mem', pag: fr.pag, ex: fr.o}; }
     }
     if (!achado) {
-      const g = generico(Object.assign({}, p, {tipo: 'len', min: largUP(n), chave: 'largura (util )?(da|das|dos) (saida|caminho|via)s? de evacuacao|caminhos? de evacuacao.{0,40}largura'}), D, ctx);
+      const g = generico(Object.assign({}, p, {tipo: 'len', min: largUP(n), chave: 'largura (util |total |livre )?(da|das|dos) (saida|caminho|via)s? de evacuacao|caminhos? de evacuacao.{0,40}largura'}), D, ctx);
       g.exige = r.exige; return g;
     }
     return Object.assign(r, {st: achado >= n ? 'ok' : 'rev', achado: `${achado} UP`, ref, nota: achado >= n ? '' : 'Confirme por local e por saída; o efectivo indicado é o total.'});
