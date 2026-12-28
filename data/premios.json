@@ -1,13 +1,13 @@
 {
  "actualizado": "2026-12-28",
  "criterios": {
-  "texto": "A classificação é do ATLAS e pesa a história do prémio, o prestígio e a independência do júri, o alcance e a selectividade. Uma inscrição paga não baixa a classificação por si só, mas um prémio que vive sobretudo das taxas de inscrição e premeia muitos concorrentes perde pontos. Cada ficha diz porque tem as estrelas que tem.",
+  "texto": "A classificação é do ATLAS e pesa quatro coisas, o júri, a entidade que organiza, a história do prémio e o que recebe quem ganha. Uma inscrição paga não baixa a classificação por si só, mas perde pontos o prémio que vive das taxas, distingue muitos concorrentes ou cobra ao vencedor, tal como o prémio sem regulamento público. Cada ficha diz porque tem as estrelas que tem.",
   "niveis": {
-   "5": "Referência mundial, ou a maior referência nacional, com mais de 30 anos e júri de prestígio reconhecido.",
-   "4": "Prémio consolidado de alcance europeu, ibérico ou nacional, com júri independente e mais de 15 anos.",
+   "5": "Referência mundial, ou a maior referência nacional ou ibérica, com mais de 30 anos e júri de prestígio reconhecido.",
+   "4": "Prémio consolidado ou de grande peso, nacional, ibérico ou europeu, com júri independente e prémio relevante.",
    "3": "Prémio respeitado, com júri independente, mais recente ou de âmbito regional ou municipal.",
-   "2": "Inscrição paga e fins sobretudo promocionais, mas com júri identificado e algum reconhecimento.",
-   "1": "Inscrição paga, pouca selectividade e reconhecimento reduzido no meio."
+   "2": "Inscrição paga ou votação do público, com fins sobretudo promocionais, mas com alguma divulgação.",
+   "1": "Pouca selectividade, regras pouco claras ou custos para o vencedor; reconhecimento reduzido no meio."
   }
  },
  "premios": [
@@ -39,6 +39,7 @@
     "ano": 2024,
     "vencedor": "Os prémios de 2021 a 2024 foram anunciados em conjunto em Junho de 2025, entre eles a Estação Sul e Sueste, o Iscte e o Liceu Camões"
    },
+   "temas": [],
    "fonte": "https://www.lisboa.pt/fileadmin/info_administrativa/normativas/regulamentos/urbanismo/Regulamento_do_Pr%C3%A9mio_Valmor_e_Municipal_de_Arquitectura.pdf",
    "fontes": [
     "https://www.rtp.pt/noticias/cultura/premios-valmor-para-estacao-sul-sueste-funicular-iscte-liceu-camoes-e-predio-de-habitacao_n1659651"
@@ -76,6 +77,9 @@
     "ano": 2024,
     "vencedor": "XIII edição: Portas do Mar, em Lisboa (João Luís Carrilho da Graça e Victor Beiramar Diniz)"
    },
+   "temas": [
+    "material"
+   ],
    "fonte": "https://ordemdosarquitectos.org/premios/premio-2",
    "fontes": [
     "https://www.secil-group.com/pt/a-secil/premios-secil/premios-nacionais/premio-secil-de-arquitetura-xiii---grupo-secil"
@@ -113,6 +117,7 @@
     "ano": 2024,
     "vencedor": "Pedro Domingos"
    },
+   "temas": [],
    "fonte": "https://aica.pt/news/article-8",
    "fontes": [
     "https://www.dgartes.gov.pt/pt/noticia/9320"
@@ -150,6 +155,7 @@
     "ano": 2026,
     "vencedor": "Inês Carneiro, com a proposta «Arquiteturas do Cosmos»"
    },
+   "temas": [],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/PT_22_Regulamento_Digital_b87242d331.pdf",
    "fontes": [
     "https://casadaarquitectura.pt/en/noticias/22-edicao-do-premio-fernando-tavora-recebe-candidaturas-ate-10-de-agosto-2026-08-10/"
@@ -187,6 +193,9 @@
     "ano": 2025,
     "vencedor": null
    },
+   "temas": [
+    "reabilitacao"
+   ],
    "fonte": "https://www.porto.pt/pt/noticia/premio-joao-de-almada-tem-candidaturas-abertas",
    "fontes": [
     "https://24noticias.sapo.pt/atualidade/artigos/premio-joao-de-almada-regressa-para-reconhecer-recuperacao-do-patrimonio-arquitetonico-no-porto"
@@ -224,6 +233,9 @@
     "ano": 2025,
     "vencedor": "House Over the Hills, em Paredes, de Diogo Aguiar (anunciado em Março de 2026)"
    },
+   "temas": [
+    "material"
+   ],
    "fonte": "https://pnam.pt/noticias/house-over-the-hills-do-arquiteto-diogo-aguiar-vence-premio-nacional-de-arquitetura-em-madeira-pnam25-grupo-vicaima/",
    "fontes": [],
    "notas": "A edição de 2025 foi a 8.ª. Valor, taxa e prazos por confirmar.",
@@ -259,6 +271,9 @@
     "ano": 2026,
     "vencedor": "11 obras distinguidas por categoria, entre elas a Fortaleza de Juromenha e o Convento do Beato"
    },
+   "temas": [
+    "reabilitacao"
+   ],
    "fonte": "https://www.aiccopn.pt/eventos/premio-nacional-de-reabilitacao-urbana-2026-inscricoes-abertas/",
    "fontes": [
     "https://www.construcaomagazine.pt/noticias/premio-reabilitacao-urbana-2026-distinguiu-11-projetos/"
@@ -296,6 +311,7 @@
     "ano": 2026,
     "vencedor": "Seis obras, entre elas a Casa Colmeal, o Parque Desportivo de Ramalde e o Mosteiro de Leça do Balio"
    },
+   "temas": [],
    "fonte": "https://www.if-forma.pt/4-edicao",
    "fontes": [
     "https://www.if-forma.pt/premios"
@@ -333,6 +349,7 @@
     "ano": 2026,
     "vencedor": "Igreja de S. José da Boavista (Favila e Matos Gameiro), Jardim da Galeria no Montijo (Bak Gordon e Rui Mendes) e Convento de Jesus em Setúbal (Carrilho da Graça)"
    },
+   "temas": [],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regulamento_Premio_Ruy_d_Athouguia_2026_7f5b6c93c9.pdf",
    "fontes": [
     "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-assinala-entrega-da-primeira-edicao-do-premio-ruy-dathouguia/"
@@ -370,6 +387,7 @@
     "ano": 2025,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regulamento_Premio_Arquitetura_Algarve_5_Edicao_744079f70e.pdf",
    "fontes": [],
    "notas": "O regulamento não refere taxa. Vencedores por confirmar.",
@@ -405,6 +423,7 @@
     "ano": 2025,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regulamento_Premio_Arquitetura_no_Alentejo_2025_7b095c5d8c.pdf",
    "fontes": [],
    "notas": "O regulamento não refere taxa. Vencedores por confirmar.",
@@ -440,6 +459,7 @@
     "ano": 2025,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/Premio_de_Arquitectura_da_Madeira_e_Porto_Santo_2025_fda0f4018e.pdf",
    "fontes": [
     "https://ordemdosarquitectos.org/backend/uploads/Regulamento_PAMPS_6_EDICAO_f5c6089bba.pdf"
@@ -477,6 +497,9 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [
+    "reabilitacao"
+   ],
    "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regras_PRUMO_2026_f86e807dde.pdf",
    "fontes": [
     "https://encomenda.oasrs.org/premios"
@@ -514,12 +537,132 @@
     "ano": 2025,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://archiprix.fa.ulisboa.pt/normas/REGULAMENTO-2025.pdf",
    "fontes": [],
    "notas": "A edição de 2026 e os vencedores não foram verificados.",
    "verificado": "2026-12-28",
    "estrelas": 3,
    "porque": "Prémio para trabalhos finais de curso, ligado à rede internacional Archiprix, com selecção feita pelas escolas."
+  },
+  {
+   "id": "manuel-graca-dias",
+   "nome": "Prémio Manuel Graça Dias, Primeira Obra",
+   "organizador": "Ordem dos Arquitectos e DST",
+   "ambito": "nacional",
+   "tipo": "jovens",
+   "desde": 2023,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Membros efectivos da Ordem inscritos nos últimos dez anos (2015 a 2024, na 2.ª edição), com uma primeira obra construída em Portugal ou noutro país europeu, nos primeiros dez anos de inscrição e sem outro prémio. Até duas obras por arquitecto.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "20.000 € para o autor ou autores da obra vencedora, diploma e publicação das três melhores obras",
+   "juri": "2.ª edição: Egas José Vieira (presidente), Patrícia Rocha Leite (Ordem) e José Manuel Castro Carvalho Araújo (DST)",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 2.ª edição (2024 e 2025) abriu a 29 de Outubro de 2024 e fechou a 15 de Janeiro de 2025. Não foi encontrado anúncio da 3.ª edição."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/MGD_24_25_REGULAMENTO_dab0033327.pdf",
+   "fontes": [
+    "https://www.dnoticias.pt/2023/4/6/355063-arquitetos-ricardo-leitao-e-rita-furtado-vencem-1a-edicao-do-premio-manuel-graca-dias/"
+   ],
+   "notas": "O regulamento não refere taxa. A 1.ª edição (2023) distinguiu a Casa em Freamunde, de Ricardo Leitão e Rita Furtado. Vencedor de 2025 por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Prémio nacional da Ordem com valor elevado, dedicado à primeira obra de arquitectos com formação recente, com júri independente. Só tem duas edições."
+  },
+  {
+   "id": "maria-jose-estanco",
+   "nome": "Prémio Maria José Estanco",
+   "organizador": "Ordem dos Arquitectos e Câmara Municipal de Loulé",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": 2025,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Obras de qualidade da autoria ou co-autoria de arquitectas. Na 1.ª edição, obras concluídas entre 1 de Janeiro de 2020 e 31 de Dezembro de 2024.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": "Inscrição online na plataforma do prémio."
+   },
+   "valor_premio": "15.000 €",
+   "juri": "1.ª edição: Teresa Nunes da Ponte, Sofia Pontes e Ana Bordalo",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "O prémio é entregue a 26 de Março, dia do nascimento de Maria José Estanco. A edição de 2027 deduz-se da periodicidade."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "Praça e Posto de Turismo do Piódão, em Arganil, de Paula del Río Huesa"
+   },
+   "temas": [
+    "igualdade"
+   ],
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/REGULAMENTO_PMJE_OA_CML_21jan_VF_c085b1e4ba.pdf",
+   "fontes": [
+    "https://www.barlavento.pt/paula-del-rio-distinguida-em-loule-com-premio-de-arquitetura-maria-jose-estanco"
+   ],
+   "notas": "Homenageia a primeira arquitecta portuguesa, natural de Loulé.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio nacional da Ordem com valor relevante e júri independente, mas só com uma edição (2025)."
+  },
+  {
+   "id": "gulbenkian-patrimonio",
+   "nome": "Prémio Gulbenkian Património, Maria Tereza e Vasco Vilalva",
+   "organizador": "Fundação Calouste Gulbenkian",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": 2007,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Intervenções de conservação, recuperação, valorização ou divulgação do património português, móvel ou imóvel, em curso ou concluídas no ano anterior ou no próprio ano.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "50.000 €, com menções honrosas",
+   "juri": "Em 2022: António Lamas, Raquel Henriques da Silva, Gonçalo Byrne, Luís Ribeiro, Santiago Macias e Rui Vieira Nery",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Na edição de 2024 as candidaturas abriram em Dezembro de 2023 e fecharam a 1 de Março. Candidaturas por correio electrónico, em PDF."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "Museu de Arte Contemporânea Armando Martins (MACAM), no Palácio Condes da Ribeira Grande, em Lisboa"
+   },
+   "temas": [
+    "reabilitacao"
+   ],
+   "fonte": "https://cdn.gulbenkian.pt/wp-content/uploads/2026/01/FCG_PremioVilalva26_Regulamento.pdf",
+   "fontes": [
+    "https://gulbenkian.pt/en/news/gulbenkian-patrimony-maria-tereza-and-vasco-vilalva-award/",
+    "https://www.rtp.pt/noticias/cultura/museu-armando-martins-vence-premio-gulbenkian-vilalva-para-o-patrimonio_n1684009"
+   ],
+   "notas": "A edição de 2026 foi a 18.ª; o vencedor de 2026 não foi verificado. Premeia a intervenção e o promotor, não só o arquitecto.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Prémio da Fundação Gulbenkian com quase vinte anos, júri de referência e valor elevado, dedicado ao património."
   },
   {
    "id": "fad",
@@ -549,6 +692,10 @@
     "ano": 2026,
     "vencedor": "Arquitectura, ex aequo: Recircular L'Eixample (Barcelona) e Infinito Delicias (Madrid)"
    },
+   "temas": [
+    "interiores",
+    "espaco_publico"
+   ],
    "fonte": "https://arquinfad.org/premisfad/",
    "fontes": [
     "https://arqa.com/agenda/concursos/premios-fad-de-arquitectura-e-interiorismo-2026.html"
@@ -586,6 +733,7 @@
     "ano": 2025,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://premio.enor.es/wp-content/uploads/2025/03/XPremioEnor_2025_Bases_PT-1.pdf",
    "fontes": [],
    "notas": "Vencedores de 2025 por confirmar.",
@@ -621,6 +769,7 @@
     "ano": 2026,
     "vencedor": "XIV edição, em Brasília; Gonçalo Byrne recebeu o prémio de trajectória"
    },
+   "temas": [],
    "fonte": "https://www.metalocus.es/es/noticias/cuidar-las-personas-cuidar-al-territorio-anunciados-los-proyectos-ganadores-de-la-xiv-biau",
    "fontes": [
     "https://casadaarquitectura.pt/en/noticias/esta-aberta-a-chamada-para-projetos-da-xiv-edicao-da-bienal-ibero-americana-de-arquitetura-e-urbanismo-biau-2026-06-01/"
@@ -658,6 +807,7 @@
     "ano": 2026,
     "vencedor": "Palais des Expositions de Charleroi (AgwA e architecten jan de vylder inge vinck); Emergente: espaços temporários do Teatro Nacional da Eslovénia (Vidic Grohar Arhitekti)"
    },
+   "temas": [],
    "fonte": "https://culture.ec.europa.eu/node/4014",
    "fontes": [
     "https://www.archiweb.cz/en/n/foreign/letosni-vitezne-realizace-eumies-awards-ukazuji-silu-prace-s-existujicimi-strukturami"
@@ -695,6 +845,7 @@
     "ano": 2026,
     "vencedor": "Prémio Internacional: Green Field Factory, no Bangladesh, de Nakshabid Architects"
    },
+   "temas": [],
    "fonte": "https://www.riba.org/explore/awards/international-awards/international-regional-awards/europe-awards/",
    "fontes": [
     "https://www.riba.org/awards-and-competitions-landing-page/awards/riba-awards-categories-and-definitions",
@@ -733,6 +884,9 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [
+    "espaco_publico"
+   ],
    "fonte": "https://www.archdaily.com/1037119/european-prize-for-urban-public-space-2026",
    "fontes": [
     "https://www.metalocus.es/en/news/5-finalists-2026-european-prize-urban-public-space"
@@ -770,6 +924,9 @@
     "ano": null,
     "vencedor": null
    },
+   "temas": [
+    "reabilitacao"
+   ],
    "fonte": "https://www.europeanheritageawards.eu/",
    "fontes": [
     "https://www.europeanheritageawards.eu/wp-content/uploads/2026/04/HA2027_CallforEntries.pdf"
@@ -807,6 +964,7 @@
     "ano": 2026,
     "vencedor": "Smiljan Radić Clarke (Chile)"
    },
+   "temas": [],
    "fonte": "https://www.pritzkerprize.com/",
    "fontes": [
     "https://artreview.com/in-pictures-smiljan-radic-clarke-wins-2026-pritzker-architecture-prize/"
@@ -844,6 +1002,7 @@
     "ano": 2026,
     "vencedor": "Eduardo Souto de Moura (Portugal)"
    },
+   "temas": [],
    "fonte": "https://www.uia-architectes.org/?p=41371",
    "fontes": [
     "https://www.uia-architectes.org/?p=35621"
@@ -881,6 +1040,7 @@
     "ano": 2025,
     "vencedor": "Sete projectos, entre eles Khudi Bari (Bangladesh), de Marina Tabassum Architects"
    },
+   "temas": [],
    "fonte": "https://the.akdn/en/resources-media/whats-new/news-release/aga-khan-award-for-architecture-announces-2025-shortlist",
    "fontes": [
     "https://www.archdaily.com/1033690/aga-khan-award-for-architecture-announces-2025-winners"
@@ -918,6 +1078,7 @@
     "ano": 2026,
     "vencedor": "Ellen Peirson"
    },
+   "temas": [],
    "fonte": "https://www.gsd.harvard.edu/programs/wheelwright-prize/",
    "fontes": [
     "https://wheelwrightprize.org/"
@@ -955,6 +1116,9 @@
     "ano": 2025,
     "vencedor": "Grande prémio para a transformação de uma antiga prisão em parque público e centro cultural"
    },
+   "temas": [
+    "sustentabilidade"
+   ],
    "fonte": "https://holcimfoundation.org/awards-2025",
    "fontes": [],
    "notas": null,
@@ -990,6 +1154,7 @@
     "ano": 2025,
     "vencedor": "ReSa Architects (Índia)"
    },
+   "temas": [],
    "fonte": "https://www.trienaldelisboa.com/awards",
    "fontes": [
     "https://2025.trienaldelisboa.com/en/awards/debut"
@@ -1027,6 +1192,9 @@
     "ano": 2026,
     "vencedor": "Entre os vencedores, o Veemgebouw de Caruso St John Architects (Ouro, habitação colectiva)"
    },
+   "temas": [
+    "material"
+   ],
    "fonte": "https://www.erich-mendelsohn-preis.com/en/news/international-architecture-award-strengthens-building-culture",
    "fontes": [
     "https://www.baulinks.de/webplugin/2026/1319.php4"
@@ -1064,6 +1232,7 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://www.worldarchitecturefestival.com/",
    "fontes": [],
    "notas": null,
@@ -1099,6 +1268,9 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [
+    "interiores"
+   ],
    "fonte": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february/",
    "fontes": [],
    "notas": null,
@@ -1134,6 +1306,7 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://awards.architizer.com/",
    "fontes": [
     "https://architizer.com/blog/inside-architizer/updates/call-for-entries-15th-architizer-aawards/"
@@ -1171,6 +1344,7 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://www.archdaily.com/1037980/the-archdaily-2026-building-of-the-year-awards-is-now-open",
    "fontes": [],
    "notas": null,
@@ -1206,6 +1380,7 @@
     "ano": 2026,
     "vencedor": null
    },
+   "temas": [],
    "fonte": "https://www.prix-versailles.com/",
    "fontes": [
     "https://akichiatlas.com/en/archives/prxxv25.php"
