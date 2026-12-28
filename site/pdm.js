@@ -121,10 +121,14 @@ async function api(u, sinal){
     await new Promise(ok => setTimeout(ok, 500 + Math.random() * 400));
   }
 }
+/* a carta de ordenamento vem com a geometria (para a desenhar e confirmar o ponto);
+   as servidões vêm sem ela, porque algumas (a REN de um concelho inteiro) são enormes:
+   conta a intersecção com um quadrado de cerca de 1 m à volta do ponto, feita pela DGT */
 async function noPonto(col, lon, lat, sinal){
-  const d = 0.00002;
-  const j = await api(`${API}/collections/${col}/items?f=json&limit=50&bbox=${lon - d},${lat - d},${lon + d},${lat + d}`, sinal);
-  return (j.features || []).filter(f => dentro(lon, lat, f.geometry));
+  const comGeo = col === 'crus', d = comGeo ? 0.00002 : 0.00001;
+  const j = await api(`${API}/collections/${col}/items?f=json&limit=50&bbox=${lon - d},${lat - d},${lon + d},${lat + d}${comGeo ? '' : '&skipGeometry=true'}`, sinal);
+  const fs = j.features || [];
+  return comGeo ? fs.filter(f => dentro(lon, lat, f.geometry)) : fs;
 }
 const TPL = {};
 async function modeloTiles(col){
@@ -297,7 +301,15 @@ async function consulta(lat, lon, deHash){
   const cr = res[0].status === 'fulfilled' ? res[0].value : null;
   const falhas = SRUP.filter((_, i) => res[i + 1].status !== 'fulfilled').map(s => s[1]);
   const srv = [];
-  SRUP.forEach(([, nome], i) => { const r = res[i + 1]; if (r.status === 'fulfilled') r.value.forEach(f => srv.push([nome, f])); });
+  SRUP.forEach(([col, nome], i) => {
+    const r = res[i + 1]; if (r.status !== 'fulfilled') return;
+    r.value.forEach(f => {
+      const p = f.properties || {};
+      /* perigosidade: só conta quando a DGT indica a classe no ponto */
+      if (col === 'srup_perigosidade_inc_rural') { if (!p.tipologia) return; f = {properties: {tipologia: 'classe ' + String(p.tipologia).toLowerCase(), serv_dr: p.serv_dr, serv_data: p.serv_data, serv_hiperligacao: p.serv_hiperligacao}}; }
+      srv.push([nome, f]);
+    });
+  });
   const c = cr && cr[0] && cr[0].properties;
   if (ESTADO.realce) { ESTADO.mapa.removeLayer(ESTADO.realce); ESTADO.realce = null; }
   if (cr && cr[0] && ESTADO.mapa) ESTADO.realce = L.geoJSON(cr[0], {interactive: false, style: {color: '#1b1b1b', weight: 2.5, fillColor: corDe(c.classe_2021, c.categoria_2021), fillOpacity: .25}}).addTo(ESTADO.mapa);
