@@ -653,7 +653,7 @@
     "id": "s-cat",
     "grupo": "Enquadramento",
     "nome": "Categoria de risco",
-    "exige": "A mais baixa que satisfaça todos os critérios do anexo III para a utilização-tipo",
+    "exige": "A mais baixa que satisfaça todos os critérios do anexo III para a utilização-tipo (UT XI e XII também pela densidade de carga de incêndio modificada)",
     "norma": "Artigos 12.º e 13.º e anexo III",
     "lex": "28065",
     "calc": "categoria"
@@ -662,8 +662,8 @@
     "id": "s-peca",
     "grupo": "Enquadramento",
     "nome": "Projecto de SCIE ou ficha de segurança",
-    "exige": "Na 1.ª categoria de risco das utilizações-tipo I, II, III e VI a XII basta a ficha de segurança; nos restantes casos, projecto de especialidade de SCIE",
-    "norma": "Artigo 17.º, n.os 1 e 2",
+    "exige": "Na 1.ª categoria de risco basta a ficha de segurança, por utilização-tipo; nas restantes, projecto de especialidade de SCIE",
+    "norma": "Artigo 17.º, n.os 1 e 2 (redacção da Lei n.º 123/2019)",
     "lex": "28065",
     "calc": "peca",
     "chave": "ficha de seguranca|projeto de (especialidade de )?(scie|seguranca contra incendio)|projecto de (especialidade de )?(scie|seguranca contra incendio)"
@@ -1033,6 +1033,48 @@
      100,
      1000,
      5000
+    ]
+   },
+   "X": {
+    "altura": [
+     9,
+     28,
+     28
+    ],
+    "efectivo": [
+     100,
+     500,
+     1500
+    ]
+   },
+   "XI": {
+    "altura": [
+     9,
+     28,
+     28
+    ],
+    "abaixo": [
+     0,
+     1,
+     2
+    ],
+    "efectivo": [
+     100,
+     500,
+     1500
+    ],
+    "carga": null
+   },
+   "XII": {
+    "carga": [
+     500,
+     5000,
+     15000
+    ],
+    "abaixo": [
+     0,
+     1,
+     1
     ]
    }
   },
