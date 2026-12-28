@@ -122,17 +122,19 @@ function proximo(vals, k0, k1, alcance){
   return best;
 }
 const fmtN = (v, casas) => (Math.round(v * 100) / 100).toLocaleString('pt-PT', {minimumFractionDigits: casas ?? (v % 1 ? 2 : 0), maximumFractionDigits: 2});
-const fmtV = (tipo, x) => tipo === 'pct' ? fmtN(x.v, x.v % 1 ? 1 : 0) + ' %' : tipo === 'area' ? fmtN(x.v) + ' m²' : tipo === 'dim2' ? x.d.map(d => fmtN(d)).join(' × ') + ' m'
-  : tipo === 'fogo' ? `${x.cls} ${x.v}` : tipo === 'int' ? String(x.v) : fmtN(x.v) + ' m';
+const fmtV = (tipo, x) => tipo === 'pct' ? fmtN(x.v, x.v % 1 ? 1 : 0) + ' %' : tipo === 'area' ? fmtN(x.v) + ' m²' : tipo === 'dim2' ? x.d.map(d => fmtN(d, 2)).join(' × ') + ' m'
+  : tipo === 'fogo' ? `${x.cls} ${x.v}` : tipo === 'int' ? String(x.v) : fmtN(x.v, 2) + ' m';
 const corta = (s, n) => s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s;
 
 /* procura de um parâmetro na memória (frases) e nas peças desenhadas (textos próximos) */
 const posDe = it => ({x: it.x, y: it.y, w: it.w || it.s.length * it.h * 0.5, h: it.hh || it.h});
-function recolher(p, D){
+function recolher(p, D, ctx){
   const ev = {mem: [], des: [], refs: [], hits: []};
   const rx = new RegExp(p.chave, 'g');
+  const fora = p.excluiHab && ctx && (ctx.tipo === 'habitacao' || ctx.tipo === 'misto') ? new RegExp(p.excluiHab) : null;   /* teste de 28 Dez. 2026 */
   for (const fr of D.fr) {
     rx.lastIndex = 0; const ms = [...fr.f.matchAll(rx)]; if (!ms.length) continue;
+    if (fora && fora.test(fr.f)) { ev.excl = (ev.excl || 0) + 1; continue; }
     ev.refs.push({doc: 'mem', pag: fr.pag, ex: fr.o});
     if (p.tipo === 'presenca') continue;
     const vs = valores(p.tipo, fr.f);
@@ -167,11 +169,20 @@ function recolher(p, D){
         }
         continue;
       }
-      for (const h of hits) {
+      const alvos = p.vaoPerto && !hits.length ? rots : hits;   /* «ENTRADA» com «P1 0,90x2,10» ao lado (teste de 28 Dez. 2026) */
+      for (const h of alvos) {
         const raio = Math.max(90, h.h * 12);
         let best = null, bd = Infinity;
         for (const it of its) {
-          if (it === h) { for (const x of valores(p.tipo, it.f)) { best = {v: x.v, d: x.d, cls: x.cls, ex: it.s, pos: posDe(it)}; bd = 0; } continue; }
+          if (it === h) {
+            let xs = valores(p.tipo, it.f);
+            if (!xs.length && p.tipo === 'len' && !/\d\s*[x×]\s*\d/.test(it.f) && !/m2|m²|\ba\s*=/.test(it.f)) {   /* cota sem unidade no próprio texto */
+              rx.lastIndex = 0; const mk = rx.exec(it.f); const de = mk ? mk.index + mk[0].length : 0;
+              xs = [...it.f.matchAll(RX.solto)].filter(m => m.index >= de).map(m => ({v: num(m[1])})).filter(x => x.v >= 0.05 && x.v <= 20);
+            }
+            if (xs.length) { best = {v: xs[0].v, d: xs[0].d, cls: xs[0].cls, ex: it.s, pos: posDe(it)}; bd = 0; }
+            continue;
+          }
           /* mais perto na mesma linha do que em linhas diferentes; legendas de vãos («0,90x2,10») e áreas não contam como cotas soltas */
           const dx = Math.abs(h.x + (h.w || 0) - it.x), dy = Math.abs(h.y - it.y);
           const naLinha = dy < h.h * 0.8 && dx < raio * 2.5;
@@ -201,7 +212,8 @@ function contexto(D){
     const pub = /comercio|servicos|restaura|escola|hotel|equipamento|\bloja|escritorio|clinica|estabelecimento|recebe(m)? publico|museu|biblioteca|ginasio/.test(t);
     const hab = /habitac|\bfogos?\b|moradia|habitacional|\bt[0-6]\b/.test(t);
     if (pub || hab) c.tipo = pub && hab ? 'misto' : pub ? 'publico' : 'habitacao';
-    c.obra = /\b(alteracao|ampliacao|reabilitacao|conservacao|remodelacao|reconstrucao)\b/.test(t) ? 'alteracao' : (D.fr.length ? 'nova' : '');
+    if (/\b(alteracao|ampliacao|reabilitacao|conservacao|remodelacao|reconstrucao)\b/.test(t)) c.obra = 'alteracao';
+    else if (D.fr.length) c.obra = 'nova';
     return c;
   }
   let m = /utilizac(?:ao|oes)[- ]tipo\s+([ivx]{1,4})\b/.exec(t) || /\but[- ]?([ivx]{1,4})\b/.exec(t);
@@ -229,18 +241,23 @@ function viola(p, v){
 }
 function avaliaFaixas(p, v, ctx){
   for (const [lim, st, nota, cond] of p.faixas) if (v.v <= lim + 1e-6) {
-    if (st === 'alt') return ctx.obra === 'alteracao' ? {st: 'rev', nota} : {st: 'nok', nota: 'Acima do admitido em construção nova. ' + nota};
+    if (st === 'alt' && ctx.obra !== 'alteracao') return {st: 'nok', nota: 'Acima do admitido em construção nova. ' + nota};
     if (cond && v.f) {
       const m = new RegExp(cond.chave).exec(v.f);
       if (m) { const c = proximo(valores('len', v.f), m.index, m.index + m[0].length, 60);
         if (c && c.v <= cond.max + 1e-6) return {st: 'ok', nota: cond.nota.replace('{v}', fmtV('len', c))}; }
     }
-    return {st, nota};
+    return {st: st === 'alt' ? 'rev' : st, nota};
   }
   return {st: 'nok', nota: ''};
 }
+const menosMin = p => p.faixas || (p.max != null && p.min == null);   /* regras de máximo: o pior é o maior */
+function pior(p, a, b){                                              /* true se a é pior do que b */
+  if (p.tipo === 'dim2' && a.d && b.d) return a.d[0] < b.d[0] - 1e-6 || a.d[1] < b.d[1] - 1e-6;
+  return menosMin(p) ? a.v > b.v + 1e-6 : a.v < b.v - 1e-6;
+}
 function generico(p, D, ctx){
-  const ev = recolher(p, D);
+  const ev = recolher(p, D, ctx);
   const r = {p, ev};
   if (p.tipo === 'presenca') {
     const ref = ev.refs.find(x => x.doc === 'mem') || ev.refs[0];
@@ -261,14 +278,17 @@ function generico(p, D, ctx){
       return {st: src === 'des' ? 'rev' : 'nok', achado: fmtV(p.tipo, pior), ref: Object.assign({doc: src}, pior),
               nota: src === 'des' ? 'Valor lido nas peças desenhadas, a confirmar.' : '', desMaus: src === 'des' ? maus : []};
     }
-    const x = lista[0];
+    const x = lista.reduce((a, b) => pior(p, b, a) ? b : a);           /* o valor mais próximo do limite */
     return {st: 'ok', achado: fmtV(p.tipo, x) + (lista.length > 1 ? ` (${lista.length} referências)` : ''), ref: Object.assign({doc: src}, x)};
   };
   const m = julga(ev.mem, 'mem'), d = julga(ev.des, 'des');
-  if (m && d && ORD.indexOf(d.st) < ORD.indexOf(m.st)) return Object.assign(r, d, {nota: 'A memória indica ' + m.achado + ', mas as peças desenhadas mostram ' + d.achado + '. ' + (d.nota || '')});
-  if (m) return Object.assign(r, m, d && d.desMaus && d.desMaus.length ? {desMaus: d.desMaus} : {});   /* na planta, o sítio onde o desenho mostra a falha */
+  const dPior = m && d && pior(p, d.ref, m.ref);
+  if (m && d && dPior && ORD.indexOf(d.st) < ORD.indexOf(m.st)) return Object.assign(r, d, {nota: 'A memória indica ' + m.achado.replace(/ \(\d+ referências\)$/, '') + ', mas as peças desenhadas mostram ' + d.achado + '. ' + (d.nota || '')});
+  if (m) return Object.assign(r, m, d && d.desMaus && d.desMaus.length ? {desMaus: d.desMaus} : {},   /* na planta, o sítio onde o desenho mostra a falha */
+    dPior && d.st !== 'ok' ? {nota: ((m.nota ? m.nota + ' ' : '') + 'As peças desenhadas mostram ' + d.achado + '.').trim()} : {});
   if (d) return Object.assign(r, d);
   if (ev.refs.length) return Object.assign(r, {st: 'nd', nota: 'Referido sem valor.', ref: ev.refs.find(x => x.doc === 'mem') || ev.refs[0]});
+  if (ev.excl) return Object.assign(r, {st: 'na', nota: 'A memória só o refere no interior das habitações, que tem regra própria; esta norma aplica-se às partes comuns.'});
   return Object.assign(r, {st: 'nd'});
 }
 
@@ -442,7 +462,7 @@ function lerFormulario(){
 function preencher(lido){
   $$('[data-ctx]', root).forEach(el => {
     const k = el.dataset.ctx;
-    if (lido[k] == null || el.dataset.tocado) return;
+    if (lido[k] == null || lido[k] === '' || el.dataset.tocado) return;
     el.value = String(lido[k]).replace('.', el.type === 'number' ? '.' : '.');
     el.classList.add('auto'); el.title = 'Lido na memória descritiva';
   });
@@ -455,6 +475,13 @@ function mostraCategoria(){
 function avaliarEDesenhar(){
   if (!ULT) return;
   const ctx = lerFormulario();
+  const lidosT = [ULT.D.memDoc, ULT.D.des].filter(Boolean);
+  if (lidosT.length && lidosT.every(d => !d.temTexto)) {              /* nada se leu: não há relatório de parâmetros (teste de 28 Dez. 2026) */
+    ULT.res = []; ULT.ctx = ctx;
+    $('#v-res').innerHTML = `<p class="vdocs">Lidos: ${esc(lidosT.map(d => `${d.nome} (${d.lidas} ${d.lidas === 1 ? 'página' : 'páginas'}, sem texto legível)`).join(' e '))}.</p>
+<p class="vaviso">${lidosT.length === 1 ? 'O documento não tem' : 'Nenhum dos documentos tem'} texto legível, por isso não há parâmetros para verificar. Acontece com PDF digitalizados ou fotografados e com desenhos exportados com as letras convertidas em linhas, como as fontes SHX do AutoCAD. Exporte os PDF directamente do programa de desenho e do processador de texto, com o texto activo, e volte a analisar.</p>`;
+    $('#v-rel').hidden = false; return;
+  }
   const res = avaliar(ULT.D, ctx).sort((a, b) => ORD.indexOf(a.st) - ORD.indexOf(b.st));
   const n = Object.fromEntries(ORD.map(s => [s, res.filter(r => r.st === s).length]));
   const marcas = marcasPlanta(res);
@@ -471,7 +498,8 @@ function avaliarEDesenhar(){
       ? `<p class="vdocs">Sem localização no desenho: ${semLugar.map(r => esc(r.p.nome)).join('; ')}.</p>` : ''}<div id="v-plan" class="vplan-l"><p class="vprog">A desenhar as páginas…</p></div></section>`;
   }
   const docs = [ULT.D.memDoc, ULT.D.des].filter(Boolean).map(d => `${d.nome} (${d.lidas}${d.lidas < d.total ? ' de ' + d.total : ''} ${d.total === 1 ? 'página' : 'páginas'}${d.temTexto ? '' : ', sem texto legível'})`);
-  const avisos = [ULT.D.memDoc, ULT.D.des].filter(d => d && !d.temTexto).map(d => `<p class="vaviso">O PDF «${esc(d.nome)}» parece digitalizado ou desenhado sem texto. Sem texto não há leitura automática; exporte-o do programa de desenho com o texto activo.</p>`).join('');
+  const poucoDes = des && des.pages.reduce((a, pg) => a + pg.items.length, 0) < des.lidas * 15;   /* as peças desenhadas já têm o aviso das letras SHX */
+  const avisos = [ULT.D.memDoc, poucoDes ? null : ULT.D.des].filter(d => d && !d.temTexto).map(d => `<p class="vaviso">O PDF «${esc(d.nome)}» parece digitalizado ou desenhado sem texto. Sem texto não há leitura automática; exporte-o do programa de desenho com o texto activo.</p>`).join('');
   const grupo = (st, titulo, aberto) => {
     const rs = res.filter(r => r.st === st); if (!rs.length) return '';
     return `<details class="vgrp" data-st="${st}"${aberto ? ' open' : ''}><summary><span class="vst">${ST[st]}</span>${esc(titulo)} <span class="num">${rs.length}</span></summary><ol>${rs.map(itemHTML).join('')}</ol></details>`;
