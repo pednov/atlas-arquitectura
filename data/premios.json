@@ -1,12 +1,12 @@
 {
  "actualizado": "2026-12-28",
  "criterios": {
-  "texto": "A classificação é do ATLAS e pesa quatro coisas, o júri, a entidade que organiza, a história do prémio e o que recebe quem ganha. Uma inscrição paga não baixa a classificação por si só, mas perde pontos o prémio que vive das taxas, distingue muitos concorrentes ou cobra ao vencedor, tal como o prémio sem regulamento público. Cada ficha diz porque tem as estrelas que tem.",
+  "texto": "A classificação é do ATLAS e pesa quatro coisas, o júri, a entidade que organiza, a história do prémio e o que recebe quem ganha. Uma inscrição paga não baixa a classificação por si só, mas perde pontos o prémio que vive das taxas, distingue muitos concorrentes ou não publica o regulamento. Um prémio em que o vencedor tem de pagar depois de ganhar não passa das duas estrelas. Cada ficha diz porque tem as estrelas que tem.",
   "niveis": {
    "5": "Referência mundial, ou a maior referência nacional ou ibérica, com mais de 30 anos e júri de prestígio reconhecido.",
    "4": "Prémio consolidado ou de grande peso, nacional, ibérico ou europeu, com júri independente e prémio relevante.",
    "3": "Prémio respeitado, com júri independente, mais recente ou de âmbito regional ou municipal.",
-   "2": "Inscrição paga ou votação do público, com fins sobretudo promocionais, mas com alguma divulgação.",
+   "2": "Inscrição paga ou votação do público, com fins sobretudo promocionais, ou custos para o vencedor numa entidade respeitada.",
    "1": "Pouca selectividade, regras pouco claras ou custos para o vencedor; reconhecimento reduzido no meio."
   }
  },
@@ -1582,6 +1582,1234 @@
    "verificado": "2026-12-28",
    "estrelas": 2,
    "porque": "Gratuito, mas recente, centrado em tipologias comerciais e com selecção feita por um comité do próprio prémio."
+  },
+  {
+   "id": "royal-gold-medal",
+   "nome": "Royal Gold Medal",
+   "organizador": "Royal Institute of British Architects (RIBA)",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 1848,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": "Uma pessoa ou um grupo cuja obra tenha dado um contributo relevante para a arquitectura internacional.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Nomeações para 2028 abrem em Janeiro de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Níall McLaughlin"
+   },
+   "temas": [],
+   "fonte": "https://www.riba.org/royalgoldmedal",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "Distinção de carreira atribuída desde 1848 pelo RIBA, das mais antigas e respeitadas do mundo."
+  },
+  {
+   "id": "alvar-aalto-medal",
+   "nome": "Medalha Alvar Aalto",
+   "organizador": "Fundação Alvar Aalto, Associação dos Arquitectos Finlandeses, Cidade de Helsínquia e outras entidades",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 1967,
+   "periodicidade": "trienal",
+   "modo": "nomeação",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Quatro a cinco jurados convidados por um comité",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2027 deduz-se da periodicidade."
+   },
+   "ultima_edicao": {
+    "ano": 2024,
+    "vencedor": "Marie-José Van Hee"
+   },
+   "temas": [],
+   "fonte": "https://www.alvaraalto.fi/en/alvar-aalto-foundation/alvar-aalto-medal/the-alvar-aalto-medal-award-rules-and-jury-guidelines/",
+   "fontes": [
+    "https://www.alvaraalto.fi/en/news/alvar-aalto-medal-2024-goes-to-belgian-architect-marie-jose-van-hee/"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "Atribuída desde 1967, raramente e com regulamento público; prestígio muito elevado."
+  },
+  {
+   "id": "praemium-imperiale",
+   "nome": "Praemium Imperiale, Arquitectura",
+   "organizador": "Japan Art Association",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "15 milhões de ienes e medalha",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 o laureado foi anunciado a 8 de Setembro."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Daniel Libeskind (Eduardo Souto de Moura em 2025)"
+   },
+   "temas": [],
+   "fonte": "https://www.praemiumimperiale.org/en/news/20260908-2/",
+   "fontes": [],
+   "notas": "A edição de 2026 foi a 37.ª.",
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "Distinção mundial de carreira nas artes, com uma categoria de arquitectura e valor elevado."
+  },
+  {
+   "id": "daylight-award",
+   "nome": "The Daylight Award",
+   "organizador": "Daylight Academy, com origem nas fundações VELUX",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 1980,
+   "periodicidade": "bienal",
+   "modo": "nomeação",
+   "quem_pode": "Arquitectura e investigação sobre a luz natural; nomeação por pares, sem autonomeação.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "100.000 € por categoria (arquitectura e investigação)",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Não há edição em 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Arquitectura: Momoyo Kaijima e Yoshiharu Tsukamoto (Atelier Bow-Wow)"
+   },
+   "temas": [],
+   "fonte": "https://thedaylightaward.com/award/",
+   "fontes": [],
+   "notas": "1980 é o ano do primeiro prémio das fundações VELUX.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Valor muito elevado e nomeação por pares, sobre um tema preciso, a luz natural."
+  },
+  {
+   "id": "obel-award",
+   "nome": "OBEL Award",
+   "organizador": "Fundação OBEL",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2019,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": "Obras sugeridas por profissionais convidados, sem autonomeação; cada edição tem um tema.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "100.000 €",
+   "juri": "Cinco a sete membros, com mandatos de três anos",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Tema «Systems’ Hack», prolongado de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Balearic Social Housing Model"
+   },
+   "temas": [],
+   "fonte": "https://obelaward.org/?p=332",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Prémio recente mas de grande peso, com um só vencedor por ano e valor elevado."
+  },
+  {
+   "id": "ammodo",
+   "nome": "Ammodo Architecture Award",
+   "organizador": "Fundação Ammodo",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "nomeação",
+   "quem_pode": "Só por convite. Projectos concluídos (ou em obra, na escala local) entre Janeiro de 2023 e Dezembro de 2026.",
+   "inscricao": {
+    "tipo": "sem inscrição (convite)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "12 prémios de 10.000 €, 12 de 50.000 € e 2 de 150.000 €",
+   "juri": "Comité consultivo internacional",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Candidaturas por convite de Fevereiro a Abril de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "26 distinguidos"
+   },
+   "temas": [],
+   "fonte": "https://www.ammodo-architecture.org/awards",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Valores muito elevados e selecção por convite, mas prémio recente."
+  },
+  {
+   "id": "driehaus",
+   "nome": "Prémio Richard H. Driehaus",
+   "organizador": "Universidade de Notre Dame",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 2003,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": "Arquitectos ligados à arquitectura de tradição clássica.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "200.000 US$",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "John Simpson"
+   },
+   "temas": [],
+   "fonte": "https://driehausprize.nd.edu/",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Valor muito elevado, mas dedicado a uma corrente específica, a arquitectura clássica."
+  },
+  {
+   "id": "brick-award",
+   "nome": "Brick Award",
+   "organizador": "Wienerberger",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Obras em tijolo ou cerâmica concluídas há não mais de quatro anos; podem também ser propostas por críticos e especialistas.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "7.000 € ao Grande Prémio e 5.000 € por categoria",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": "2027-03-08",
+    "estado": "aberto",
+    "notas": "Brick Award 28. O prazo vem de uma fonte italiana; confirmar na página oficial."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [
+    "material"
+   ],
+   "fonte": "https://www.brickaward.com/About/faqs.html",
+   "fontes": [
+    "https://www.infobuild.it/brick-award-28-candidature-premio-internazionale-architettura-laterizio/"
+   ],
+   "notas": "Vencedores e nomeados publicados no Brick Book.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio temático de um fabricante, gratuito e com valor em dinheiro."
+  },
+  {
+   "id": "ar-emerging",
+   "nome": "AR Emerging Awards",
+   "organizador": "The Architectural Review",
+   "ambito": "internacional",
+   "tipo": "jovens",
+   "desde": 1999,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Ateliês cujos fundadores tenham 45 anos ou menos.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "149 £ a 299 £ (2026)",
+    "notas": null
+   },
+   "valor_premio": "Fundo de 5.000 £",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 o prazo final foi 15 de Maio."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.dezeen.com/competitions/ar-emerging-awards/",
+   "fontes": [
+    "https://akichiatlas.com/en/archives/aerrm26.php"
+   ],
+   "notas": "Taxas lidas em fontes secundárias.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio antigo de uma revista de referência, dedicado a ateliês jovens; inscrição paga."
+  },
+  {
+   "id": "ar-house",
+   "nome": "AR House Awards",
+   "organizador": "The Architectural Review",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Habitações concluídas há menos de cinco anos, de qualquer país.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "349 £ a 449 £ + IVA (2026)",
+    "notas": null
+   },
+   "valor_premio": "Publicação na revista",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 o prazo foi 3 de Julho."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [
+    "habitacao"
+   ],
+   "fonte": "https://arhouse.architectural-review.com/",
+   "fontes": [
+    "https://akichiatlas.com/en/archives/arrhs26.php"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Revista de referência, mas inscrição cara e prémio limitado à publicação."
+  },
+  {
+   "id": "dedalo-minosse",
+   "nome": "Prémio Internacional Dedalo Minosse",
+   "organizador": "ALA Assoarchitetti, com a Região do Véneto e o Município de Vicenza",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 1997,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Distingue o dono de obra: projectista, dono de obra ou construtor candidata uma obra de qualquer país, com textos em italiano e inglês.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": "O envio de materiais corre por conta do candidato."
+   },
+   "valor_premio": "Placas, sem valor em dinheiro",
+   "juri": "Nomeado pelo comité promotor",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "XIV edição (2026/2027), cerimónia em Outubro de 2027. Confirmar o prazo na página de inscrição."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.dedalominosse.org/eng/",
+   "fontes": [
+    "https://dedalominosse.org/doc/regolamento_24_25.pdf"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio gratuito e antigo, com regulamento público, raro por distinguir o dono de obra."
+  },
+  {
+   "id": "neb-prizes",
+   "nome": "Prémios Novo Bauhaus Europeu",
+   "organizador": "Comissão Europeia",
+   "ambito": "europeu",
+   "tipo": "projecto",
+   "desde": 2021,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos e conceitos da União Europeia, Balcãs Ocidentais, Ucrânia e Moldávia, com vertente para jovens até 30 anos.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "20.000 € (Champions), 15.000 € (Rising Stars) e 5.000 € aos segundos",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 as candidaturas decorreram de 20 de Fevereiro a 22 de Março."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Entre os vencedores, a Casa da Azenha (Portugal)"
+   },
+   "temas": [
+    "sustentabilidade"
+   ],
+   "fonte": "https://prizes.new-european-bauhaus.europa.eu/about",
+   "fontes": [
+    "https://www.rtp.pt/noticias/pais/projeto-portugues-casa-da-azenha-distinguido-nos-premios-novo-bauhaus-europeu-2026_n1772138"
+   ],
+   "notas": "A página não refere taxa.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio recente da Comissão Europeia, com valor relevante e muitos premiados por edição."
+  },
+  {
+   "id": "gasa",
+   "nome": "Global Award for Sustainable Architecture",
+   "organizador": "Fundado por Jana Revedin, com o apoio da UIA desde 2024",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 2006,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos, urbanistas e paisagistas de todo o mundo, com candidatura em inglês; distingue percursos e não obras isoladas.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Presidido por Jana Revedin; inclui Nuno Soares",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A candidatura para a edição de 2027 fechou a 30 de Janeiro de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [
+    "sustentabilidade"
+   ],
+   "fonte": "https://www.uia-architectes.org/?p=36974",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio com vinte anos e apoio da UIA, dedicado à sustentabilidade."
+  },
+  {
+   "id": "archdaily-obra-do-ano",
+   "nome": "ArchDaily Brasil Obra do Ano",
+   "organizador": "ArchDaily",
+   "ambito": "lusófono",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "votação",
+   "quem_pode": "Obras de países de língua portuguesa, Portugal incluído, publicadas no ArchDaily no ano anterior.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": "Não há inscrição: concorrem as obras publicadas no site."
+   },
+   "valor_premio": null,
+   "juri": "Sem júri: decide a votação dos leitores registados",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 as nomeações decorreram de 24 de Março a 7 de Abril e os vencedores saíram a 16 de Abril."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.archdaily.com/1054669/2026-obra-do-ano-award-nominations-open",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Sem júri, resulta da votação do público; vale pela divulgação no espaço lusófono."
+  },
+  {
+   "id": "az-awards",
+   "nome": "AZ Awards",
+   "organizador": "Revista AZURE (Toronto)",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos concluídos entre 1 de Novembro de 2023 e 31 de Dezembro de 2026, com categoria de estudantes.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "285 US$ a primeira e 250 US$ as seguintes (2027)",
+    "notas": "Estudantes 50 US$."
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Fecha no final de Fevereiro de 2027 (dia por confirmar); votação do público de 22 de Março a 2 de Abril."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://awards.azuremagazine.com/faq/",
+   "fontes": [],
+   "notas": "O vencedor não paga troféu nem certificado.",
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Prémio de revista com inscrição paga e votação do público em paralelo; sem custos para o vencedor."
+  },
+  {
+   "id": "frame-awards",
+   "nome": "Frame Awards",
+   "organizador": "Revista FRAME",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos de interiores, em 31 categorias.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "195 € a 395 € por categoria (2026)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Dez jurados por mês e um grande júri anual",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 o prazo foi 31 de Maio."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [
+    "interiores"
+   ],
+   "fonte": "https://frameweb.com/about-frame-awards",
+   "fontes": [
+    "https://frameweb.com/storage/FA26_Submission%20Guide.pdf"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Revista de referência em interiores, mas inscrição paga por categoria e muitos premiados."
+  },
+  {
+   "id": "archello-awards",
+   "nome": "Archello Awards",
+   "organizador": "Archello",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "165 € a 275 € por projecto e categoria (2027)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Júri muito alargado (111 jurados anunciados em 2026)",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-09-30",
+    "estado": "aberto",
+    "notas": "Prazo antecipado a 30 de Abril, normal a 31 de Agosto e final a 30 de Setembro de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://archello.com/awards/archello-awards-2027/about",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Prémio de uma plataforma de divulgação, com inscrição paga por projecto e categoria."
+  },
+  {
+   "id": "blt-awards",
+   "nome": "BLT Built Design Awards",
+   "organizador": "Não identificado na página oficial",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Profissionais e estudantes, em cerca de vinte categorias só de arquitectura.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "280 CHF por inscrição (2027)",
+    "notas": "Estudantes 80 CHF; descontos até Maio e agravamento depois de 27 de Junho."
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-06-27",
+    "estado": "aberto",
+    "notas": "Prazo normal; há prazo tardio até 12 de Setembro de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://bltawards.com/architecture-award/",
+   "fontes": [],
+   "notas": "A página declara que o vencedor não paga custos adicionais.",
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Muitas categorias e organizador não identificado na página oficial."
+  },
+  {
+   "id": "loop-awards",
+   "nome": "LOOP Design Awards",
+   "organizador": "Não identificado nas páginas lidas",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos em 199 categorias de 12 disciplinas.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "100 € a 250 € por inscrição, consoante o prazo (2027)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-07-31",
+    "estado": "aberto",
+    "notas": "Prazos a 31 de Dezembro, 28 de Fevereiro, 31 de Maio e 31 de Julho."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://loopdesignawards.com/enter",
+   "fontes": [],
+   "notas": "O troféu é pago à parte (250 €).",
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Quase duzentas categorias e troféu pago pelo vencedor."
+  },
+  {
+   "id": "muse-awards",
+   "nome": "MUSE Design Awards",
+   "organizador": "International Awards Associate",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "paga",
+    "valor": null,
+    "notas": "Tabela de taxas não lida."
+   },
+   "valor_premio": null,
+   "juri": "Identificado, sobretudo profissionais de empresas e marcas",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-01-14",
+    "estado": "aberto",
+    "notas": "Com prolongamentos anunciados até Fevereiro, Março e Abril de 2027 (fonte secundária)."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://museaward.com/entry-fee",
+   "fontes": [
+    "https://www.designboom.com/competition/2027-muse-design-awards/"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Prémio de uma empresa de prémios, com prazos sucessivamente prolongados e júri pouco ligado à arquitectura."
+  },
+  {
+   "id": "wa-awards",
+   "nome": "WA Awards 10+5+X",
+   "organizador": "World Architecture Community",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "três a quatro ciclos por ano",
+   "modo": "candidatura",
+   "quem_pode": "Membros da comunidade World Architecture.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "130 US$ por projecto, 240 US$ por obra construída",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Membros honorários e vencedores anteriores, com votação da comunidade",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://worldarchitecture.org/awards",
+   "fontes": [],
+   "notas": "Cada ciclo tem dez vencedores do júri, cinco por votação e menções sem limite.",
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Vários ciclos por ano, menções sem limite e júri formado por vencedores anteriores."
+  },
+  {
+   "id": "a-design-award",
+   "nome": "A' Design Award",
+   "organizador": "Não identificado nas páginas lidas",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Mais de cem categorias, de produto a arquitectura.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": null,
+    "notas": "Registo e avaliação preliminar gratuitos; taxa de nomeação variável."
+   },
+   "valor_premio": null,
+   "juri": "Painel internacional de académicos, profissionais e imprensa",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Resultados a 1 de Maio de 2027; prazo final por confirmar."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://competition.adesignaward.com/datesandfees.html",
+   "fontes": [
+    "https://competition.adesignaward.com/winner-fees.php"
+   ],
+   "notas": "Na edição «Classic», os vencedores têm taxas contratualmente obrigatórias.",
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Taxas obrigatórias para o vencedor (edição Classic) e mais de cem categorias."
+  },
+  {
+   "id": "masterprize",
+   "nome": "Architecture MasterPrize",
+   "organizador": "Architecture MasterPrize (Farmani Group), Los Angeles",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Profissionais e estudantes de qualquer país, em cerca de cinquenta categorias.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "375 € por projecto, profissionais (2027)",
+    "notas": "Estudantes 67 €; descontos até 28 de Fevereiro (25 %) e 30 de Junho (15 %); categorias adicionais com 30 % de desconto."
+   },
+   "valor_premio": null,
+   "juri": "Arquitectos, profissionais e académicos, em página própria",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-09-30",
+    "estado": "aberto",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://architectureprize.com/prize/",
+   "fontes": [
+    "https://espacodearquitetura.com/noticias/ateliers-portugueses-distinguidos-no-architecture-masterprize-2026/"
+   ],
+   "notas": "Sem taxas para os vencedores; certificados e selos incluídos.",
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Inscrição paga e muitas categorias, mas sem custos para o vencedor."
+  },
+  {
+   "id": "baku",
+   "nome": "Prémio Internacional de Arquitectura de Baku",
+   "organizador": "Ministério da Cultura do Azerbaijão e União dos Arquitectos do Azerbaijão, em colaboração com a UIA",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2013,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos de todo o mundo.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Prémios em dinheiro (valor não indicado), taça e certificado",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 7.ª edição fechou a 1 de Setembro de 2025; a edição de 2027 deduz-se da periodicidade."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.uia-architectes.org/en/news/7th-baku-international-architecture-award-call-for-submissions/",
+   "fontes": [
+    "https://uaa.az/en/vii-baki-beyn%C9%99lxalq-memarliq-musabiq%C9%99si/"
+   ],
+   "notas": "A página da UIA não indica taxa de inscrição.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Organizado por entidades públicas e pela associação profissional do Azerbaijão, com o apoio da UIA e prémios em dinheiro."
+  },
+  {
+   "id": "big-see",
+   "nome": "BIG SEE Architecture Award",
+   "organizador": "Zavod Big (BIG SEE), Liubliana",
+   "ambito": "europeu",
+   "tipo": "obra",
+   "desde": 2018,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Autores, clientes, fornecedores ou construtores, com obras concluídas nos últimos três anos; centrado no Sudeste da Europa.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "200 € por projecto, tarifa antecipada (2027)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Júri internacional identificado",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Tarifa antecipada até 17 de Janeiro de 2027; prazo final por confirmar."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://bigsee.eu/call-for-entries-big-see-architecture-awards-2027-winners-circle/",
+   "fontes": [],
+   "notas": "O vencedor paga um pacote obrigatório de 590 € a 1.690 €.",
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "O vencedor tem de pagar um pacote depois de ganhar."
+  },
+  {
+   "id": "iconic-awards",
+   "nome": "ICONIC Awards: Innovative Architecture",
+   "organizador": "German Design Council (Rat für Formgebung)",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "300 € a 350 € + IVA por projecto (2026)",
+    "notas": "Há apoios para pequenas empresas."
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": "2027-02-22",
+    "prazo": "2027-05-14",
+    "estado": "aberto",
+    "notas": "Tarifa antecipada até 25 de Março; vencedores a 14 de Junho; cerimónia em Munique a 5 de Outubro de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://iconic-awards.com/en/submission",
+   "fontes": [
+    "https://submit.german-design-council.de/fileadmin/user_upload/05_Einreichungstool/Downloads/Iconic-Awards-2026_GTC.pdf"
+   ],
+   "notas": "O vencedor paga obrigatoriamente 2.450 € (Winner) ou 2.900 € (Best of Best) + IVA por distinção (2026); pode pedir-se isenção por razões económicas.",
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Organizado por uma entidade respeitada, mas o vencedor tem de pagar entre 2.450 € e 2.900 € + IVA."
+  },
+  {
+   "id": "if-design-award",
+   "nome": "iF Design Award, Arquitectura",
+   "organizador": "iF Design Foundation, Hanôver",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Várias disciplinas, com uma categoria de arquitectura.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "250 € a 450 € por inscrição, consoante a fase (2024)",
+    "notas": "Mais 300 € de taxa de júri para os finalistas (2024)."
+   },
+   "valor_premio": null,
+   "juri": "Júri profissional em duas fases",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2027 fechou as inscrições a 18 de Setembro de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://ifdesign.com/en/if-design-award-and-jury",
+   "fontes": [
+    "https://www.dezeen.com/competitions/if-design-award-2027/"
+   ],
+   "notas": "Taxa de vencedor de 2.500 € em arquitectura (2024).",
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Prestígio no design de produto, mas o vencedor paga uma taxa elevada."
+  },
+  {
+   "id": "iaa-chicago",
+   "nome": "International Architecture Awards",
+   "organizador": "The Chicago Athenaeum e European Centre for Architecture Art Design and Urban Studies",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos desenhados ou construídos recentemente e não premiados antes, em mais de trinta categorias.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "395 € por projecto (2027)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Profissionais, docentes e críticos, em avaliação anónima",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2027 fechou a 1 de Dezembro de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.chicagoathenaeum.org/application-international.html",
+   "fontes": [],
+   "notas": "Os vencedores preparam painéis ou maquetas para a exposição.",
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Inscrição paga e muitos premiados por ano, sem outras taxas referidas."
+  },
+  {
+   "id": "the-plan-award",
+   "nome": "THE PLAN Award",
+   "organizador": "Revista THE PLAN (Maggioli)",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Obras e projectos em vinte categorias (em 2026, obras concluídas depois de 1 de Janeiro de 2023).",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "199 € a 349 € com IVA, consoante a fase (2026)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 as inscrições decorreram de 15 de Janeiro a 15 de Junho."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.theplan.it/eng/theplan-award-announcement/2026",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Prémio de revista com inscrição paga e vinte categorias."
+  },
+  {
+   "id": "europe-40-under-40",
+   "nome": "Europe 40 Under 40",
+   "organizador": "European Centre for Architecture Art Design and Urban Studies e The Chicago Athenaeum",
+   "ambito": "europeu",
+   "tipo": "jovens",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos e designers com menos de 40 anos, com um a três projectos por inscrição.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "275 € (2026-2027)",
+    "notas": null
+   },
+   "valor_premio": "Certificado, publicação e exposição",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "O prazo da edição 2026-2027 foi 15 de Dezembro de 2026; cerimónia em Atenas em Dezembro de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "40 seleccionados"
+   },
+   "temas": [],
+   "fonte": "https://europe40under40.com/about-europe40under40-awards/",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Inscrição paga e quarenta distinguidos por edição."
+  },
+  {
+   "id": "ama-madrid",
+   "nome": "AMA Architecture Award (Madrid)",
+   "organizador": "CEIDA International Design Association e revista Design Converge",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "paga",
+    "valor": null,
+    "notas": "Há taxa de registo, mas o valor não está publicado."
+   },
+   "valor_premio": "Troféu e certificado",
+   "juri": "Identificado, presidido por Paloma Sobrini",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-09-30",
+    "estado": "aberto",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://ama-award.es/",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Taxa não publicada e vários níveis de distinção."
+  },
+  {
+   "id": "2a-continental",
+   "nome": "2A Continental Architectural Awards",
+   "organizador": "2A Magazine",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos de vários continentes, a Europa incluída, em oito categorias.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": null,
+    "notas": "A primeira fase é gratuita; a taxa aplica-se na segunda."
+   },
+   "valor_premio": "Medalhas, certificados e troféu para o primeiro lugar",
+   "juri": "Oito pessoas identificadas",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://2art.center/announcement/official-call-for-entries-of-2a-continental-architectural-awards-2acaa-2025-2026/",
+   "fontes": [
+    "https://www.award2a.com/"
+   ],
+   "notas": "A 11.ª edição (2025-2026) foi no Dubai.",
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Prémio de revista, com taxa na segunda fase."
+  },
+  {
+   "id": "ida-awards",
+   "nome": "International Design Awards (IDA)",
+   "organizador": "Farmani Group",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Profissionais e estudantes, em muitas categorias com níveis ouro, prata e bronze.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "cerca de 250 US$ (2026, fonte não oficial)",
+    "notas": null
+   },
+   "valor_premio": "Sem prémio em dinheiro",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2026 fechou a 15 de Outubro."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "temas": [],
+   "fonte": "https://www.idesignawards.com/",
+   "fontes": [
+    "https://www.awardwatch.net/competitions/international-design-awards-2026"
+   ],
+   "notas": "Troféus vendidos à parte.",
+   "verificado": "2026-12-28",
+   "estrelas": 1,
+   "porque": "Muitas categorias e níveis de medalha, com troféus vendidos à parte."
   }
  ]
 }
