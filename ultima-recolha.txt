@@ -1,6 +1,6 @@
-2026-12-28 14:34 UTC
+2026-12-28 23:53 UTC
 Encomenda: 18 fichas na listagem
-IMPIC: falhou o ficheiro de 2026 ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7f0fb4e7f140>, 'Connection to dados.gov.pt timed out. (connect timeout=60)'))"))
+IMPIC: falhou o ficheiro de 2026 ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7fae9d90b3b0>, 'Connection to dados.gov.pt timed out. (connect timeout=60)'))"))
 TED: 6 anúncios portugueses com serviços de arquitectura desde 20261207
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
@@ -26,7 +26,8 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-10-31 “Petição Pela Habitação” passa as 10 mil assinaturas e segue para o Parlamento | sem imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-27 “Tenho praticamente a idade da Revolução e nunca vi isto na minha vida.” A noite em que a acampada foi pelo direito à manifestação | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-23 De acampada a “aconchada”: o “movimento” entrou num novo capítulo | imagem
-  nova notícia (ECO): 2026-12-28 Seguros de saúde e habitação preparam aumentos em 2027 | imagem
+  nova notícia (ECO): 2026-12-28 Leiria investe 23 milhões em 118 casas para arrendamento | imagem
+  nova notícia (ECO): 2026-12-16 Novos códigos da construção e mediação avançam em janeiro | sem imagem
   nova notícia (ECO): 2026-12-14 Comprar casa ou bens num leilão judicial? Há novas regras | imagem
   nova notícia (ECO): 2026-12-12 Dia de luta pelos preços das casas regressa às ruas | imagem
   nova notícia (ECO): 2026-12-11 Obras licenciadas descem pelo quinto trimestre consecutivo | imagem
@@ -44,9 +45,10 @@ Arquitectura Viva: falhou a categoria 42 Expecting value: line 1 column 1 (char 
 Arquitectura Viva: falhou a categoria 46408 Expecting value: line 1 column 1 (char 0)
 Arquitectura Viva: falhou a categoria 37 Expecting value: line 1 column 1 (char 0)
 Arquitectura Viva: falhou a categoria 43 Expecting value: line 1 column 1 (char 0)
-  nova notícia (Dezeen): 2026-12-28 Folding timber shutters front Cotswolds coach house revamped by Stamp | imagem
-  nova notícia (Dezeen): 2026-12-28 The top 10 UK architecture projects of 2026 | imagem
+  nova notícia (Dezeen): 2026-12-28 Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage | imagem
+  nova notícia (Dezeen): 2026-12-21 Ten houses that "harness the potential of nature" in the Pacific Northwest | imagem
   nova notícia (Dezeen): 2026-12-20 IGArchitects stacks metal-clad boxes to create compact family home in Tokyo | imagem
+  nova notícia (Dezeen): 2026-12-20 The top 10 houses of 2026 | imagem
   nova notícia (Dezeen): 2026-12-19 Street bisects limestone-clad conference centre in Nîmes by 3XN | imagem
   nova notícia (Dezeen): 2026-12-18 JPG.Arq clads compact lake house with corrugated metal in São Paulo | imagem
   nova notícia (Dezeen): 2026-12-18 PUP Architects creates self-designed studio in wood-clad shipping container | imagem
@@ -63,18 +65,16 @@ Arquitectura Viva: falhou a categoria 43 Expecting value: line 1 column 1 (char 
   nova notícia (Dezeen): 2026-12-16 HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics | imagem
   nova notícia (Dezeen): 2026-12-15 Architecture and design groups ask New York state to support AI transparency | imagem
   nova notícia (Dezeen): 2026-12-15 Pelli Clarke & Partners gives contemporary take on old New York with terracotta-clad skyscraper | imagem
-  nova notícia (Dezeen): 2026-12-15 Dubai's oldest standing building reopens after "almost invisible" restoration | imagem
-  nova notícia (institucional): 2026-12-28 RJUE | Publicada alteração à Portaria dos elementos instrutórios dos procedimentos urbanísticos | imagem
 Concursos: 0 novos, 27 no total. Notícias: 47 novas, 143 no total.
 Dados gravados.
 Fotógrafos: lista de 2026-12-23, ainda com menos de uma semana.
 
-SILUC 2026-12-28 14:34 UTC
+SILUC 2026-12-28 23:54 UTC
   a ler alterações e regulamentação de 279 diplomas
   relações: 100 de 279
   relações: 200 de 279
   alterações e regulamentação lidas em 279 diplomas (0 falhas)
   1842 fichas recebidas de 1842
-  1842 diplomas em 7 temas gravados (279 novos ou alterados)
+  sem alterações
 Bolsa de emprego: 50 de 50 ofertas lidas em 10 páginas
 Bolsa de emprego: sem alterações

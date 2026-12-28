@@ -82,6 +82,28 @@
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_202612283_c155ccce38.jpg"
   },
   {
+   "d": "2026-12-28",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Leiria investe 23 milhões em 118 casas para arrendamento",
+   "m": "Leiria",
+   "u": "https://eco.sapo.pt/2026/12/28/leiria-investe-23-milhoes-em-118-casas-para-arrendamento-a-custos-controlados",
+   "sec": "CENTRO",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/11/cropped-goncalo-lopes07.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-28",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Pavillon models metal Quebec chalet on memory of destroyed 1970s cottage",
+   "m": "Canadá",
+   "u": "https://www.dezeen.com/2026/12/28/pavillon-models-metal-quebec-chalet-on-memory-of-destroyed-1970s-cottage",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/pavillon-le-suzuki-metal-quebec-chalet_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
    "d": "2026-12-27",
    "f": "eco",
    "tema": "Cidade",
@@ -406,17 +428,6 @@
   },
   {
    "d": "2026-12-21",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Populous unveils first new Saudi World Cup stadium",
-   "m": "Arábia Saudita",
-   "u": "https://www.dezeen.com/2026/12/21/aramco-stadium-populous-saudi-world-cup",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/aramco-stadium-populous-saudi-world-cup-sq_dezeen_2364_col_0-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-21",
    "f": "construir",
    "tema": "Urbanismo",
    "t": "Estúdio de Lázaro Rosa-Violán assina interiores do novo boutique de luxo em Alfama",
@@ -508,17 +519,6 @@
    "u": "https://construir.pt/2026/12/16/openbook-conquista-tres-premios-nos-archello-awards-2026",
    "sec": "NORTE",
    "auto": true
-  },
-  {
-   "d": "2026-12-16",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Fisco alerta que isenção de mais-valias para quem trabalha em casa pode beneficiar alojamento local",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/16/fisco-alerta-que-isencao-de-mais-valias-para-quem-trabalha-em-casa-pode-beneficiar-alojamento-local",
-   "sec": "NAC",
-   "auto": true,
-   "img": "https://eco.imgix.net/uploads/2026/11/cropped-doc2024080743361328826a5105.jpg?w=300&fit=crop"
   },
   {
    "d": "2026-12-16",
