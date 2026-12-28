@@ -569,6 +569,23 @@ $$('p').forEach(p => { if (p.textContent.includes('arquitectura em Portugal e pu
   $$('.atabs a[href*="noticias"]').forEach(a => { if (a.textContent.trim() === 'Notícias') a.textContent = 'Imprensa'; });
   /* «Roteiros» passou a «Guias de Arquitectura», com o subtítulo «Roteiros Intersecções» (18 Nov. 2026) */
   $$('.atabs a[href*="roteiros"], .atabs a[href*="Lx7XNvU4"]').forEach(a => { if (a.textContent.trim() === 'Roteiros') a.innerHTML = '<span class="lg">Guias de Arquitectura</span><span class="sh">Guias</span>'; });
+  /* nomes curtos na barra só quando os longos não cabem (28 Dez. 2026, «Fotógrafos de Arquitectura») */
+  const navT = $('.atabs');
+  if (navT && navT.querySelector('.lg')) {
+    const stT = document.createElement('style');
+    stT.textContent = '.atabs.curto .lg{display:none}.atabs.curto .sh{display:inline}'
+      + '.atabs.aperta{gap:3px}.atabs.aperta a{padding:10px 9px;gap:6px}.atabs.aperta2 a{padding:9px 7px;gap:5px;font-size:13.5px}';
+    document.head.appendChild(stT);
+    const cabe = () => navT.scrollWidth <= navT.clientWidth + 1;
+    const ajustaT = () => {
+      navT.classList.remove('curto', 'aperta', 'aperta2');
+      const lg = navT.querySelector('.lg');
+      if (!cabe() && lg && getComputedStyle(lg).display !== 'none') navT.classList.add('curto');
+      if (!cabe() && innerWidth >= 1100) navT.classList.add('aperta');      /* nos ecrãs estreitos a barra continua a deslizar */
+      if (!cabe() && innerWidth >= 1100) navT.classList.add('aperta2');
+    };
+    ajustaT(); addEventListener('resize', ajustaT); if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustaT);
+  }
   $$('.tile h2').forEach(h => { const t = h.firstChild, sm = h.querySelector('small'); if (t && t.nodeType === 3 && t.textContent.trim() === 'Roteiros') { t.textContent = 'Guias de Arquitectura'; if (sm) sm.textContent = 'Roteiros Intersecções'; } });
   $$('.tile[href*="noticias"] h2').forEach(h => { const t = h.firstChild; if (t && t.nodeType === 3 && t.textContent.trim() === 'Notícias') t.textContent = 'Imprensa'; });
   $$('a.more-l[href*="noticias"]').forEach(a => { if (a.textContent.trim() === 'Todas as notícias') a.textContent = 'Toda a imprensa'; });
