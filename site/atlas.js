@@ -597,10 +597,102 @@ if ($('#mini-c') || $('#mini-n')) {
    Rodapé com a ligação aos princípios e nota legal. Contagem, no GoatCounter, das ligações seguidas para fora do ATLAS,
    dos PDF abertos e do tempo aproximado em cada página, sem cookies e sem identificar quem visita. */
 (function(){
+  /* Rodapé com o grupo «Legal» e o painel de preferências de cookies e privacidade (28 Dez. 2026).
+     O ATLAS não usa cookies; o painel mostra o que algumas ferramentas guardam no navegador,
+     deixa apagá-lo e deixa recusar a contagem anónima das visitas (marca «skipgc» do GoatCounter). */
+  if (!document.getElementById('atlas-css-rodape')) {
+    const st = document.createElement('style'); st.id = 'atlas-css-rodape';
+    st.textContent = `
+.atlas-rodape{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,max-content));gap:22px 64px;align-items:start}
+.atlas-rodape .rp-col{display:grid;gap:9px;align-content:start}
+.atlas-rodape .rp-col b{font:800 12px/1.2 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-bottom:3px}
+.atlas-rodape .rp-col a{font:500 14px/1.35 var(--body);color:var(--ink-2)}
+.atlas-rodape button.rp-link{all:unset;cursor:pointer;font:500 14px/1.35 var(--body);color:var(--ink-2)}
+.atlas-rodape button.rp-link:hover,.atlas-rodape button.rp-link:focus-visible{text-decoration:underline;color:var(--ink)}
+#atlas-prefs-dlg{border:0;border-radius:22px;padding:0;max-width:min(560px,calc(100vw - 32px));width:100%;box-shadow:0 24px 70px rgba(0,0,0,.28);color:var(--ink);background:var(--paper,#fff)}
+#atlas-prefs-dlg::backdrop{background:rgba(20,20,20,.45)}
+.ap-box{padding:24px 26px 22px;display:grid;gap:14px;font:400 14.5px/1.55 var(--body)}
+.ap-box h2{margin:0;font:800 20px/1.25 var(--display,var(--body))}
+.ap-box h3{margin:6px 0 0;font:800 14px/1.3 var(--body)}
+.ap-box p{margin:0}
+.ap-row{display:flex;gap:14px;align-items:flex-start;justify-content:space-between;padding:12px 14px;border-radius:14px;background:rgba(0,0,0,.035)}
+.ap-row small{display:block;color:var(--ink-2);font-size:13px;line-height:1.45;margin-top:3px}
+.ap-sw{flex:none;position:relative;width:44px;height:26px}
+.ap-sw input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;z-index:1}
+.ap-sw span{position:absolute;inset:0;border-radius:99px;background:#c9c6bf;transition:background .15s;pointer-events:none}
+.ap-sw span::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+.ap-sw input:checked+span{background:var(--verde,#1f9d55)}
+.ap-sw input:checked+span::after{transform:translateX(18px)}
+.ap-sw input:focus-visible+span{outline:2px solid var(--ink);outline-offset:2px}
+.ap-sw.fixo span{background:var(--verde,#1f9d55);opacity:.55}.ap-sw.fixo span::after{transform:translateX(18px)}
+.ap-lista{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink-2)}
+.ap-lista li{margin:3px 0}
+.ap-lista code{font-size:12.5px}
+.ap-acc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-top:4px}
+.ap-acc button{font:700 14px/1 var(--body);padding:11px 18px;border-radius:99px;border:0;cursor:pointer}
+.ap-acc .ap-ok{background:var(--ink);color:#fff}
+.ap-acc .ap-del{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px #d9d6cf}
+.ap-msg{font-size:13px;color:var(--verde,#1f9d55)}
+.ap-msg:empty{display:none}
+.ap-box a{color:var(--ink)}
+.ap-inline .ap-box{padding:22px;border-radius:20px;background:var(--paper,#fff);box-shadow:var(--sh)}
+@media (max-width:640px){.atlas-rodape{grid-template-columns:1fr 1fr;gap:20px 24px}}
+`;
+    document.head.appendChild(st);
+  }
+  const AP_CHAVES = [
+    ['atlas-honorarios-v1', 'Calculadora de honorários: a proposta que está a preparar, para não se perder ao fechar a página.'],
+    ['atlas-honorarios', 'Versão anterior da calculadora de honorários: os mesmos dados.'],
+    ['atlas-obs-respondido', 'Observatório: a data em que respondeu ao questionário, para não lho pedir outra vez.'],
+    ['atlas-bo-token', 'Área de gestão do Observatório: a chave de acesso, só no computador de quem gere o sítio e só se escolher guardá-la.'],
+    ['skipgc', 'A sua escolha de não ser contado nas estatísticas, se a fizer.']
+  ];
+  const apLe = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const apHTML = dentro => {
+    const contar = apLe('skipgc') !== 't';
+    const usadas = AP_CHAVES.filter(([k]) => apLe(k) !== null);
+    return `<div class="ap-box">
+<h2 id="ap-tit">Preferências de cookies e privacidade</h2>
+<p>O ATLAS não usa cookies. Algumas ferramentas guardam dados no seu próprio navegador para funcionarem, e as visitas são contadas sem o identificar. Aqui pode ver o que está guardado, apagá-lo e recusar a contagem.</p>
+<div class="ap-row"><div><h3>Necessários para as ferramentas</h3><small>Ficam só neste navegador e não são enviados para lado nenhum. ${usadas.length ? 'Neste momento estão guardados:' : 'Neste momento não há nada guardado.'}</small>${usadas.length ? `<ul class="ap-lista">${usadas.map(([k, t]) => `<li>${t} <code>${k}</code></li>`).join('')}</ul>` : ''}</div><span class="ap-sw fixo" title="Sempre activos"><span></span></span></div>
+<div class="ap-row"><div><h3>Estatísticas anónimas de visitas</h3><small>Conta as páginas vistas, a origem da visita e o tempo aproximado em cada página, com o GoatCounter, sem cookies e sem guardar o seu endereço IP.</small></div><label class="ap-sw"><input type="checkbox" id="ap-gc${dentro ? '-i' : ''}" ${contar ? 'checked' : ''} aria-label="Contar as minhas visitas nas estatísticas anónimas"><span></span></label></div>
+<p class="ap-msg" aria-live="polite"></p>
+<div class="ap-acc"><button type="button" class="ap-del">Apagar os dados do ATLAS neste navegador</button>${dentro ? '' : '<button type="button" class="ap-ok">Fechar</button>'}</div>
+<p style="font-size:13px;color:var(--ink-2)">Mais pormenores na <a href="/privacidade/">política de privacidade e cookies</a>.</p>
+</div>`;
+  };
+  const apLiga = (raiz, fecha) => {
+    const msg = raiz.querySelector('.ap-msg'), gc = raiz.querySelector('input[type=checkbox]');
+    gc.addEventListener('change', () => {
+      try { if (gc.checked) localStorage.removeItem('skipgc'); else localStorage.setItem('skipgc', 't'); } catch (e) {}
+      msg.textContent = gc.checked ? 'As suas visitas voltam a ser contadas.' : 'As suas visitas deixam de ser contadas neste navegador.';
+    });
+    raiz.querySelector('.ap-del').addEventListener('click', () => {
+      try { Object.keys(localStorage).filter(k => k.indexOf('atlas-') === 0).forEach(k => localStorage.removeItem(k)); } catch (e) {}
+      const novo = document.createElement('div'); novo.innerHTML = apHTML(!fecha);
+      const box = raiz.querySelector('.ap-box'); box.replaceWith(novo.firstElementChild); apLiga(raiz, fecha);
+      raiz.querySelector('.ap-msg').textContent = 'Os dados do ATLAS guardados neste navegador foram apagados.';
+    });
+    const ok = raiz.querySelector('.ap-ok'); if (ok && fecha) ok.addEventListener('click', fecha);
+  };
+  const apAbre = () => {
+    let d = document.getElementById('atlas-prefs-dlg');
+    if (!d) { d = document.createElement('dialog'); d.id = 'atlas-prefs-dlg'; d.setAttribute('aria-labelledby', 'ap-tit'); document.body.appendChild(d);
+      d.addEventListener('click', e => { if (e.target === d) d.close(); }); }
+    d.innerHTML = apHTML(false); apLiga(d, () => d.close());
+    if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+  };
+  window.atlasPreferencias = apAbre;
+  const apIn = document.getElementById('atlas-prefs-inline');
+  if (apIn) { apIn.classList.add('ap-inline'); apIn.innerHTML = apHTML(true); apLiga(apIn, null); }
+  if (location.hash === '#preferencias-cookies') setTimeout(apAbre, 300);
+
   if (!document.querySelector('.atlas-rodape') && !/\/principios\/obrigado/.test(location.pathname)) {
     const f = document.createElement('footer'); f.className = 'atlas-rodape';
-    f.innerHTML = '<a href="/principios/">Princípios e nota legal</a><span aria-hidden="true">·</span><a href="/principios/#contacto">Contacto</a>';
+    f.innerHTML = '<div class="rp-col"><b>ATLAS</b><a href="/">Menu principal</a><a href="/principios/">Princípios e nota legal</a><a href="/principios/#contacto">Contacto</a></div>'
+      + '<div class="rp-col"><b>Legal</b><a href="/termos/">Termos de utilização</a><a href="/privacidade/">Política de privacidade e cookies</a><button type="button" class="rp-link" id="rp-prefs">Preferências de cookies</button></div>';
     const m = document.querySelector('main'); if (m && m.parentNode) m.parentNode.insertBefore(f, m.nextSibling); else document.body.appendChild(f);
+    f.querySelector('#rp-prefs').addEventListener('click', apAbre);
   }
   const gc = (path, title) => { try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({path: path.slice(0, 250), title: (title || path).slice(0, 200), event: true}); } catch (e) {} };
   document.addEventListener('click', ev => {
