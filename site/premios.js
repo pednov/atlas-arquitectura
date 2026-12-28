@@ -43,32 +43,55 @@ const ESTRELAS = n => { n = Math.max(1, Math.min(5, Math.round(n || 0))); return
 let DADOS = null;
 const F = {amb: '', tipo: '', tema: '', insc: '', din: '', est: '', min: 0, q: '', ord: 'prazo'};
 
+if (!document.getElementById('prm-css-barra')) {
+  const st = document.createElement('style'); st.id = 'prm-css-barra';
+  st.textContent = `
+.prm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 0}
+.prm-bar .qbox{flex:1 1 280px;max-width:420px;margin:0}
+.prm-sel{position:relative;display:inline-flex}
+.prm-sel select{appearance:none;-webkit-appearance:none;font:600 13.5px/1.2 var(--body);color:var(--ink);padding:9px 32px 9px 14px;border:1.5px solid var(--rule);border-radius:var(--pill);background:var(--paper);cursor:pointer;field-sizing:content;max-width:210px;text-overflow:ellipsis}
+.prm-sel::after{content:"";position:absolute;right:13px;top:50%;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg);pointer-events:none;color:var(--ink-2)}
+.prm-sel select:hover{border-color:${COR}}
+.prm-sel select:focus-visible{outline:2px solid ${COR};outline-offset:2px}
+.prm-sel.on select{background:${COR};border-color:${COR};color:#fff}
+.prm-sel.on::after{color:#fff}
+.prm-sel.ord select{background:transparent;border-color:transparent;padding-left:6px;color:var(--ink-2)}
+.prm-sel.ord{margin-left:auto}
+.prm-limpa{border:0;background:none;font:700 13px/1.2 var(--body);color:${COR};text-decoration:underline;cursor:pointer;padding:6px 4px}
+.prm-limpa[hidden]{display:none}
+@media (max-width:640px){.prm-bar{display:grid;grid-template-columns:1fr 1fr}.prm-bar .qbox{grid-column:1/-1;max-width:none}.prm-sel{display:block}.prm-sel select{width:100%;max-width:none;field-sizing:fixed}.prm-sel.ord{margin-left:0}.prm-limpa{text-align:left}}
+`;
+  document.head.appendChild(st);
+}
+
 box.innerHTML = `
-<div class="filters prm-f">
-  <div class="frow" id="prm-amb"><span class="lab">Âmbito</span></div>
-  <div class="frow" id="prm-tipo"><span class="lab">Distingue</span></div>
-  <div class="frow" id="prm-tema"><span class="lab">Tema</span></div>
-  <div class="frow" id="prm-insc"><span class="lab">Inscrição</span></div>
-  <div class="frow" id="prm-din"><span class="lab">Prémio</span></div>
-  <div class="frow" id="prm-est"><span class="lab">Prazo</span></div>
-  <div class="frow" id="prm-min"><span class="lab">Classificação</span></div>
-  <div class="frow"><span class="lab">Procurar</span><label class="qbox"><svg width="15" height="15" viewBox="0 0 14 14" aria-hidden="true"><circle cx="6" cy="6" r="4.6" fill="none" stroke="#1b1b1b" stroke-width="1.6"/><path d="M9.4 9.4L13 13" stroke="#1b1b1b" stroke-width="1.6" stroke-linecap="round"/></svg><input id="prm-q" type="search" placeholder="Prémio, organizador ou júri" aria-label="Procurar"></label>
-  <label class="prm-ordl">Ordenar por <select id="prm-ord"><option value="prazo">prazo mais próximo</option><option value="estrelas">classificação</option><option value="nome">nome</option><option value="valor">valor do prémio</option></select></label></div>
+<div class="prm-bar" role="search" aria-label="Filtrar prémios">
+  <label class="qbox"><svg width="15" height="15" viewBox="0 0 14 14" aria-hidden="true"><circle cx="6" cy="6" r="4.6" fill="none" stroke="#1b1b1b" stroke-width="1.6"/><path d="M9.4 9.4L13 13" stroke="#1b1b1b" stroke-width="1.6" stroke-linecap="round"/></svg><input id="prm-q" type="search" placeholder="Procurar prémio, júri ou vencedor" aria-label="Procurar"></label>
+  <span id="prm-filtros" style="display:contents"></span>
+  <button type="button" class="prm-limpa" id="prm-limpa" hidden>Limpar filtros</button>
+  <span class="prm-sel ord"><select id="prm-ord" aria-label="Ordenar"><option value="prazo">Ordenar por prazo</option><option value="estrelas">Ordenar por estrelas</option><option value="nome">Ordenar por nome</option><option value="valor">Ordenar por valor</option></select></span>
 </div>
 <p class="prm-n" id="prm-n">A carregar os prémios…</p>
 <div class="prm-list" id="prm-list"></div>
 <details class="prm-crit" id="prm-crit"><summary>Como se classificam os prémios</summary><div id="prm-crit-t"></div></details>`;
 
-function chips(id, opcoes, campo){
-  const el = $('#' + id);
-  el.insertAdjacentHTML('beforeend', opcoes.map(([v, t]) => `<button type="button" class="chip${String(F[campo]) === String(v) ? ' on' : ''}" data-v="${esc(v)}">${esc(t)}</button>`).join(''));
-  el.addEventListener('click', e => {
-    const b = e.target.closest('[data-v]'); if (!b) return;
-    F[campo] = campo === 'min' ? +b.dataset.v : b.dataset.v;
-    [...el.querySelectorAll('.chip')].forEach(x => x.classList.toggle('on', x === b));
-    desenha();
+const SELS = [];
+function sel(campo, rotulo, opcoes){
+  const w = document.createElement('span'); w.className = 'prm-sel';
+  w.innerHTML = `<select aria-label="${esc(rotulo)}"><option value="">${esc(rotulo)}</option>${opcoes.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join('')}</select>`;
+  const s = w.firstChild;
+  s.addEventListener('change', () => {
+    F[campo] = campo === 'min' ? +(s.value || 0) : s.value;
+    w.classList.toggle('on', !!s.value); desenha();
+    if (s.value) conta('premios/filtro/' + campo + '/' + s.value);
   });
+  $('#prm-filtros').appendChild(w); SELS.push([campo, w, s]);
 }
+function limpaVisivel(){ $('#prm-limpa').hidden = !SELS.some(([, , s]) => s.value) && !F.q; }
+$('#prm-limpa').addEventListener('click', () => {
+  SELS.forEach(([campo, w, s]) => { s.value = ''; w.classList.remove('on'); F[campo] = campo === 'min' ? 0 : ''; });
+  F.q = ''; $('#prm-q').value = ''; desenha();
+});
 
 function valorNum(p){
   const s = String(p.valor_premio || '').replace(/\s/g, '').replace(/\.(?=\d{3})/g, '');
@@ -128,6 +151,7 @@ function desenha(){
   const abertos = DADOS.premios.filter(p => ['aberto', 'perto', 'urgente', 'breve'].includes(estado(p).k)).length;
   $('#prm-n').textContent = `${ps.length} de ${DADOS.premios.length} prémios · ${abertos} com prazo a correr ou a abrir`;
   $('#prm-list').innerHTML = ps.map(cartao).join('') || '<p class="empty">Nenhum prémio corresponde aos filtros escolhidos.</p>';
+  limpaVisivel();
 }
 
 async function carrega(){
@@ -138,15 +162,15 @@ async function carrega(){
   }
   if (!DADOS) { $('#prm-n').textContent = 'Não foi possível carregar a lista de prémios.'; return; }
   const ambs = AMB_ORD.filter(a => DADOS.premios.some(p => AMB[p.ambito] === a));
-  chips('prm-amb', [['', 'Todos']].concat(ambs.map(a => [a, a])), 'amb');
+  sel('amb', 'Âmbito', ambs.map(a => [a, a]));
   const tipos = TIPO_ORD.filter(t => DADOS.premios.some(p => p.tipo === t));
-  if (tipos.length > 1) chips('prm-tipo', [['', 'Todos']].concat(tipos.map(t => [t, TIPO[t]])), 'tipo'); else $('#prm-tipo').remove();
+  if (tipos.length > 1) sel('tipo', 'Distingue', tipos.map(t => [t, TIPO[t]]));
   const temas = Object.keys(TEMA).filter(t => DADOS.premios.some(p => (p.temas || []).includes(t)));
-  if (temas.length) chips('prm-tema', [['', 'Todos']].concat(temas.map(t => [t, TEMA[t]])), 'tema'); else $('#prm-tema').remove();
-  chips('prm-din', [['', 'Todos'], ['sim', 'Com valor em dinheiro'], ['nao', 'Troféu, medalha ou honorífico']], 'din');
-  chips('prm-insc', [['', 'Todas'], ['gratuita', 'Gratuita'], ['paga', 'Paga'], ['nomeacao', 'Por nomeação']], 'insc');
-  chips('prm-est', [['', 'Todos'], ['abertos', 'A correr ou a abrir'], ['anunciar', 'Por anunciar'], ['ativos', 'Sem os extintos']], 'est');
-  chips('prm-min', [['0', 'Todas'], ['3', '3 ★ ou mais'], ['4', '4 ★ ou mais'], ['5', '5 ★']], 'min');
+  if (temas.length) sel('tema', 'Tema', temas.map(t => [t, TEMA[t]]));
+  sel('insc', 'Inscrição', [['gratuita', 'Inscrição gratuita'], ['paga', 'Inscrição paga'], ['nomeacao', 'Por nomeação']]);
+  sel('din', 'Prémio', [['sim', 'Com valor em dinheiro'], ['nao', 'Troféu, medalha ou honorífico']]);
+  sel('est', 'Prazo', [['abertos', 'Prazo a correr ou a abrir'], ['anunciar', 'Prazo por anunciar']]);
+  sel('min', 'Estrelas', [['3', '3 ★ ou mais'], ['4', '4 ★ ou mais'], ['5', '5 ★']]);
   const c = DADOS.criterios || {};
   $('#prm-crit-t').innerHTML = (c.texto ? `<p>${esc(c.texto)}</p>` : '') + (c.niveis ? `<ul>${Object.keys(c.niveis).sort((a, b) => b - a).map(k => `<li>${ESTRELAS(+k)} ${esc(c.niveis[k])}</li>`).join('')}</ul>` : '');
   const upd = document.getElementById('prm-upd'); if (upd && DADOS.actualizado) upd.textContent = fmt(dia(DADOS.actualizado));
