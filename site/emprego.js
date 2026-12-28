@@ -57,7 +57,7 @@ function cartao(o){
 <div class="m">${esc([o.ent, o.loc].filter(Boolean).join(' · '))}</div>
 ${o.resumo ? `<p class="er">${esc(o.resumo)}</p>` : ''}
 <div class="lnks"><a class="lnk dark" href="#oferta-${o.id}" data-abre="${o.id}">Ver o anúncio</a>${o.lat != null ? `<button class="lnk" type="button" data-ver="${o.id}">Ver no mapa</button>` : ''}</div>
-${o.pub ? `<div class="src">Publicada a ${dlonga(o.pub)}</div>` : ''}</article>`;
+<div class="src">${o.pub ? `Publicada a ${dlonga(o.pub)} · ` : ''}Fonte: <a href="${esc(o.u || 'https://www.ordemdosarquitectos.org/bolsa_emprego')}" target="_blank" rel="noopener">Bolsa de Emprego da Ordem dos Arquitectos</a></div></article>`;   /* fonte também na lista (pedido do Pedro, 28 Dez. 2026) */
 }
 
 /* ---------------------------------------------------------------- anúncio completo, numa janela com endereço próprio (#oferta-n.º) */

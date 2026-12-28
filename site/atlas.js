@@ -467,6 +467,7 @@ function foCard(f){
 <div class="fh">${ft}<div class="fn"><h3><button type="button" class="fnome" data-port="${esc(f.id)}" data-k="0">${esc(f.n)}</button></h3><span class="pill rg"><i></i>${esc(f.c || s.nome)}</span></div></div>
 ${lis ? `<ol class="fobras">${lis}</ol>` : '<p class="fsem">Sem obras publicadas.</p>'}
 <div class="lnks">${ft ? `<button type="button" class="lnk dark" data-port="${esc(f.id)}" data-k="0">Ver portfolio</button>` : ''}${f.w ? `<a class="lnk" href="${esc(f.w)}" target="_blank" rel="noopener">${esc(foHost(f.w))} ${EXT}</a>` : ''}</div>
+<div class="src">Fonte: <a href="${esc(f.u || FO_FONTE)}" target="_blank" rel="noopener">Divisare</a></div>
 </article>`;
 }
 let PORT = null;
@@ -486,7 +487,7 @@ function portfolio(id, k){
   dlg.setAttribute('aria-label', 'Portfolio de ' + f.n);
   dlg.innerHTML = `<div class="fpd-h"><div><span class="fdia-t">Portfolio</span><h2>${esc(f.n)}</h2><span class="pill rg"><i></i>${esc(f.c || s.nome)}</span></div><div class="fpd-a">${f.w ? `<a class="lnk" href="${esc(f.w)}" target="_blank" rel="noopener">${esc(foHost(f.w))} ${EXT}</a>` : ''}<button type="button" class="fpd-x" aria-label="Fechar">×</button></div></div>
 <figure class="fpd-f"><div class="fpd-img"><img alt="" referrerpolicy="no-referrer" decoding="async"><button type="button" class="fpd-n ant" aria-label="Fotografia anterior">‹</button><button type="button" class="fpd-n seg" aria-label="Fotografia seguinte">›</button></div>
-<figcaption><b class="fpd-t"></b><span class="fpd-s"></span><span class="fpd-c">© ${esc(f.n)}</span></figcaption></figure>
+<figcaption><b class="fpd-t"></b><span class="fpd-s"></span><span class="fpd-c">© ${esc(f.n)} · Fonte: <a class="fpd-src" href="${esc(f.u || FO_FONTE)}" target="_blank" rel="noopener">Divisare</a></span></figcaption></figure>
 <div class="fpd-th">${slides.map((o, i) => `<button type="button" data-i="${i}" aria-label="${esc(o.t)}"><img src="${esc(o.i)}" alt="" loading="lazy" referrerpolicy="no-referrer"></button>`).join('')}</div>`;
   $('.fpd-x', dlg).onclick = () => dlg.close();
   $('.fpd-n.ant', dlg).onclick = () => mostrarFoto(PORT.k - 1);
@@ -506,6 +507,7 @@ function mostrarFoto(i){
   img.onerror = () => { if (img.src !== o.i) img.src = o.i; else img.classList.remove('car'); };   /* se a imagem grande falhar, fica a pequena */
   img.src = imgW(o.i, 1600); img.alt = `${o.t}, fotografia de ${PORT.f.n}`;
   $('.fpd-t', dlg).textContent = o.t; $('.fpd-s', dlg).textContent = foSub(o);
+  const fsrc = $('.fpd-src', dlg); if (fsrc) fsrc.href = o.u || PORT.f.u || FO_FONTE;   /* fonte de cada obra (pedido do Pedro, 28 Dez. 2026) */
   $$('.fpd-th button', dlg).forEach((b, j) => b.setAttribute('aria-current', j === PORT.k ? 'true' : 'false'));
   const th = $$('.fpd-th button', dlg)[PORT.k]; if (th && th.scrollIntoView) th.scrollIntoView({block: 'nearest', inline: 'center'});
 }
@@ -545,7 +547,7 @@ function renderFotografos(d){
     dest.innerHTML = `<button type="button" class="fdest-img" data-port="${esc(dia.id)}" data-k="0" aria-label="Abrir o portfolio de ${esc(dia.n)}"><img src="${esc(imgW(dia.foto.src, 1400))}" alt="${esc((dia.foto.t || 'Obra') + ', fotografia de ' + dia.n)}" decoding="async" referrerpolicy="no-referrer" onerror="if(this.src!=='${esc(dia.foto.src)}')this.src='${esc(dia.foto.src)}';else this.parentNode.classList.add('sem')"></button>
 <div class="fdest-t"><span class="fdia-t">Fotógrafo do dia</span><h2><button type="button" class="fnome" data-port="${esc(dia.id)}" data-k="0">${esc(dia.n)}</button></h2><span class="pill rg"><i></i>${esc(dia.c || s2.nome)}</span>
 ${obras ? `<ol class="fobras">${obras}</ol>` : ''}
-<div class="lnks"><button type="button" class="lnk dark" data-port="${esc(dia.id)}" data-k="0">Ver portfolio</button>${dia.w ? `<a class="lnk" href="${esc(dia.w)}" target="_blank" rel="noopener">${esc(foHost(dia.w))} ${EXT}</a>` : ''}<a class="lnk" href="#f-${esc(dia.id)}">Ver na lista</a></div></div>`;
+<div class="lnks"><button type="button" class="lnk dark" data-port="${esc(dia.id)}" data-k="0">Ver portfolio</button>${dia.w ? `<a class="lnk" href="${esc(dia.w)}" target="_blank" rel="noopener">${esc(foHost(dia.w))} ${EXT}</a>` : ''}<a class="lnk" href="#f-${esc(dia.id)}">Ver na lista</a></div><div class="src">Fonte: <a href="${esc(dia.u || FO_FONTE)}" target="_blank" rel="noopener">Divisare</a></div></div>`;
   } else if (dest) dest.remove();
   const alvo = /^#f-[\w-]+$/.test(location.hash) && document.getElementById(location.hash.slice(1));
   if (alvo && !box.dataset.saltou) { box.dataset.saltou = '1'; setTimeout(() => alvo.scrollIntoView({behavior: 'smooth', block: 'center'}), 150); }
@@ -555,11 +557,11 @@ ${obras ? `<ol class="fobras">${obras}</ol>` : ''}
   const ld = $('main.fotp p.lead');
   if (ld && /Divisare/.test(ld.textContent)) ld.textContent = FO_LEAD;
   const sn = $('main.fotp .srcnote');
-  if (sn && /divisare\.com|Guardamos|mostrada a partir/.test(sn.innerHTML)) sn.textContent = FO_NOTA;
+  if (sn && /Guardamos|mostrada a partir/.test(sn.innerHTML)) sn.textContent = FO_NOTA;
 }
 const FO_LEAD = 'Fotógrafos de arquitectura que trabalham em Portugal. Cada ficha abre o portfolio do fotógrafo, com as obras que fotografou mais recentemente, e leva ao seu sítio.';
 const FO_NOTA = 'As fotografias são de cada fotógrafo, que detém os respectivos direitos, e foram publicadas originalmente no Divisare.';
-$$('.tiles .pill').forEach(p => { if (p.textContent.trim() === 'A partir do Divisare') p.textContent = 'Portfolios'; });
+const FO_FONTE = 'https://divisare.com/photographers/europe/southern-europe/portugal';   /* fonte dos Fotógrafos, visível em cada ficha (pedido do Pedro, 28 Dez. 2026) */
 $$('p').forEach(p => { if (p.textContent.includes('arquitectura em Portugal e publica no Divisare')) p.innerHTML = p.innerHTML.replace(/Os Fotógrafos reúnem quem fotografa arquitectura em Portugal e publica no Divisare, com ligação às obras de cada um\./, 'Os Fotógrafos reúnem quem fotografa arquitectura em Portugal, com o portfolio de cada um.'); });
 
 /* o separador «Notícias» passou a chamar-se «Imprensa» (pedido do Pedro, 18 Nov. 2026): corrige as páginas publicadas antes */
