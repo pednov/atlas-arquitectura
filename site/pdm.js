@@ -112,25 +112,25 @@ async function json(u, sinal){
 let ATIVOS = 0; const FILA = [];
 function vez(){ return new Promise(ok => { if (ATIVOS < 4) { ATIVOS++; ok(); } else FILA.push(ok); }); }
 function larga(){ const n = FILA.shift(); if (n) n(); else ATIVOS--; }
-async function noPonto(col, lon, lat, sinal){
-  const d = 0.00002;
-  const u = `${API}/collections/${col}/items?f=json&limit=50&bbox=${lon - d},${lat - d},${lon + d},${lat + d}`;
+async function api(u, sinal){
   for (let tent = 0; ; tent++) {
     await vez();
-    try {
-      const j = await json(u, sinal);
-      return (j.features || []).filter(f => dentro(lon, lat, f.geometry));
-    } catch(ex) {
-      if (tent >= 1 || (sinal && sinal.aborted)) throw ex;
-    } finally { larga(); }
-    await new Promise(ok => setTimeout(ok, 500));
+    try { return await json(u, sinal); }
+    catch(ex) { if (tent >= 1 || (sinal && sinal.aborted)) throw ex; }
+    finally { larga(); }
+    await new Promise(ok => setTimeout(ok, 500 + Math.random() * 400));
   }
+}
+async function noPonto(col, lon, lat, sinal){
+  const d = 0.00002;
+  const j = await api(`${API}/collections/${col}/items?f=json&limit=50&bbox=${lon - d},${lat - d},${lon + d},${lat + d}`, sinal);
+  return (j.features || []).filter(f => dentro(lon, lat, f.geometry));
 }
 const TPL = {};
 async function modeloTiles(col){
   if (col in TPL) return TPL[col];
   try {
-    const j = await json(`${API}/collections/${col}/tiles?f=json`);
+    const j = await api(`${API}/collections/${col}/tiles?f=json`);
     const ls = (j.links || []).concat(...(j.tilesets || []).map(t => t.links || []));
     const t = ls.find(l => /\{tileMatrix\}/.test(l.href || ''));
     TPL[col] = t ? t.href.replace('{tileMatrixSetId}', 'WebMercatorQuad').replace('{tileMatrix}', '{z}').replace('{tileRow}', '{y}').replace('{tileCol}', '{x}') : null;
@@ -178,7 +178,7 @@ async function carregaLista(){
     /* a API devolve no máximo 100 municípios por pedido: lê as páginas até ter os 278 */
     const vistos = new Set();
     for (let off = 0, total = Infinity; off < total && off < 1000; off += 100) {
-      const j = await json(`${API}/collections/municipios/items?f=json&limit=100&offset=${off}&skipGeometry=true`);
+      const j = await api(`${API}/collections/municipios/items?f=json&limit=100&offset=${off}&skipGeometry=true`);
       const fs = j.features || [];
       if (isFinite(j.numberMatched)) total = j.numberMatched;
       fs.map(f => f.properties).filter(p => p && p.dtmn && !vistos.has(String(p.dtmn))).forEach(p => { vistos.add(String(p.dtmn)); cont.push({d: String(p.dtmn), n: p.municipio, dist: p.distrito_ilha, r: p.nuts2, ra: false}); });
@@ -237,8 +237,8 @@ async function escolhe(m, voar){
   }
   try {
     const [cr, lim] = await Promise.all([
-      json(`${API}/collections/crus/items?f=json&limit=1&dtcc=${m.d}&sortby=-data_pub_origem&skipGeometry=true`),
-      voar ? json(`${API}/collections/municipios/items?f=json&limit=1&dtmn=${m.d}`) : Promise.resolve(null)
+      api(`${API}/collections/crus/items?f=json&limit=1&dtcc=${m.d}&sortby=-data_pub_origem&skipGeometry=true`),
+      voar ? api(`${API}/collections/municipios/items?f=json&limit=1&dtmn=${m.d}`) : Promise.resolve(null)
     ]);
     if (tok !== FICHA_TOK) return;
     const p = cr.features && cr.features[0] && cr.features[0].properties;
