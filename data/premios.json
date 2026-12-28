@@ -1,0 +1,1219 @@
+{
+ "actualizado": "2026-12-28",
+ "criterios": {
+  "texto": "A classificação é do ATLAS e pesa a história do prémio, o prestígio e a independência do júri, o alcance e a selectividade. Uma inscrição paga não baixa a classificação por si só, mas um prémio que vive sobretudo das taxas de inscrição e premeia muitos concorrentes perde pontos. Cada ficha diz porque tem as estrelas que tem.",
+  "niveis": {
+   "5": "Referência mundial, ou a maior referência nacional, com mais de 30 anos e júri de prestígio reconhecido.",
+   "4": "Prémio consolidado de alcance europeu, ibérico ou nacional, com júri independente e mais de 15 anos.",
+   "3": "Prémio respeitado, com júri independente, mais recente ou de âmbito regional ou municipal.",
+   "2": "Inscrição paga e fins sobretudo promocionais, mas com júri identificado e algum reconhecimento.",
+   "1": "Inscrição paga, pouca selectividade e reconhecimento reduzido no meio."
+  }
+ },
+ "premios": [
+  {
+   "id": "valmor",
+   "nome": "Prémio Valmor e Municipal de Arquitectura",
+   "organizador": "Câmara Municipal de Lisboa",
+   "ambito": "municipal",
+   "tipo": "obra",
+   "desde": 1902,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": "Obras novas, conjuntos, espaços verdes colectivos e reabilitações integrais em Lisboa. Não há candidatura: os serviços municipais enviam ao júri as obras concluídas em cada ano.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Prémio Municipal de 25.000 € (actualizável pela Câmara) e rendimento do legado Valmor, divididos entre o promotor e o arquitecto",
+   "juri": "Presidente da Câmara, vereador da Cultura, uma personalidade nomeada pelo Presidente e representantes da Academia Nacional de Belas-Artes, da Ordem dos Arquitectos e da Faculdade de Arquitectura",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Sem candidaturas."
+   },
+   "ultima_edicao": {
+    "ano": 2024,
+    "vencedor": "Os prémios de 2021 a 2024 foram anunciados em conjunto em Junho de 2025, entre eles a Estação Sul e Sueste, o Iscte e o Liceu Camões"
+   },
+   "fonte": "https://www.lisboa.pt/fileadmin/info_administrativa/normativas/regulamentos/urbanismo/Regulamento_do_Pr%C3%A9mio_Valmor_e_Municipal_de_Arquitectura.pdf",
+   "fontes": [
+    "https://www.rtp.pt/noticias/cultura/premios-valmor-para-estacao-sul-sueste-funicular-iscte-liceu-camoes-e-predio-de-habitacao_n1659651"
+   ],
+   "notas": "Instituído em 1898 e atribuído desde 1902. Confirmar se o regulamento consultado é o que está em vigor.",
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "O mais antigo prémio de arquitectura em Portugal, atribuído desde 1902. É municipal e não admite candidatura, e as edições de 2021 a 2024 saíram todas de uma vez, com atraso."
+  },
+  {
+   "id": "secil",
+   "nome": "Prémio Secil de Arquitectura",
+   "organizador": "Secil, com a Ordem dos Arquitectos",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": 1992,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Na XIII edição, obras concluídas entre 2017 e 2021 em qualquer país europeu, com o betão armado como principal elemento estrutural.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Não foi encontrado anúncio da XIV edição. A XIII fechou candidaturas em Junho de 2022."
+   },
+   "ultima_edicao": {
+    "ano": 2024,
+    "vencedor": "XIII edição: Portas do Mar, em Lisboa (João Luís Carrilho da Graça e Victor Beiramar Diniz)"
+   },
+   "fonte": "https://ordemdosarquitectos.org/premios/premio-2",
+   "fontes": [
+    "https://www.secil-group.com/pt/a-secil/premios-secil/premios-nacionais/premio-secil-de-arquitetura-xiii---grupo-secil"
+   ],
+   "notas": "1992 é o ano de criação dos Prémios Secil, que alternam a Arquitectura e a Engenharia. Valor e júri da próxima edição por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "A principal distinção nacional de obra construída, desde 1992, com a Ordem dos Arquitectos. O calendário é irregular e a próxima edição ainda não foi anunciada."
+  },
+  {
+   "id": "aica",
+   "nome": "Prémio AICA/MC/Millennium bcp, Arquitectura",
+   "organizador": "AICA Portugal, com o Ministério da Cultura e a Fundação Millennium bcp",
+   "ambito": "nacional",
+   "tipo": "carreira",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": "Distingue um arquitecto pelo trabalho apresentado no ano. Não se conhece processo de candidatura.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Edição de 2024: Ana Tostões (presidente), Emília Tavares, João Mourão, Marta Sequeira e Susana Ventura",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2024,
+    "vencedor": "Pedro Domingos"
+   },
+   "fonte": "https://aica.pt/news/article-8",
+   "fontes": [
+    "https://www.dgartes.gov.pt/pt/noticia/9320"
+   ],
+   "notas": "O vencedor de 2025 não foi encontrado. Alterna ou partilha a atribuição com as artes visuais.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Prémio de carreira atribuído pela crítica de arte e arquitectura, com apoio do Ministério da Cultura. Não há candidatura."
+  },
+  {
+   "id": "fernando-tavora",
+   "nome": "Prémio Fernando Távora",
+   "organizador": "Ordem dos Arquitectos, Secção Regional do Norte",
+   "ambito": "nacional",
+   "tipo": "investigacao",
+   "desde": 2005,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos inscritos na Ordem, com uma proposta de viagem de investigação (não premeia obra construída). Uma proposta por candidato, com co-autoria admitida.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Bolsa de viagem de 6.000 € líquidos",
+   "juri": "22.ª edição: Rui Paula, António Cerejeira Fontes, Andrea Soutinho, Pedro Ramalho e Pedro Maria Távora de Magalhães Basto",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "As duas últimas edições fecharam a 11 de Agosto de 2025 e a 10 de Agosto de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Inês Carneiro, com a proposta «Arquiteturas do Cosmos»"
+   },
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/PT_22_Regulamento_Digital_b87242d331.pdf",
+   "fontes": [
+    "https://casadaarquitectura.pt/en/noticias/22-edicao-do-premio-fernando-tavora-recebe-candidaturas-ate-10-de-agosto-2026-08-10/"
+   ],
+   "notas": "O regulamento consultado não refere taxa de inscrição.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Bolsa de viagem consolidada, com 22 edições desde 2005, júri independente e valor relevante."
+  },
+  {
+   "id": "joao-de-almada",
+   "nome": "Prémio João de Almada",
+   "organizador": "Câmara Municipal do Porto",
+   "ambito": "municipal",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": null,
+   "modo": "candidatura",
+   "quem_pode": "Obras de recuperação do património arquitectónico na cidade do Porto.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": "Em 2025 as candidaturas foram entregues presencialmente."
+   },
+   "valor_premio": "10.000 € por prémio, 7.000 € para o arquitecto e 3.000 € para o proprietário (valores de 2025)",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 21.ª edição recebeu candidaturas de 1 a 31 de Julho de 2025. Periodicidade por confirmar."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "fonte": "https://www.porto.pt/pt/noticia/premio-joao-de-almada-tem-candidaturas-abertas",
+   "fontes": [
+    "https://24noticias.sapo.pt/atualidade/artigos/premio-joao-de-almada-regressa-para-reconhecer-recuperacao-do-patrimonio-arquitetonico-no-porto"
+   ],
+   "notas": "Júri e vencedores de 2025 por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Prémio municipal de longa tradição, com 21 edições, dedicado à reabilitação do património e com valor relevante."
+  },
+  {
+   "id": "pnam",
+   "nome": "Prémio Nacional de Arquitectura em Madeira (PNAM)",
+   "organizador": "AIMMP, com a Ordem dos Arquitectos",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Obras de arquitectura em madeira. Regras de elegibilidade da próxima edição por confirmar.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "PNAM 2025 presidido por Paulo Providência",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": null
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "House Over the Hills, em Paredes, de Diogo Aguiar (anunciado em Março de 2026)"
+   },
+   "fonte": "https://pnam.pt/noticias/house-over-the-hills-do-arquiteto-diogo-aguiar-vence-premio-nacional-de-arquitetura-em-madeira-pnam25-grupo-vicaima/",
+   "fontes": [],
+   "notas": "A edição de 2025 foi a 8.ª. Valor, taxa e prazos por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio temático com a Ordem dos Arquitectos e oito edições, centrado num material."
+  },
+  {
+   "id": "pnru",
+   "nome": "Prémio Nacional de Reabilitação Urbana",
+   "organizador": "Vida Imobiliária",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": 2013,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Intervenções de reabilitação urbana em Portugal. Em 2026, obras concluídas entre 1 de Janeiro de 2024 e 31 de Dezembro de 2025, não candidatadas antes.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Edição de 2026: Manuel Reis Campos, Carlos Prata, Inês Lobo, João Carvalho das Neves e Manuel Duarte Pinheiro",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 as inscrições decorreram de Novembro de 2025 a 19 de Março de 2026, já com prorrogação."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "11 obras distinguidas por categoria, entre elas a Fortaleza de Juromenha e o Convento do Beato"
+   },
+   "fonte": "https://www.aiccopn.pt/eventos/premio-nacional-de-reabilitacao-urbana-2026-inscricoes-abertas/",
+   "fontes": [
+    "https://www.construcaomagazine.pt/noticias/premio-reabilitacao-urbana-2026-distinguiu-11-projetos/"
+   ],
+   "notas": "As fontes consultadas não referem taxa nem valor pecuniário.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Organizado por uma revista do sector imobiliário, com júri de arquitectos e de outras áreas; distingue várias obras por ano."
+  },
+  {
+   "id": "forma",
+   "nome": "Prémios Nacionais de Arquitectura FORMA",
+   "organizador": "IF, Produtora Cultural de Arquitectura",
+   "ambito": "nacional",
+   "tipo": "obra",
+   "desde": 2022,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Obra nova concluída em Portugal no ano anterior, de membros da Ordem dos Arquitectos ou equivalente, em seis categorias, uma delas para menores de 40 anos. Candidata o autor ou o dono de obra.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "500 € por categoria",
+   "juri": "4.ª edição: João Luís Carrilho da Graça (presidente), João Rapagão, Ana Isabel Nascimento Santos, Paula Santos, Paulo Palma e Nuno Brandão Costa",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 as candidaturas decorreram de 15 de Abril a 31 de Maio."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Seis obras, entre elas a Casa Colmeal, o Parque Desportivo de Ramalde e o Mosteiro de Leça do Balio"
+   },
+   "fonte": "https://www.if-forma.pt/4-edicao",
+   "fontes": [
+    "https://www.if-forma.pt/premios"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Recente (2022), gratuito e com júri de arquitectos reconhecidos; o valor é simbólico."
+  },
+  {
+   "id": "ruy-dathouguia",
+   "nome": "Prémio Regional de Arquitectura Ruy d'Athouguia",
+   "organizador": "Ordem dos Arquitectos, Secção Regional de Lisboa e Vale do Tejo",
+   "ambito": "regional",
+   "tipo": "obra",
+   "desde": 2026,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Obra nova, reabilitação e conservação do património na região de Lisboa e Vale do Tejo, com coordenador membro efectivo da Ordem. Obras concluídas nos dois anos civis anteriores (cinco na 1.ª edição).",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "5.000 € ao autor vencedor de cada categoria, com diploma, placa e troféu",
+   "juri": "Três membros efectivos: um da Secção Regional, um arquitecto convidado e um indicado por uma entidade pública",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 a edição abriu a 9 de Fevereiro e fechou a 26 de Março. A data de 2028 deduz-se da periodicidade."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Igreja de S. José da Boavista (Favila e Matos Gameiro), Jardim da Galeria no Montijo (Bak Gordon e Rui Mendes) e Convento de Jesus em Setúbal (Carrilho da Graça)"
+   },
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regulamento_Premio_Ruy_d_Athouguia_2026_7f5b6c93c9.pdf",
+   "fontes": [
+    "https://www.ccdr-lvt.pt/2026/06/ccdr-lvt-assinala-entrega-da-primeira-edicao-do-premio-ruy-dathouguia/"
+   ],
+   "notas": "O regulamento consultado não refere taxa de inscrição.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio regional da Ordem dos Arquitectos, com júri independente e valor relevante, mas só com uma edição (2026)."
+  },
+  {
+   "id": "algarve",
+   "nome": "Prémio de Arquitectura do Algarve",
+   "organizador": "Ordem dos Arquitectos, Secção Regional do Algarve",
+   "ambito": "regional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Membros da Ordem dos Arquitectos ou da APAP, com obras no Algarve concluídas entre 2021 e 2025 (5.ª edição).",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "2.000 € brutos por categoria e para a melhor obra de reabilitação",
+   "juri": "Um representante da Secção Regional, um arquitecto de entidade pública, dois convidados e um arquitecto paisagista indicado pela APAP",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 5.ª edição fechou a 15 de Janeiro de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regulamento_Premio_Arquitetura_Algarve_5_Edicao_744079f70e.pdf",
+   "fontes": [],
+   "notas": "O regulamento não refere taxa. Vencedores por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio regional da Ordem com júri independente e cinco edições."
+  },
+  {
+   "id": "alentejo",
+   "nome": "Prémio Arquitectura no Alentejo",
+   "organizador": "Ordem dos Arquitectos, Secção Regional do Alentejo",
+   "ambito": "regional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Membros efectivos da Ordem, com obras no Alentejo (nova e reabilitação) concluídas nos três anos civis anteriores.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "5.000 € por categoria",
+   "juri": "Um representante da Secção Regional, um arquitecto convidado e um indicado pela CCDR Alentejo",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2025 fechou a 15 de Setembro."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regulamento_Premio_Arquitetura_no_Alentejo_2025_7b095c5d8c.pdf",
+   "fontes": [],
+   "notas": "O regulamento não refere taxa. Vencedores por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio regional da Ordem com júri independente e valor relevante."
+  },
+  {
+   "id": "madeira",
+   "nome": "Prémio de Arquitectura da Madeira e Porto Santo",
+   "organizador": "Ordem dos Arquitectos, Secção da Madeira, e Secretaria Regional de Turismo e Cultura",
+   "ambito": "regional",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Obras na Madeira e no Porto Santo, alternando a obra nova (anos ímpares) e a reabilitação (anos pares). Em 2025, obras concluídas entre 2021 e 2024.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "2.500 € e peça comemorativa (2025)",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2025 o prazo inicial era 13 de Junho e foi prorrogado. Há regulamento da 6.ª edição ainda por ler."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/Premio_de_Arquitectura_da_Madeira_e_Porto_Santo_2025_fda0f4018e.pdf",
+   "fontes": [
+    "https://ordemdosarquitectos.org/backend/uploads/Regulamento_PAMPS_6_EDICAO_f5c6089bba.pdf"
+   ],
+   "notas": "Júri e vencedores por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio regional com a Ordem dos Arquitectos e o governo regional, com seis edições."
+  },
+  {
+   "id": "prumo-odemira",
+   "nome": "Prémio de Reabilitação Urbana do Município de Odemira (PRUMO)",
+   "organizador": "Câmara Municipal de Odemira, com a Ordem dos Arquitectos do Alentejo",
+   "ambito": "municipal",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "edições em 2024 e 2026",
+   "modo": "candidatura",
+   "quem_pode": "Obras de reabilitação no concelho de Odemira, com o consentimento do autor do projecto e do proprietário.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "5.000 € ao 1.º classificado e 1.500 € a cada menção honrosa (até duas)",
+   "juri": "2026: Presidente da Câmara, Inês Sousa Marcelino (Ordem dos Arquitectos) e José Carvalho Araújo (Câmara Municipal)",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 decorreu de 1 de Abril a 30 de Junho."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://ordemdosarquitectos.org/backend/uploads/Regras_PRUMO_2026_f86e807dde.pdf",
+   "fontes": [
+    "https://encomenda.oasrs.org/premios"
+   ],
+   "notas": "As regras não referem taxa. Vencedores por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio municipal recente, com a Ordem dos Arquitectos no júri e valor relevante para a escala."
+  },
+  {
+   "id": "archiprix-pt",
+   "nome": "Archiprix Portugal",
+   "organizador": "Fundação Serra Henriques, com a Fundação Archiprix",
+   "ambito": "nacional",
+   "tipo": "estudantes",
+   "desde": 2012,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": "Trabalhos finais de curso em arquitectura, urbanismo e arquitectura paisagista, enviados pelas escolas portuguesas (até doze por instituição).",
+   "inscricao": {
+    "tipo": "sem inscrição (as escolas propõem)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "3.000 € ao vencedor e 500 € a cada uma das duas menções especiais",
+   "juri": "Sete membros, entre eles o vencedor anterior, um indicado pela Ordem dos Arquitectos e três indicados pelo Conselho Consultivo",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2025 decorreu de 26 de Janeiro a 23 de Março."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "fonte": "https://archiprix.fa.ulisboa.pt/normas/REGULAMENTO-2025.pdf",
+   "fontes": [],
+   "notas": "A edição de 2026 e os vencedores não foram verificados.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio para trabalhos finais de curso, ligado à rede internacional Archiprix, com selecção feita pelas escolas."
+  },
+  {
+   "id": "fad",
+   "nome": "Premios FAD de Arquitectura e Interiorismo",
+   "organizador": "ARQUIN-FAD, Barcelona",
+   "ambito": "ibérico",
+   "tipo": "obra",
+   "desde": 1958,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Obras concluídas no ano anterior na Península Ibérica e ilhas, nas categorias de Arquitectura, Interiorismo, Cidade e Paisagem e Intervenções Efémeras. Há ainda os Prémios FAD Internacionais, para ateliês com sede na Península e obra fora dela, e o de Pensamento e Crítica.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "225 € (não sócios, 2026)",
+    "notas": "Obras adicionais a 125 €. Os sócios da ARQUIN-FAD têm a primeira inscrição gratuita e pagam 50 € pelas seguintes."
+   },
+   "valor_premio": null,
+   "juri": "Muda em cada edição; em 2024 foi presidido por Beth Galí, com Cristina Guedes entre os vogais",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Nas últimas edições a convocatória abriu em Dezembro e fechou no início de Fevereiro (6 de Fevereiro em 2026). Confirmar em arquinfad.org."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Arquitectura, ex aequo: Recircular L'Eixample (Barcelona) e Infinito Delicias (Madrid)"
+   },
+   "fonte": "https://arquinfad.org/premisfad/",
+   "fontes": [
+    "https://arqa.com/agenda/concursos/premios-fad-de-arquitectura-e-interiorismo-2026.html"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "Os prémios de arquitectura mais antigos da Europa (1958) e a principal referência ibérica, com júri renovado em cada edição. A inscrição é paga."
+  },
+  {
+   "id": "enor",
+   "nome": "Prémio de Arquitectura Ascensores Enor",
+   "organizador": "Ascensores Enor",
+   "ambito": "ibérico",
+   "tipo": "obra",
+   "desde": 2004,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos de qualquer nacionalidade, com obras construídas em Portugal ou Espanha. Em 2025, obras concluídas entre 2022 e 2024.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Grande Prémio de 8.000 € e Prémio Enor Arquitectura Jovem, até 40 anos, de 4.000 €",
+   "juri": "2025: Inês Lobo (presidente), Eduardo Souto de Moura, Emilio Tuñón, Xavier Ros Majó, Nuno Brandão Costa, Marina Otero Verzier e Carlos Quintáns",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2025 o prazo foi 13 de Maio. A edição de 2027 deduz-se da periodicidade."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": null
+   },
+   "fonte": "https://premio.enor.es/wp-content/uploads/2025/03/XPremioEnor_2025_Bases_PT-1.pdf",
+   "fontes": [],
+   "notas": "Vencedores de 2025 por confirmar.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Prémio ibérico gratuito desde 2004, com júri de arquitectos de primeiro plano, muitos deles vencedores anteriores."
+  },
+  {
+   "id": "biau",
+   "nome": "Bienal Ibero-Americana de Arquitectura e Urbanismo (BIAU)",
+   "organizador": "Ministério da Habitação de Espanha, com o CSCAE e a Fundación Arquia",
+   "ambito": "ibérico",
+   "tipo": "obra",
+   "desde": null,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Obras e publicações do espaço ibero-americano. Critérios detalhados por confirmar.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Na XIV edição o prazo para obras foi 2 de Julho de 2026. A edição de 2028 deduz-se da periodicidade."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "XIV edição, em Brasília; Gonçalo Byrne recebeu o prémio de trajectória"
+   },
+   "fonte": "https://www.metalocus.es/es/noticias/cuidar-las-personas-cuidar-al-territorio-anunciados-los-proyectos-ganadores-de-la-xiv-biau",
+   "fontes": [
+    "https://casadaarquitectura.pt/en/noticias/esta-aberta-a-chamada-para-projetos-da-xiv-edicao-da-bienal-ibero-americana-de-arquitetura-e-urbanismo-biau-2026-06-01/"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Bienal institucional do espaço ibero-americano, com 14 edições e participação portuguesa regular."
+  },
+  {
+   "id": "eumies",
+   "nome": "Prémio de Arquitectura Contemporânea da União Europeia, Mies van der Rohe",
+   "organizador": "Comissão Europeia e Fundació Mies van der Rohe",
+   "ambito": "europeu",
+   "tipo": "obra",
+   "desde": 1988,
+   "periodicidade": "bienal",
+   "modo": "nomeação",
+   "quem_pode": "Obras construídas na Europa, propostas por associações nacionais de arquitectos, peritos independentes e o comité consultivo. Na edição de 2026, obras concluídas entre Maio de 2023 e Abril de 2025.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "60.000 € (Arquitectura) e 30.000 € (Arquitectura Emergente)",
+   "juri": "2026: Smiljan Radić (presidente), Carl Bäckstrand, Chris Briffa, Zaiga Gaile, Tina Gregorič, Nikolaus Hirsch e Rosa Rull",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Na edição de 2026 as obras nomeadas foram anunciadas em Novembro de 2025."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Palais des Expositions de Charleroi (AgwA e architecten jan de vylder inge vinck); Emergente: espaços temporários do Teatro Nacional da Eslovénia (Vidic Grohar Arhitekti)"
+   },
+   "fonte": "https://culture.ec.europa.eu/node/4014",
+   "fontes": [
+    "https://www.archiweb.cz/en/n/foreign/letosni-vitezne-realizace-eumies-awards-ukazuji-silu-prace-s-existujicimi-strukturami"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "A principal distinção europeia de obra construída, desde 1988, com júri internacional que visita as obras finalistas."
+  },
+  {
+   "id": "riba-europa",
+   "nome": "Prémios RIBA Europa e Prémio Internacional RIBA",
+   "organizador": "Royal Institute of British Architects (RIBA)",
+   "ambito": "europeu",
+   "tipo": "obra",
+   "desde": 2016,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Obras construídas na Europa, no novo programa regional de 2027. Os vencedores regionais passam aos International Awards for Excellence e daí ao Prémio Internacional RIBA.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "a partir de 99 £",
+    "notas": "Taxas por escalões; 20 % de desconto para inscrições até 10 de Dezembro de 2026."
+   },
+   "valor_premio": null,
+   "juri": "Painel de arquitectos; o Grande Júri do Prémio Internacional de 2026 juntou Bijoy Jain, José Toral e Sofie De Caigny",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": "2026-11-10",
+    "prazo": "2027-01-14",
+    "estado": "aberto",
+    "notas": "Vencedores europeus anunciados em Maio de 2027."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Prémio Internacional: Green Field Factory, no Bangladesh, de Nakshabid Architects"
+   },
+   "fonte": "https://www.riba.org/explore/awards/international-awards/international-regional-awards/europe-awards/",
+   "fontes": [
+    "https://www.riba.org/awards-and-competitions-landing-page/awards/riba-awards-categories-and-definitions",
+    "https://www.dezeen.com/?p=2374431"
+   ],
+   "notas": "Confirmar no regulamento se é exigida filiação no RIBA e quais as datas de conclusão admitidas.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Programa do RIBA com júri de grande prestígio e visitas às obras. O Prémio Internacional existe desde 2016 e a inscrição é paga."
+  },
+  {
+   "id": "espaco-publico",
+   "nome": "Prémio Europeu do Espaço Público Urbano",
+   "organizador": "Centre de Cultura Contemporània de Barcelona (CCCB)",
+   "ambito": "europeu",
+   "tipo": "obra",
+   "desde": 2000,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Intervenções de criação ou transformação de espaço público em cidades europeias, apresentadas pelos autores ou promotores. Na edição de 2026, obras concluídas entre 2021 e 2025.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Honorífico",
+   "juri": "2026: Eva Prats (presidente), Angelika Fitz, Monika Konrad, Inês Lobo, Bas Smets e Philip Ursprung",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Na edição de 2026 as candidaturas decorreram de 10 de Dezembro de 2025 a 26 de Fevereiro de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://www.archdaily.com/1037119/european-prize-for-urban-public-space-2026",
+   "fontes": [
+    "https://www.metalocus.es/en/news/5-finalists-2026-european-prize-urban-public-space"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Referência europeia para o espaço público desde 2000, gratuita e com júri independente; não tem valor pecuniário."
+  },
+  {
+   "id": "europa-nostra",
+   "nome": "Prémios Europeus do Património / Prémios Europa Nostra",
+   "organizador": "Europa Nostra, com a Comissão Europeia",
+   "ambito": "europeu",
+   "tipo": "obra",
+   "desde": 2002,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos de conservação e reutilização, investigação, educação e envolvimento dos cidadãos, e figuras do património, em países do programa Europa Criativa.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": "A convocatória consultada não refere taxa."
+   },
+   "valor_premio": "Até 30 distinções, com até cinco Grandes Prémios de 10.000 €",
+   "juri": "Comissões de selecção por categoria e júri formado pelos respectivos presidentes e vice-presidentes",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2027 fechou a 7 de Setembro de 2026. A convocatória seguinte deverá abrir na Primavera de 2027."
+   },
+   "ultima_edicao": {
+    "ano": null,
+    "vencedor": null
+   },
+   "fonte": "https://www.europeanheritageawards.eu/",
+   "fontes": [
+    "https://www.europeanheritageawards.eu/wp-content/uploads/2026/04/HA2027_CallforEntries.pdf"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "A distinção europeia de referência no património, desde 2002, com selecção em várias fases e avaliação no local."
+  },
+  {
+   "id": "pritzker",
+   "nome": "Prémio Pritzker de Arquitectura",
+   "organizador": "The Pritzker Architecture Prize, Chicago",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 1979,
+   "periodicidade": "anual",
+   "modo": "nomeação",
+   "quem_pode": null,
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "100.000 US$ e medalha de bronze",
+   "juri": "Júri independente de cinco a nove membros, presidido em 2026 por Alejandro Aravena",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "O laureado de 2026 foi anunciado a 12 de Março."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Smiljan Radić Clarke (Chile)"
+   },
+   "fonte": "https://www.pritzkerprize.com/",
+   "fontes": [
+    "https://artreview.com/in-pictures-smiljan-radic-clarke-wins-2026-pritzker-architecture-prize/"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "A distinção de carreira com maior projecção mundial, atribuída desde 1979 por um júri internacional."
+  },
+  {
+   "id": "uia-ouro",
+   "nome": "Medalha de Ouro da UIA",
+   "organizador": "União Internacional dos Arquitectos (UIA)",
+   "ambito": "internacional",
+   "tipo": "carreira",
+   "desde": 1984,
+   "periodicidade": "trienal",
+   "modo": "nomeação",
+   "quem_pode": "Arquitectos, ateliês ou colectivos propostos pelas secções nacionais da UIA, como a Ordem dos Arquitectos.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "Medalha de ouro",
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2029,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Entregue de três em três anos no Congresso Mundial da UIA; a próxima deverá ser em 2029."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Eduardo Souto de Moura (Portugal)"
+   },
+   "fonte": "https://www.uia-architectes.org/?p=41371",
+   "fontes": [
+    "https://www.uia-architectes.org/?p=35621"
+   ],
+   "notas": "A UIA entrega também os Prémios Trienais, entre eles, desde 2026, um prémio para jovens arquitectos.",
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "A mais alta distinção atribuída por arquitectos a um arquitecto, desde 1984, com proposta das secções nacionais."
+  },
+  {
+   "id": "aga-khan",
+   "nome": "Prémio Aga Khan de Arquitectura",
+   "organizador": "Aga Khan Trust for Culture",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 1977,
+   "periodicidade": "trienal",
+   "modo": "nomeação",
+   "quem_pode": "Projectos que respondem às necessidades de comunidades com presença muçulmana significativa, em qualquer país. Os projectos são propostos por nomeação.",
+   "inscricao": {
+    "tipo": "sem inscrição (nomeação)",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "1 milhão de US$ repartido pelos vencedores de cada ciclo",
+   "juri": "Júri independente; o de 2025 incluía Lesley Lokko e Gülru Necipoğlu",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "O 16.º ciclo decorreu de 2023 a 2025; o seguinte deverá terminar em 2028."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "Sete projectos, entre eles Khudi Bari (Bangladesh), de Marina Tabassum Architects"
+   },
+   "fonte": "https://the.akdn/en/resources-media/whats-new/news-release/aga-khan-award-for-architecture-announces-2025-shortlist",
+   "fontes": [
+    "https://www.archdaily.com/1033690/aga-khan-award-for-architecture-announces-2025-winners"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 5,
+   "porque": "Um dos prémios de obra mais exigentes e de maior valor no mundo, desde 1977, com júri independente e visitas às obras finalistas."
+  },
+  {
+   "id": "wheelwright",
+   "nome": "Prémio Wheelwright",
+   "organizador": "Harvard Graduate School of Design",
+   "ambito": "internacional",
+   "tipo": "investigacao",
+   "desde": 1935,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos em início de carreira de qualquer país, com o grau profissional obtido entre Fevereiro de 2012 e Fevereiro de 2027, e uma proposta de investigação. Não é preciso estar inscrito numa ordem.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "100.000 US$ para a investigação proposta e convite para uma conferência em Harvard",
+   "juri": "Júri internacional anunciado em cada edição",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": "2027-02-07",
+    "estado": "aberto",
+    "notas": "Candidaturas até às 23h59 de Boston."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Ellen Peirson"
+   },
+   "fonte": "https://www.gsd.harvard.edu/programs/wheelwright-prize/",
+   "fontes": [
+    "https://wheelwrightprize.org/"
+   ],
+   "notas": "Nasceu em 1935 como bolsa de viagem Arthur Wheelwright. Taxa de candidatura não referida na página consultada.",
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Bolsa de investigação de Harvard com longa história e valor elevado, aberta a arquitectos em início de carreira de qualquer país."
+  },
+  {
+   "id": "holcim",
+   "nome": "Holcim Foundation Awards",
+   "organizador": "Holcim Foundation for Sustainable Construction, Zurique",
+   "ambito": "internacional",
+   "tipo": "projecto",
+   "desde": 2004,
+   "periodicidade": "bienal",
+   "modo": "candidatura",
+   "quem_pode": "Projectos com cliente, em fase avançada de projecto ou em obra mas ainda não concluídos, em cinco regiões do mundo.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": "1 milhão de US$ repartido por 20 projectos vencedores",
+   "juri": "Júris regionais independentes; em 2025 Sou Fujimoto presidiu ao da Ásia-Pacífico",
+   "proxima_edicao": {
+    "ano": null,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2025 recebeu candidaturas de 1 de Outubro de 2024 a 11 de Fevereiro de 2025. Não foi encontrado anúncio de nova edição."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "Grande prémio para a transformação de uma antiga prisão em parque público e centro cultural"
+   },
+   "fonte": "https://holcimfoundation.org/awards-2025",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 4,
+   "porque": "Gratuito, com júris independentes e valor elevado; premeia projectos ainda por construir, o que é raro."
+  },
+  {
+   "id": "debut-trienal",
+   "nome": "Prémio Début Trienal de Lisboa Millennium bcp",
+   "organizador": "Trienal de Arquitectura de Lisboa e Fundação Millennium bcp",
+   "ambito": "internacional",
+   "tipo": "jovens",
+   "desde": 2013,
+   "periodicidade": "trienal",
+   "modo": "candidatura",
+   "quem_pode": "Arquitectos e ateliês com menos de 40 anos, de qualquer país.",
+   "inscricao": {
+    "tipo": null,
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "2025: Inês Lobo, Lígia Nobre, Samia Henni, Sandi Hilal e Yuma Shinohara",
+   "proxima_edicao": {
+    "ano": 2028,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Acompanha cada edição da Trienal; a próxima deverá ser em 2028. Confirmar as regras da convocatória."
+   },
+   "ultima_edicao": {
+    "ano": 2025,
+    "vencedor": "ReSa Architects (Índia)"
+   },
+   "fonte": "https://www.trienaldelisboa.com/awards",
+   "fontes": [
+    "https://2025.trienaldelisboa.com/en/awards/debut"
+   ],
+   "notas": "A Trienal entrega também o Prémio Carreira (Yasmeen Lari em 2025) e o Prémio Universidades.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio para práticas emergentes com júri internacional, ligado à Trienal de Lisboa desde 2013."
+  },
+  {
+   "id": "mendelsohn",
+   "nome": "Prémio Erich Mendelsohn de Arquitectura em Tijolo",
+   "organizador": "Initiative Zweischalige Wand, com a Associação dos Arquitectos Alemães (BDA)",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2008,
+   "periodicidade": "trienal",
+   "modo": "candidatura",
+   "quem_pode": "Obras construídas com tijolo, de qualquer país, com uma categoria para recém-formados.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "349 € + IVA (2026)",
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": null,
+   "proxima_edicao": {
+    "ano": 2029,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 7.ª edição (2026) recebeu 533 projectos de mais de 40 países."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": "Entre os vencedores, o Veemgebouw de Caruso St John Architects (Ouro, habitação colectiva)"
+   },
+   "fonte": "https://www.erich-mendelsohn-preis.com/en/news/international-architecture-award-strengthens-building-culture",
+   "fontes": [
+    "https://www.baulinks.de/webplugin/2026/1319.php4"
+   ],
+   "notas": "Chamava-se Prémio Fritz Höger até 2022.",
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Prémio temático promovido pela indústria do tijolo, com o apoio da associação dos arquitectos alemães; inscrição paga."
+  },
+  {
+   "id": "waf",
+   "nome": "World Architecture Festival Awards",
+   "organizador": "World Architecture Festival (EMAP)",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2008,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Obras concluídas, projectos futuros, interiores e paisagem, de todo o mundo. Os finalistas apresentam o projecto ao vivo ao júri durante o festival.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "795 £ a 995 £ + IVA por projecto (2026)",
+    "notas": "Interiores de 645 £ a 845 £. Os finalistas têm de estar presentes no festival para apresentar o projecto."
+   },
+   "valor_premio": null,
+   "juri": "Júris internacionais por categoria, em sessões públicas",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "O festival de 2027 volta a Barcelona, de 17 a 19 de Novembro, e as inscrições abrem em Janeiro. Em 2026 os prazos foram 13 de Março (antecipado), 24 de Abril e 15 de Maio."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://www.worldarchitecturefestival.com/",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 3,
+   "porque": "Grande visibilidade internacional e júri ao vivo, mas inscrição cara, deslocação obrigatória para os finalistas e muitos prémios por categoria."
+  },
+  {
+   "id": "dezeen",
+   "nome": "Dezeen Awards",
+   "organizador": "Dezeen",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2018,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos de arquitectura, interiores e design, de arquitectos, designers e empresas de todo o mundo.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "desde 105 £ por categoria (ateliês até 10 pessoas, 2026)",
+    "notas": "210 £ para ateliês maiores; os preços sobem 20 % depois do prazo antecipado."
+   },
+   "valor_premio": null,
+   "juri": "Júri de figuras da arquitectura e do design convidadas pela Dezeen",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A edição de 2027 abre em Fevereiro, com prazos em Março (antecipado), Maio e Junho. Vencedores em Novembro."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://www.dezeen.com/2026/12/23/dezeen-awards-2027-open-for-entry-february/",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Prémio de uma revista, com muita divulgação, mas inscrição paga e dezenas de categorias."
+  },
+  {
+   "id": "architizer",
+   "nome": "Architizer A+Awards",
+   "organizador": "Architizer, Nova Iorque",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2013,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Projectos e ateliês de todo o mundo, em dezenas de categorias.",
+   "inscricao": {
+    "tipo": "paga",
+    "valor": "275 US$ a 425 US$ por inscrição, consoante o prazo (14.ª edição)",
+    "notas": "Mais 195 US$ para concorrer a Projecto do Ano."
+   },
+   "valor_premio": null,
+   "juri": "Júri alargado de profissionais, com votação do público em paralelo",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 15.ª edição está aberta; o prazo principal terminou a 4 de Dezembro de 2026. Na edição anterior houve prazos finais a 30 de Janeiro e a 27 de Fevereiro. Confirmar."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://awards.architizer.com/",
+   "fontes": [
+    "https://architizer.com/blog/inside-architizer/updates/call-for-entries-15th-architizer-aawards/"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Muito divulgado, mas pago, com dezenas de categorias e prémios do público."
+  },
+  {
+   "id": "archdaily-boty",
+   "nome": "ArchDaily Building of the Year",
+   "organizador": "ArchDaily",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2009,
+   "periodicidade": "anual",
+   "modo": "votação",
+   "quem_pode": "Obras publicadas no ArchDaily durante o ano anterior; os leitores nomeiam e votam.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": "Não há inscrição: concorrem as obras publicadas no site."
+   },
+   "valor_premio": null,
+   "juri": "Sem júri: decide a votação dos leitores registados",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "Em 2026 as nomeações decorreram até 10 de Fevereiro e a votação final até 18 de Fevereiro."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://www.archdaily.com/1037980/the-archdaily-2026-building-of-the-year-awards-is-now-open",
+   "fontes": [],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Sem júri, resulta da votação do público; vale pela divulgação, não pelo critério."
+  },
+  {
+   "id": "prix-versailles",
+   "nome": "Prix Versailles",
+   "organizador": "Organização Mundial do Prix Versailles",
+   "ambito": "internacional",
+   "tipo": "obra",
+   "desde": 2015,
+   "periodicidade": "anual",
+   "modo": "candidatura",
+   "quem_pode": "Obras abertas no ano anterior em tipologias como aeroportos, campus, estações, equipamentos desportivos, museus, lojas, hotéis e restaurantes, propostas pelos autores ou pelos donos de obra.",
+   "inscricao": {
+    "tipo": "gratuita",
+    "valor": null,
+    "notas": null
+   },
+   "valor_premio": null,
+   "juri": "Comité de selecção presidido pelo secretário-geral do prémio",
+   "proxima_edicao": {
+    "ano": 2027,
+    "abertura": null,
+    "prazo": null,
+    "estado": "por anunciar",
+    "notas": "A 12.ª edição foi entregue na UNESCO, em Paris, a 10 de Dezembro de 2026."
+   },
+   "ultima_edicao": {
+    "ano": 2026,
+    "vencedor": null
+   },
+   "fonte": "https://www.prix-versailles.com/",
+   "fontes": [
+    "https://akichiatlas.com/en/archives/prxxv25.php"
+   ],
+   "notas": null,
+   "verificado": "2026-12-28",
+   "estrelas": 2,
+   "porque": "Gratuito, mas recente, centrado em tipologias comerciais e com selecção feita por um comité do próprio prémio."
+  }
+ ]
+}
