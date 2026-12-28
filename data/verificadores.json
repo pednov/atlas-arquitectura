@@ -114,7 +114,8 @@
     ],
     "chave": "corredor(es)?|galerias?|circulac(ao|oes) horizonta",
     "tipo": "len",
-    "min": 1.2
+    "min": 1.2,
+    "excluiHab": "interior|dos fogos|das? habitac|moradia"
    },
    {
     "id": "a-corredor-hab",
@@ -175,7 +176,8 @@
     "existe": "escadas?",
     "chave": "escadas?.{0,40}largura|largura (dos|do) lanc|lanco",
     "tipo": "len",
-    "min": 1.2
+    "min": 1.2,
+    "excluiHab": "interior|dos fogos|das? habitac|moradia|duplex|triplex"
    },
    {
     "id": "a-escada-hab",
@@ -264,7 +266,7 @@
     "id": "a-rampa-incl",
     "grupo": "Rampas",
     "nome": "Inclinação das rampas",
-    "exige": "Até 6 % (desnível até 0,6 m e projecção até 10 m) ou até 8 % (desnível até 0,4 m e projecção até 5 m)",
+    "exige": "Até 6 % (desnível até 0,6 m e projecção até 10 m) ou até 8 % (desnível até 0,4 m e projecção até 5 m); em obras de alteração ou conservação, até 10 % (desnível até 0,2 m) ou 12 % (desnível até 0,1 m)",
     "norma": "Anexo, 2.5.1 e 2.5.2",
     "lex": "28209",
     "aplica": [
@@ -291,9 +293,24 @@
       }
      ],
      [
+      10,
+      "alt",
+      "Em obras de alteração ou conservação, e só se o espaço não permitir até 8 %, admite-se até 10 % com desnível até 0,2 m e projecção horizontal até 2 m (2.5.2).",
+      {
+       "chave": "desnivel",
+       "max": 0.2,
+       "nota": "Obra de alteração ou conservação com desnível de {v}, dentro dos 0,2 m que o 2.5.2 admite para 10 %; confirme a projecção horizontal (até 2 m) e que o espaço não permite até 8 %."
+      }
+     ],
+     [
       12,
       "alt",
-      "Só em obras de alteração ou conservação, até 10 % com desnível até 0,2 m ou até 12 % com desnível até 0,1 m (2.5.2)."
+      "Em obras de alteração ou conservação, e só se o espaço não permitir até 8 %, admite-se até 12 % com desnível até 0,1 m e projecção horizontal até 0,83 m (2.5.2).",
+      {
+       "chave": "desnivel",
+       "max": 0.1,
+       "nota": "Obra de alteração ou conservação com desnível de {v}, dentro dos 0,1 m que o 2.5.2 admite para 12 %; confirme a projecção horizontal (até 0,83 m) e que o espaço não permite até 8 %."
+      }
      ]
     ],
     "desenho": "pct"
