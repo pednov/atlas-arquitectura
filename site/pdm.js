@@ -108,10 +108,23 @@ async function json(u, sinal){
   if (!r.ok) throw new Error('HTTP ' + r.status);
   return r.json();
 }
+/* no máximo 4 pedidos de cada vez, e uma segunda tentativa se a DGT falhar */
+let ATIVOS = 0; const FILA = [];
+function vez(){ return new Promise(ok => { if (ATIVOS < 4) { ATIVOS++; ok(); } else FILA.push(ok); }); }
+function larga(){ const n = FILA.shift(); if (n) n(); else ATIVOS--; }
 async function noPonto(col, lon, lat, sinal){
   const d = 0.00002;
-  const j = await json(`${API}/collections/${col}/items?f=json&limit=50&bbox=${lon - d},${lat - d},${lon + d},${lat + d}`, sinal);
-  return (j.features || []).filter(f => dentro(lon, lat, f.geometry));
+  const u = `${API}/collections/${col}/items?f=json&limit=50&bbox=${lon - d},${lat - d},${lon + d},${lat + d}`;
+  for (let tent = 0; ; tent++) {
+    await vez();
+    try {
+      const j = await json(u, sinal);
+      return (j.features || []).filter(f => dentro(lon, lat, f.geometry));
+    } catch(ex) {
+      if (tent >= 1 || (sinal && sinal.aborted)) throw ex;
+    } finally { larga(); }
+    await new Promise(ok => setTimeout(ok, 500));
+  }
 }
 const TPL = {};
 async function modeloTiles(col){
@@ -162,8 +175,15 @@ const CURTO = {[RA_A]: 'Açores', [RA_M]: 'Madeira', 'Península de Setúbal': '
 async function carregaLista(){
   let cont = [];
   try {
-    const j = await json(`${API}/collections/municipios/items?f=json&limit=400&skipGeometry=true`);
-    cont = (j.features || []).map(f => f.properties).filter(p => p && p.dtmn).map(p => ({d: String(p.dtmn), n: p.municipio, dist: p.distrito_ilha, r: p.nuts2, ra: false}));
+    /* a API devolve no máximo 100 municípios por pedido: lê as páginas até ter os 278 */
+    const vistos = new Set();
+    for (let off = 0, total = Infinity; off < total && off < 1000; off += 100) {
+      const j = await json(`${API}/collections/municipios/items?f=json&limit=100&offset=${off}&skipGeometry=true`);
+      const fs = j.features || [];
+      if (isFinite(j.numberMatched)) total = j.numberMatched;
+      fs.map(f => f.properties).filter(p => p && p.dtmn && !vistos.has(String(p.dtmn))).forEach(p => { vistos.add(String(p.dtmn)); cont.push({d: String(p.dtmn), n: p.municipio, dist: p.distrito_ilha, r: p.nuts2, ra: false}); });
+      if (fs.length < 100) break;
+    }
   } catch(ex) { console.error(ex); }
   ESTADO.lista = cont.concat(MUN_ILHAS).sort((a, b) => a.n.localeCompare(b.n, 'pt') || a.r.localeCompare(b.r, 'pt'));
   const regs = ORDEM_REG.filter(r => ESTADO.lista.some(m => m.r === r)).concat([...new Set(ESTADO.lista.map(m => m.r))].filter(r => !ORDEM_REG.includes(r)));
