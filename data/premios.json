@@ -1455,11 +1455,11 @@
     "abertura": null,
     "prazo": null,
     "estado": "por anunciar",
-    "notas": "A edição de 2027 abre em Fevereiro, com prazos em Março (antecipado), Maio e Junho. Vencedores em Novembro."
+    "notas": "A 10.ª edição abre em meados de Fevereiro de 2027, com prazos em Março (antecipado), Maio (normal) e Junho (tardio); listas de finalistas em Setembro e vencedores em Novembro."
    },
    "ultima_edicao": {
     "ano": 2026,
-    "vencedor": null
+    "vencedor": "Na lista de finalistas de arquitectura de 2026 esteve a Casa Plaj, na Lourinhã, do Extrastudio"
    },
    "temas": [
     "interiores"
@@ -2119,26 +2119,28 @@
    "quem_pode": "Projectos concluídos entre 1 de Novembro de 2023 e 31 de Dezembro de 2026, com categoria de estudantes.",
    "inscricao": {
     "tipo": "paga",
-    "valor": "285 US$ a primeira e 250 US$ as seguintes (2027)",
-    "notas": "Estudantes 50 US$."
+    "valor": "285 US$ a primeira e 250 US$ as seguintes",
+    "notas": "Estudantes 50 US$. A tarifa antecipada (260 US$) terminou a 11 de Dezembro de 2026."
    },
-   "valor_premio": null,
+   "valor_premio": "Troféu e publicação na AZURE; 5.000 CAD para o prémio de estudantes",
    "juri": null,
    "proxima_edicao": {
     "ano": 2027,
-    "abertura": null,
-    "prazo": null,
-    "estado": "por anunciar",
-    "notas": "Fecha no final de Fevereiro de 2027 (dia por confirmar); votação do público de 22 de Março a 2 de Abril."
+    "abertura": "2026-11-09",
+    "prazo": "2027-02-26",
+    "estado": "aberto",
+    "notas": "Até às 23h59 de Toronto. Votação do público de 22 de Março a 2 de Abril; finalistas em Abril e gala em Junho de 2027."
    },
    "ultima_edicao": {
     "ano": 2026,
     "vencedor": null
    },
    "temas": [],
-   "fonte": "https://awards.azuremagazine.com/faq/",
-   "fontes": [],
-   "notas": "O vencedor não paga troféu nem certificado.",
+   "fonte": "https://awards.azuremagazine.com/details/",
+   "fontes": [
+    "https://awards.azuremagazine.com/faq/"
+   ],
+   "notas": "O vencedor não paga troféu nem certificado; a ida à gala é facultativa.",
    "verificado": "2026-12-28",
    "estrelas": 2,
    "porque": "Prémio de revista com inscrição paga e votação do público em paralelo; sem custos para o vencedor."
