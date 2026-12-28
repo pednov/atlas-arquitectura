@@ -34,7 +34,7 @@ function estado(p){
     const n = Math.round((pz - h) / 864e5);
     if (n < 0) return {k: 'fechado', ord: 8e9 - n, txt: 'Prazo encerrado', sub: `fechou a ${fmt(pz)}`};
     if (ab && ab > h) { const a = Math.round((ab - h) / 864e5); return {k: 'breve', ord: n, dias: n, txt: `Abre daqui a ${a} ${a === 1 ? 'dia' : 'dias'}`, sub: `candidaturas de ${fmt(ab)} a ${fmt(pz)}`}; }
-    return {k: n <= 7 ? 'urgente' : n <= 30 ? 'perto' : 'aberto', ord: n, dias: n, txt: n === 0 ? 'Termina hoje' : n === 1 ? 'Falta 1 dia' : `Faltam ${n} dias`, sub: `prazo a ${fmt(pz)}`};
+    return {k: n <= 15 ? 'perto' : 'aberto', ord: n, dias: n, txt: n === 0 ? 'Termina hoje' : n === 1 ? 'Falta 1 dia' : `Faltam ${n} dias`, sub: `prazo a ${fmt(pz)}`};
   }
   return {k: 'anunciar', ord: 7e9, txt: p.modo === 'nomeação' ? 'Por nomeação' : 'Prazo por anunciar', sub: e.notas || ''};
 }
@@ -59,6 +59,20 @@ if (!document.getElementById('prm-css-barra')) {
 .prm-sel.ord{margin-left:auto}
 .prm-limpa{border:0;background:none;font:700 13px/1.2 var(--body);color:${COR};text-decoration:underline;cursor:pointer;padding:6px 4px}
 .prm-limpa[hidden]{display:none}
+.prm-leg{margin:12px 0 0}
+.prm-c[data-k]{border-top-color:var(--rule)}
+.prm-c[data-k="aberto"]{border-top-color:var(--verde)}
+.prm-c[data-k="perto"]{border-top-color:var(--amarelo)}
+.prm-c[data-k="breve"]{border-top-color:var(--verde-l)}
+.prm-c[data-k="fechado"]{border-top-color:var(--vermelho)}
+.prm-prazo b{justify-self:end;display:inline-block;padding:5px 11px;border-radius:var(--pill);font:800 13px/1.2 var(--body);background:var(--fechado);color:var(--ink-2)}
+.prm-prazo[data-k="aberto"] b{background:var(--verde);color:#fff}
+.prm-prazo[data-k="perto"] b{background:var(--amarelo);color:#1b1b1b}
+.prm-prazo[data-k="breve"] b{background:var(--verde-l);color:#17713d;box-shadow:inset 0 0 0 1.5px var(--verde)}
+.prm-prazo[data-k="fechado"] b{background:var(--vermelho);color:#fff}
+.prm-prazo[data-k="anunciar"] b,.prm-prazo[data-k="extinto"] b{background:var(--fechado);color:var(--ink-2)}
+.prm-pills .pill.gr,.prm-pills .pill.pg{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--rule)}
+@media (max-width:640px){.prm-prazo b{justify-self:start}}
 @media (max-width:640px){.prm-bar{display:grid;grid-template-columns:1fr 1fr}.prm-bar .qbox{grid-column:1/-1;max-width:none}.prm-sel{display:block}.prm-sel select{width:100%;max-width:none;field-sizing:fixed}.prm-sel.ord{margin-left:0}.prm-limpa{text-align:left}}
 `;
   document.head.appendChild(st);
@@ -71,6 +85,7 @@ box.innerHTML = `
   <button type="button" class="prm-limpa" id="prm-limpa" hidden>Limpar filtros</button>
   <span class="prm-sel ord"><select id="prm-ord" aria-label="Ordenar"><option value="prazo">Ordenar por prazo</option><option value="estrelas">Ordenar por estrelas</option><option value="nome">Ordenar por nome</option><option value="valor">Ordenar por valor</option></select></span>
 </div>
+<div class="legend prm-leg"><span><i style="background:var(--verde)"></i>Mais de 15 dias para a entrega</span><span><i style="background:var(--amarelo)"></i>15 dias ou menos</span><span><i style="background:var(--verde-l);box-shadow:inset 0 0 0 1.5px var(--verde)"></i>Abre em breve</span><span><i style="background:var(--vermelho)"></i>Prazo encerrado</span><span><i style="background:var(--fechado);box-shadow:inset 0 0 0 1px var(--rule)"></i>Por anunciar ou por nomeação</span></div>
 <p class="prm-n" id="prm-n">A carregar os prémios…</p>
 <div class="prm-list" id="prm-list"></div>
 <details class="prm-crit" id="prm-crit"><summary>Como se classificam os prémios</summary><div id="prm-crit-t"></div></details>`;
