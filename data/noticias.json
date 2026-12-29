@@ -70,6 +70,61 @@
    "img": "https://static-2026.dezeen.com/uploads/2026/12/france-farmhouse-renovation-dusapin-associates-architectes-sq_dezeen_2364_col_0-1024x1024.jpg"
   },
   {
+   "d": "2026-12-29",
+   "f": "lpp",
+   "tema": "Mobilidade",
+   "t": "Entre greves e serviços mínimos: que transportes existem na passagem de ano?",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/29/greves-passagem-de-ano-cp-metro-lisboa-metro-sul-do-tejo",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/grevespassagemano_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "lpp",
+   "tema": "Cidade",
+   "t": "O Tejo como destino: um rio com cada vez mais gente",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/29/passeios-tejo-turismo-remo",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/cidadeaguarecreio_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "lpp",
+   "tema": "Cidade",
+   "t": "Nos bastidores de Monsanto: como é feita a gestão do “pulmão de Lisboa”",
+   "m": "Lisboa",
+   "u": "https://lisboaparapessoas.pt/2026/12/29/parque-florestal-monsanto-gestao-bastidores",
+   "sec": "LVT",
+   "auto": true,
+   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/12/bastidoresmonsanto_01-300x200.jpg"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "eco",
+   "tema": "Habitação",
+   "t": "Acampada quer ficar na Praça D. João I até 31 de janeiro",
+   "m": "",
+   "u": "https://eco.sapo.pt/2026/12/29/acampada-do-porto-quer-ficar-na-praca-d-joao-i-ate-31-de-janeiro",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cropped-48061480-scaled-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-29",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "Baird Architects creates \"uplifting work spaces\" at artist campus in Maine",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/29/baird-architects-ellis-beauregard-foundation-maine",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/baird-architects-ellis-bureagard-foundation-maine_dezeen_2364_sq-1024x1024.jpg"
+  },
+  {
    "d": "2026-12-28",
    "f": "eco",
    "tema": "Habitação",
@@ -386,16 +441,6 @@
   },
   {
    "d": "2026-12-22",
-   "f": "dezeen",
-   "tema": "Exposição",
-   "t": "\"I'm glad I started my practice before sustainability jargon\" says Anupama Kundoo as Museo ICO exhibition opens",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/22/anupama-kundoo-interview-museo-ico-exhibition",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-22",
    "f": "construir",
    "tema": "Habitação",
    "t": "Amura: a memória de um edifício reinventado",
@@ -478,16 +523,6 @@
    "m": "Lisboa",
    "u": "https://lisboaparapessoas.pt/2026/12/19/biblioteca-antonio-lobo-antunes-benfica",
    "sec": "LVT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-18",
-   "f": "eco",
-   "tema": "Habitação",
-   "t": "Governo vai flexibilizar construção com prédios sem garagem",
-   "m": "",
-   "u": "https://eco.sapo.pt/2026/12/18/governo-prepara-pacote-para-simplificar-construcao-com-casas-mais-pequenas-ou-predios-sem-garagem",
-   "sec": "NAC",
    "auto": true
   },
   {
@@ -863,17 +898,6 @@
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_261126_amares_conversas_a_norte_16_9ab63345dc.png"
   },
   {
-   "d": "2026-11-28",
-   "f": "lpp",
-   "tema": "Habitação",
-   "t": "Cada um com o seu tijolo: da acampada às cooperativas",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/28/acampada-cooperativas",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/acampadacooperativas-300x200.jpg"
-  },
-  {
    "d": "2026-11-27",
    "f": "inst",
    "tema": "Debate",
@@ -883,28 +907,6 @@
    "sec": "CENTRO",
    "auto": true,
    "img": "https://ordemdosarquitectos.org/backend/uploads/small_I1_jpg_74bb3f7d30.jpeg"
-  },
-  {
-   "d": "2026-11-26",
-   "f": "lpp",
-   "tema": "Cidadania",
-   "t": "Transportes Metropolitanos de Lisboa aposta nos dados abertos",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/26/dados-abertos-tml",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/tmldadosabertos_01-300x200.jpg"
-  },
-  {
-   "d": "2026-11-26",
-   "f": "lpp",
-   "tema": "Exposição",
-   "t": "De livro a exposição: “Só os Cães São Livres de Mijar” defende o direito a ir à casa-de-banho",
-   "m": "Lisboa",
-   "u": "https://lisboaparapessoas.pt/2026/11/26/so-os-caes-sao-livres-de-mijar-exposicao-sanitarios-publicos-lisboa",
-   "sec": "LVT",
-   "auto": true,
-   "img": "https://lisboaparapessoas.pt/wp-content/uploads/2026/11/caeslivresmijarexposiacao_01-300x200.jpg"
   },
   {
    "d": "2026-11-26",
@@ -1290,6 +1292,49 @@
    "auto": true
   },
   {
+   "d": "2026-11-01",
+   "f": "arquitecturaviva",
+   "tema": "Actualidade",
+   "t": "Cruz-Diez y otros en el Museo Universidad de Navarra",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/cruz-diez-y-otros-en-el-museo-universidad-de-navarra",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84368/av_imagen.webp?h=f740ebf0"
+  },
+  {
+   "d": "2026-11-01",
+   "f": "arquitecturaviva",
+   "tema": "Actualidade",
+   "t": "Dan Flavin en el Guggenheim de Bilbao",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/dan-flavin-en-el-guggenheim-de-bilbao",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84366/av_imagen.webp?h=f35b1818"
+  },
+  {
+   "d": "2026-11-01",
+   "f": "arquitecturaviva",
+   "tema": "Actualidade",
+   "t": "El desembarco del Escuadrón Agravitas",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/el-desembarco-del-escuadron-agravido",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84362/av_imagen.webp?h=d04708ba"
+  },
+  {
+   "d": "2026-11-01",
+   "f": "arquitecturaviva",
+   "tema": "Actualidade",
+   "t": "Memorias: Emilio Tuñón",
+   "m": "",
+   "u": "https://arquitecturaviva.com/articulos/memorias-emilio-tunon",
+   "sec": "INT",
+   "auto": true
+  },
+  {
    "d": "2026-10-30",
    "f": "construir",
    "tema": "Prémio",
@@ -1382,27 +1427,6 @@
    "img": "https://backoffice.construir.pt/app/uploads/2026/10/casa_da_arquitetura_e_casa_de_la_arquitectura_reforcam_ligacao_com_itinerancia_da_xiv_biau_6ada44ff7c705-950x1350.jpg"
   },
   {
-   "d": "2026-10-23",
-   "f": "arquitecturaviva",
-   "tema": "Prémio",
-   "t": "Premios arquia/próxima y arquia/innova",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/premios-arquia-proxima-y-arquia-innova-2026",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-10-22",
-   "f": "arquitecturaviva",
-   "tema": "Exposição",
-   "t": "Centenario de Manolo Millares",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/centenario-de-manolo-millares",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84216/av_imagen.webp?h=fed6567c"
-  },
-  {
    "d": "2026-10-21",
    "f": "construir",
    "tema": "Exposição",
@@ -1429,28 +1453,6 @@
    "m": "Casa da Arquitectura · Matosinhos",
    "u": "https://construir.pt/2026/10/16/acervo-do-arquitecto-brasileiro-assis-reis-integra-casa-da-arquitectura",
    "sec": "NORTE"
-  },
-  {
-   "d": "2026-10-16",
-   "f": "arquitecturaviva",
-   "tema": "Prémio",
-   "t": "Ganador del Premio Stirling 2026",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/ganador-del-premio-stirling-2026",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84192/av_imagen.webp?h=f58555f2"
-  },
-  {
-   "d": "2026-10-16",
-   "f": "arquitecturaviva",
-   "tema": "Prémio",
-   "t": "Premio Europeo del Espacio Público Urbano 2026",
-   "m": "",
-   "u": "https://arquitecturaviva.com/articulos/premio-europeo-del-espacio-publico-urbano-2026",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://arquitecturaviva.com/assets/uploads/articulos/84190/av_imagen.webp?h=d2d75c07"
   },
   {
    "d": "2026-10-15",
