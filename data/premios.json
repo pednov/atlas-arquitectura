@@ -2037,26 +2037,26 @@
   {
    "id": "gasa",
    "nome": "Global Award for Sustainable Architecture",
-   "organizador": "Fundado por Jana Revedin, com o apoio da UIA desde 2024",
+   "organizador": "Global Award for Sustainable Architecture, fundado por Jana Revedin, com o apoio da UIA e o patrocínio da UNESCO",
    "ambito": "internacional",
    "tipo": "carreira",
    "desde": 2006,
    "periodicidade": "anual",
    "modo": "candidatura",
-   "quem_pode": "Arquitectos, urbanistas e paisagistas de todo o mundo, com candidatura em inglês; distingue percursos e não obras isoladas.",
+   "quem_pode": "Arquitectos, designers, urbanistas e paisagistas de todo o mundo. Na edição de 2028 aceitam-se projectos estudados ou construídos e trabalhos de investigação, escrita ou experimentação, com candidatura em inglês no modelo oficial.",
    "inscricao": {
     "tipo": null,
     "valor": null,
     "notas": null
    },
-   "valor_premio": null,
-   "juri": "Presidido por Jana Revedin; inclui Nuno Soares",
+   "valor_premio": "Sem prémio em dinheiro: cinco premiados recebem um diploma e o convite para o simpósio anual, com viagem e alojamento pagos",
+   "juri": "Na edição de 2027, presidido por Jana Revedin e com Nuno Soares; o júri de 2028 ainda não foi publicado",
    "proxima_edicao": {
-    "ano": 2027,
-    "abertura": null,
-    "prazo": null,
-    "estado": "por anunciar",
-    "notas": "A candidatura para a edição de 2027 fechou a 30 de Janeiro de 2026."
+    "ano": 2028,
+    "abertura": "2026-10-05",
+    "prazo": "2027-01-29",
+    "estado": "aberto",
+    "notas": "21.ª edição, tema «Architecture Is Circularity». Reunião do júri a 3 de Maio de 2027; premiados anunciados no primeiro semestre de 2028."
    },
    "ultima_edicao": {
     "ano": 2026,
@@ -2065,10 +2065,13 @@
    "temas": [
     "sustentabilidade"
    ],
-   "fonte": "https://www.uia-architectes.org/?p=36974",
-   "fontes": [],
-   "notas": null,
-   "verificado": "2026-12-28",
+   "fonte": "https://globalawardforsustainablearchitecture.com/how-to-apply",
+   "fontes": [
+    "https://www.uia-architectes.org/?p=36974",
+    "https://www.infobuild.it/?p=766576"
+   ],
+   "notas": "Os premiados da edição de 2027 («Architecture Is Equity») são apresentados em Veneza, a 4 de Maio de 2027.",
+   "verificado": "2026-12-29",
    "estrelas": 3,
    "porque": "Prémio com vinte anos e apoio da UIA, dedicado à sustentabilidade."
   },
