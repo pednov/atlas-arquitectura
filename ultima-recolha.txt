@@ -1,7 +1,7 @@
-2026-12-29 21:15 UTC
+2026-12-30 12:57 UTC
 Encomenda: 18 fichas na listagem
-IMPIC: falhou o ficheiro de 2026 ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7fb5a3ef27e0>, 'Connection to dados.gov.pt timed out. (connect timeout=60)'))"))
-TED: 6 anúncios portugueses com serviços de arquitectura desde 20261208
+IMPIC: falhou o ficheiro de 2026 HTTPError('503 Server Error: Service Unavailable for url: https://dados.gov.pt/api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/')
+TED: 5 anúncios portugueses com serviços de arquitectura desde 20261209
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
@@ -13,9 +13,9 @@ TED: 6 anúncios portugueses com serviços de arquitectura desde 20261208
 ArchDaily: 26 obras na página de Portugal
   excluída (Lisboa Para Pessoas): Prédio devoluto à venda por 6,9 milhões foi “okupado” na Rua dos Fanqueiros
   excluída (Lisboa Para Pessoas): Tempestade Charles em Lisboa esta quarta-feira. O que esperar?
-  nova notícia (Lisboa Para Pessoas): 2026-12-29 Entre greves e serviços mínimos: que transportes existem na passagem de ano? | imagem
-  nova notícia (Lisboa Para Pessoas): 2026-12-29 O Tejo como destino: um rio com cada vez mais gente | imagem
-  nova notícia (Lisboa Para Pessoas): 2026-12-29 Nos bastidores de Monsanto: como é feita a gestão do “pulmão de Lisboa” | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-28 Cada um com o seu tijolo: da acampada às cooperativas | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-26 Transportes Metropolitanos de Lisboa aposta em dados abertos | imagem
+  nova notícia (Lisboa Para Pessoas): 2026-11-26 De livro a exposição: “Só os Cães São Livres de Mijar” defende o direito a ir à casa-de-banho | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-25 Isaltino, Plutónio, Japão e os gastos que levantaram dúvidas | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-24 A história da acampada que criou um “parlamento” no Rossio em 2011 | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-23 10 terrenos, quase 60 milhões de euros: CML vende propriedade municipal, acção popular tenta travar | imagem
@@ -26,8 +26,9 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Lisboa Para Pessoas): 2026-11-03 Mais de 100 mil euros para limpar uma estátua? Custo invocado por Moedas foi dado como “não provado” | imagem
   nova notícia (Lisboa Para Pessoas): 2026-11-02 “Por favor, acabem com as bastonadas.” Tribunal dá razão a activista e diz que meia-noite e meia não é um limite absoluto | imagem
   nova notícia (Lisboa Para Pessoas): 2026-10-31 Em dias de acampada, habitação marca a agenda política de Lisboa | imagem
-  nova notícia (ECO): 2026-12-29 Acampada quer ficar na Praça D. João I até 31 de janeiro | imagem
+  nova notícia (ECO): 2026-12-30 Dos dados à aeronáutica, as cidades que constroem o futuro | imagem
   nova notícia (ECO): 2026-12-18 Sines altera Plano de Urbanização para ter mais habitação | sem imagem
+  nova notícia (ECO): 2026-12-18 Governo vai flexibilizar construção com prédios sem garagem | sem imagem
   nova notícia (ECO): 2026-12-16 Novos códigos da construção e mediação avançam em janeiro | sem imagem
   nova notícia (ECO): 2026-12-14 Comprar casa ou bens num leilão judicial? Há novas regras | imagem
   nova notícia (ECO): 2026-12-12 Dia de luta pelos preços das casas regressa às ruas | imagem
@@ -40,10 +41,10 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (ECO): 2026-12-04 Uma em cada cinco casas municipais precisa de obras | imagem
   nova notícia (ECO): 2026-12-04 Câmara de Lisboa mantém hasta pública de terrenos municipais | imagem
   nova notícia (ECO): 2026-12-03 Preço das casas ficou 60% mais caro desde 2021 | imagem
-  nova notícia (Arquitectura Viva): 2026-11-01 Cruz-Diez y otros en el Museo Universidad de Navarra | imagem
-  nova notícia (Arquitectura Viva): 2026-11-01 Dan Flavin en el Guggenheim de Bilbao | imagem
-  nova notícia (Arquitectura Viva): 2026-11-01 El desembarco del Escuadrón Agravitas | imagem
-  nova notícia (Arquitectura Viva): 2026-11-01 Memorias: Emilio Tuñón | sem imagem
+  nova notícia (Arquitectura Viva): 2026-10-23 Premios arquia/próxima y arquia/innova | sem imagem
+  nova notícia (Arquitectura Viva): 2026-10-22 Centenario de Manolo Millares | imagem
+  nova notícia (Arquitectura Viva): 2026-10-16 Ganador del Premio Stirling 2026 | imagem
+  nova notícia (Arquitectura Viva): 2026-10-16 Premio Europeo del Espacio Público Urbano 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-14 Junya Ishigami, Barragán Prize | sem imagem
   nova notícia (Arquitectura Viva): 2026-10-09 Premios COAM 2026 | imagem
   nova notícia (Arquitectura Viva): 2026-10-08 El Museo Goya de Zaragoza reabre sus puertas con la exposición ‘Solo Goya. El arte de ver’ | imagem
@@ -60,7 +61,10 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-28 César Ortiz-Echagüe (1927-2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-25 ‘Pipilotti Rist. Ever is Over All’ | imagem
   nova notícia (Arquitectura Viva): 2026-09-23 Exposición Radical Rehab | imagem
-  nova notícia (Dezeen): 2026-12-29 Baird Architects creates "uplifting work spaces" at artist campus in Maine | imagem
+  nova notícia (Dezeen): 2026-12-30 Wadhal and Max Radford revamp London home with recurring steel-mesh details | imagem
+  nova notícia (Dezeen): 2026-12-30 The 10 most significant US buildings of 2026 | imagem
+  nova notícia (Dezeen): 2026-12-30 Will Gamble Architects adds glass extension to former Thames-side pub | imagem
+  nova notícia (Dezeen): 2026-12-22 "I'm glad I started my practice before sustainability jargon" says Anupama Kundoo as Museo ICO exhibition opens | sem imagem
   nova notícia (Dezeen): 2026-12-21 Ten houses that "harness the potential of nature" in the Pacific Northwest | imagem
   nova notícia (Dezeen): 2026-12-21 Steel-clad home in Melbourne deliberately "gives little to the street" | sem imagem
   nova notícia (Dezeen): 2026-12-21 Populous unveils first new Saudi World Cup stadium | imagem
@@ -77,19 +81,17 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-16 Multi-tone masonry lends "illusion of lightness" to Bard College student dormitories | imagem
   nova notícia (Dezeen): 2026-12-16 OFIS Arhitekti wraps housing in Slovenia with white-steel balconies and planters | imagem
   nova notícia (Dezeen): 2026-12-16 "Playing GTA VI has made me think more inquisitively about how I move through my own city" | imagem
-  nova notícia (Dezeen): 2026-12-16 The top 10 skyscrapers of 2026 | imagem
-  nova notícia (Dezeen): 2026-12-16 Eleven "wonderfully rich and varied" structures in the UK now eligible for heritage listing | imagem
-  nova notícia (Dezeen): 2026-12-16 HCCH unveils pavilion in Chongqing with “geological” roof made from synthetics | imagem
-Concursos: 0 novos, 27 no total. Notícias: 67 novas, 144 no total.
+Concursos: 0 novos, 27 no total. Notícias: 68 novas, 144 no total.
 Dados gravados.
-Fotógrafos: lista de 2026-12-23, ainda com menos de uma semana.
+Fotógrafos (Divisare): 94 na lista de Portugal
+Fotógrafos: 94 gravados, 94 com obras publicadas.
 
-SILUC 2026-12-29 21:16 UTC
-  a ler alterações e regulamentação de 278 diplomas
-  relações: 100 de 278
-  relações: 200 de 278
-  alterações e regulamentação lidas em 278 diplomas (0 falhas)
+SILUC 2026-12-30 13:00 UTC
+  a ler alterações e regulamentação de 275 diplomas
+  relações: 100 de 275
+  relações: 200 de 275
+  alterações e regulamentação lidas em 275 diplomas (0 falhas)
   1842 fichas recebidas de 1842
-  sem alterações
+  1842 diplomas em 7 temas gravados (275 novos ou alterados)
 Bolsa de emprego: 50 de 50 ofertas lidas em 10 páginas
 Bolsa de emprego: sem alterações

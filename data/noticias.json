@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "fontes": [
   {
    "id": "construir",
@@ -37,6 +37,50 @@
  ],
  "excluidas": "Ficam de fora a publicidade a produtos e serviços, as feiras comerciais, o negócio imobiliário e, nas fontes portuguesas, as notícias sem ligação a arquitectura, a urbanismo ou à vida nas cidades.",
  "noticias": [
+  {
+   "d": "2026-12-30",
+   "f": "eco",
+   "tema": "Cidade",
+   "t": "Dos dados à aeronáutica, as cidades que constroem o futuro",
+   "m": "",
+   "u": "https://eco.sapo.pt/especiais/dados-e-aeronautica-portos-e-guerra-cidades-fervilham-rumo-a-proxima-decada",
+   "sec": "NAC",
+   "auto": true,
+   "img": "https://eco.imgix.net/uploads/2026/12/cidades-do-futuro-2000x1125-1.jpg?w=300&fit=crop"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Wadhal and Max Radford revamp London home with recurring steel-mesh details",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/30/wadhal-max-radford-stepwell-house",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/stepwell-house-wadhal-architecture-residential-stoke-newington-london_dezeen_2364_sq2-1024x1024.jpg"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "dezeen",
+   "tema": "Obra",
+   "t": "The 10 most significant US buildings of 2026",
+   "m": "EUA",
+   "u": "https://www.dezeen.com/2026/12/30/most-significant-us-buildings-2026-review",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/09/mad-lucas-museum-finals_dezeen_2364_sq2-411x411.jpg"
+  },
+  {
+   "d": "2026-12-30",
+   "f": "dezeen",
+   "tema": "Património",
+   "t": "Will Gamble Architects adds glass extension to former Thames-side pub",
+   "m": "Reino Unido",
+   "u": "https://www.dezeen.com/2026/12/30/fishermans-lodge-will-gamble-pub-thames-refurbishment",
+   "sec": "INT",
+   "auto": true,
+   "img": "https://static-2026.dezeen.com/uploads/2026/12/fishermans-lodge-will-gamble-architects-residential-river-thames-sq_dezeen_2364_col_0-1024x1024.jpg"
+  },
   {
    "d": "2026-12-29",
    "f": "construir",
@@ -409,37 +453,6 @@
    "img": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg"
   },
   {
-   "d": "2026-12-23",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house",
-   "m": "EUA",
-   "u": "https://www.dezeen.com/2026/12/23/cocoanut-bayou-house-damien-blumetti-architect-florida",
-   "sec": "INT",
-   "auto": true
-  },
-  {
-   "d": "2026-12-22",
-   "f": "dezeen",
-   "tema": "Património",
-   "t": "Kapsimalis Architects converts old tomato-processing factory into winery",
-   "m": "Grécia",
-   "u": "https://www.dezeen.com/2026/12/22/kapsimalis-architects-santo-1911",
-   "sec": "INT",
-   "auto": true,
-   "img": "https://static-2026.dezeen.com/uploads/2026/12/kapsimalis-factory-conversion-winery_dezeen_2364_sq-1024x1024.jpg"
-  },
-  {
-   "d": "2026-12-22",
-   "f": "dezeen",
-   "tema": "Obra",
-   "t": "The top home extensions of 2026",
-   "m": "",
-   "u": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026",
-   "sec": "INT",
-   "auto": true
-  },
-  {
    "d": "2026-12-22",
    "f": "construir",
    "tema": "Habitação",
@@ -482,16 +495,6 @@
    "sec": "NAC",
    "auto": true,
    "img": "https://eco.imgix.net/uploads/2025/10/cropped-41424544-scaled-1.jpg?w=300&fit=crop"
-  },
-  {
-   "d": "2026-12-21",
-   "f": "eco",
-   "tema": "Cidade",
-   "t": "Uma casa sem garagem também é uma casa",
-   "m": "",
-   "u": "https://eco.sapo.pt/opiniao/uma-casa-sem-garagem-tambem-e-uma-casa",
-   "sec": "NAC",
-   "auto": true
   },
   {
    "d": "2026-12-21",
