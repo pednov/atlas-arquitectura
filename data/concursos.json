@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "fontes": [
   {
    "id": "encomenda",
@@ -979,6 +979,33 @@
    "publicado": "2026-12-23",
    "auto": true,
    "dr_id": "419980607"
+  },
+  {
+   "id": "concurso-de-concecao-para-a-elaboracao-do-projeto-de-requali",
+   "titulo": "Concurso de conceção para a elaboração do projeto de requalificação do quintalão de festas de barrancos",
+   "promotor": "Município de Barrancos",
+   "concelho": "Barrancos",
+   "sec": "ALT",
+   "local": "Barrancos",
+   "programa": null,
+   "tipo": "Concurso de concepção",
+   "entrega": "2027-02-26",
+   "esclarecimentos": null,
+   "premios": [],
+   "valor_base": null,
+   "custo_obra": null,
+   "fonte": "ted",
+   "url": "https://ted.europa.eu/pt/notice/-/detail/912037-2026",
+   "links": [
+    [
+     "Anúncio no TED",
+     "https://ted.europa.eu/pt/notice/-/detail/912037-2026"
+    ]
+   ],
+   "recomendacao": null,
+   "publicado": "2026-12-31",
+   "auto": true,
+   "ted": "912037-2026"
   }
  ]
 }

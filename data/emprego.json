@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-31",
  "v": 2,
- "total_fonte": 50,
+ "total_fonte": 49,
  "ofertas": [
   {
    "id": 4817,
@@ -522,26 +522,6 @@
    "entrevista": "963255127",
    "site": "https://www.fc.com",
    "u": "https://www.ordemdosarquitectos.org/bolsa_emprego/oferta/fojocadima_estagio"
-  },
-  {
-   "id": 4766,
-   "t": "Nocos | Vaga para Arquitecto/a",
-   "ent": "Nocos lda",
-   "loc": "Lisboa",
-   "sec": "LVT",
-   "lat": 38.7143,
-   "lng": -9.25538,
-   "prazo": "2026-12-30",
-   "pub": "2026-11-10",
-   "resumo": "Arquitecto -Entrada Imediata",
-   "resumo_txt": "Arquitecto -Entrada Imediata",
-   "descricao": "A Nocos pretende recrutar para entrada imediata Arquitecto, para apoio a produção.",
-   "funcoes": "Apoio a produção.",
-   "requisitos": "• Licenciatura em Arquitectura ou equivalente - conhecimentos de Autocad - Bons conhecimentos de Microsoft Office",
-   "email": "geral@nocos.pt",
-   "entrevista": "211944485",
-   "site": "https://nocos.pt/",
-   "u": "https://www.ordemdosarquitectos.org/bolsa_emprego/oferta/nocos_arquiteto2"
   },
   {
    "id": 4762,
