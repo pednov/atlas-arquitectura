@@ -1,8 +1,8 @@
-2027-01-01 21:22 UTC
+2027-01-02 12:25 UTC
 Encomenda: 18 fichas na listagem
-IMPIC: falhou o ficheiro de 2026 ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7f1365aff710>, 'Connection to dados.gov.pt timed out. (connect timeout=60)'))"))
+IMPIC: falhou o ficheiro de 2026 ConnectTimeout(MaxRetryError("HTTPSConnectionPool(host='dados.gov.pt', port=443): Max retries exceeded with url: /api/1/datasets/r/1002987e-8985-492f-9215-e732fffdbc83/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dados.gov.pt', port=443) at 0x7f6728e7b1d0>, 'Connection to dados.gov.pt timed out. (connect timeout=60)'))"))
 IMPIC: falta a ligação do ficheiro de 2027 (anuncios2027.json no dados.gov.pt)
-TED: 6 anúncios portugueses com serviços de arquitectura desde 20261211
+TED: 6 anúncios portugueses com serviços de arquitectura desde 20261212
   excluída: Maia procura propostas para o futuro da Quinta do Mosteiro
   excluída: Zaha Hadid Architects leva à FAUP o debate sobre inteligência artificial no projecto de arquitectura
   excluída: Legado de Simões de Carvalho e IA em debate em Congresso Internacional no Egipto
@@ -62,6 +62,8 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Arquitectura Viva): 2026-09-28 César Ortiz-Echagüe (1927-2026) | sem imagem
   nova notícia (Arquitectura Viva): 2026-09-25 ‘Pipilotti Rist. Ever is Over All’ | imagem
   nova notícia (Arquitectura Viva): 2026-09-23 Exposición Radical Rehab | imagem
+  nova notícia (Dezeen): 2027-01-02 Limestone bricks and timber enclose garden potting shed and sauna in London | imagem
+  nova notícia (Dezeen): 2027-01-02 Dezeen's top five houses of December 2026 | imagem
   nova notícia (Dezeen): 2026-12-23 "Exceptionally crafted" rammed-earth house wins RIBA House of the Year 2026 | imagem
   nova notícia (Dezeen): 2026-12-23 Damien Blumetti builds on Sarasota architecture legacy with raised waterfront house | sem imagem
   nova notícia (Dezeen): 2026-12-23 Sebastian Ferrão celebrates structural timber in self-built London home | imagem
@@ -80,18 +82,16 @@ ArchDaily: 26 obras na página de Portugal
   nova notícia (Dezeen): 2026-12-18 The top 10 staircases of 2026 | imagem
   nova notícia (Dezeen): 2026-12-18 Madeleine Blanchfield designs off-grid Australian home to let the land “reveal its own potential” | imagem
   nova notícia (Dezeen): 2026-12-17 Waldorf Astoria supertall skyscraper tops out in Miami | imagem
-  nova notícia (Dezeen): 2026-12-17 Aric Chen steps down as director of Zaha Hadid Foundation | sem imagem
-  nova notícia (Dezeen): 2026-12-17 AI agents could be "completely transformative" for architecture and construction | imagem
 Concursos: 0 novos, 28 no total. Notícias: 68 novas, 144 no total.
-Sem alterações.
+Dados gravados.
 Fotógrafos: lista de 2026-12-30, ainda com menos de uma semana.
 
-SILUC 2027-01-01 21:22 UTC
-  a ler alterações e regulamentação de 285 diplomas
-  relações: 100 de 285
-  relações: 200 de 285
-  alterações e regulamentação lidas em 285 diplomas (0 falhas)
+SILUC 2027-01-02 12:25 UTC
+  a ler alterações e regulamentação de 278 diplomas
+  relações: 100 de 278
+  relações: 200 de 278
+  alterações e regulamentação lidas em 278 diplomas (0 falhas)
   1842 fichas recebidas de 1842
-  sem alterações
+  1842 diplomas em 7 temas gravados (278 novos ou alterados)
 Bolsa de emprego: 24 de 24 ofertas lidas em 5 páginas
 Bolsa de emprego: sem alterações
